@@ -12026,6 +12026,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Resource profile
   - H2: Runtime request headers
   - H3: Node workspace process environment
+  - H2: Native embedding wire codecs
 
 ## plugins/sdk-entrypoints/define-channel-plugin-entry.md
 
