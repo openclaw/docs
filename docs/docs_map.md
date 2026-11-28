@@ -3294,6 +3294,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Original state captures
   - H4: Inspect migration preservation
   - H3: Interrupted during an update
+  - H3: Agent schema markers disagree
   - H3: Interrupted state restore
   - H3: Retained updater runtime
   - H2: Candidate Doctor stack overflow
