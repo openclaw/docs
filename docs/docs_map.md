@@ -13771,6 +13771,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Config example
   - H2: Model references
+  - H2: Spending budget errors
   - H2: Typed decisions
   - H3: Parallel Decisions Fast
   - H3: Jev
