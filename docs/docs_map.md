@@ -14244,6 +14244,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Creator namespace migration
   - H3: Participant identity migration
 
+## reference/database-schemas/code-change-rules.md
+
+- Route: /reference/database-schemas/code-change-rules
+- Headings: none
+
 ## reference/database-schemas/integrity-and-recovery.md
 
 - Route: /reference/database-schemas/integrity-and-recovery
