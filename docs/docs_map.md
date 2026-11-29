@@ -6982,6 +6982,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: What we protect
   - H2: Local proof during development
   - H2: Headless node auto-update proof
+  - H2: Saved system-event account upgrade proof
   - H2: Docker lanes
   - H3: Native systemd update matrix
   - H2: Package Acceptance
