@@ -7110,6 +7110,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /help/troubleshooting
 - Headings:
   - H2: First 60 seconds
+  - H2: A reply stopped under the AI provider's cybersecurity policy
   - H2: Assistant feels limited or missing tools
   - H2: Anthropic long context 429
   - H2: Local OpenAI-compatible backend works directly but fails in OpenClaw
