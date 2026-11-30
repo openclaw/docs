@@ -9557,6 +9557,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Build and reload
   - H3: Solid views
   - H3: Packaged Settings presentations
+  - H4: Setting IDs
   - H3: Bundle boundaries
   - H2: Approve an agent-built artifact
 
