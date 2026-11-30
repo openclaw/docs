@@ -3244,6 +3244,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H1: openclaw update
   - H2: Usage
   - H2: Immutable release installations
+  - H2: Build a local update tarball
   - H2: Candidate-owned admission
   - H3: External supervisor readiness
   - H2: Database capture and recovery
