@@ -8292,6 +8292,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /nodes/talk/client-ui
 - Headings:
   - H2: macOS UI
+  - H2: Apple status chimes
   - H2: Apple Watch UI
   - H2: Android UI
 
