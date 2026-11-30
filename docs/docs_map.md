@@ -13268,6 +13268,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /providers/google
 - Headings:
   - H2: Getting started
+  - H2: Google AI Ultra plan
+  - H3: Sign in again every week
+  - H3: Sign in from another computer
+  - H3: Sign out and disconnect
   - H2: Gemini 4 Argon
   - H2: Gemini 4 Hydrogen
   - H2: Capabilities
