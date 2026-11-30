@@ -9157,6 +9157,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness-reference/approval-and-sandbox
 - Headings:
   - H2: Approval and sandbox modes
+  - H3: Linux: Codex tools fail before the command starts
   - H2: Sandboxed native execution
 
 ## plugins/codex-harness-reference/auth.md
