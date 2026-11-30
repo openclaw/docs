@@ -12961,6 +12961,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Supported features
   - H2: Related
 
+## providers/architect-inference.md
+
+- Route: /providers/architect-inference
+- Headings:
+  - H2: Quick start
+  - H2: Models
+  - H2: Request headers and spending
+  - H2: Errors and fallback models
+
 ## providers/azure-speech.md
 
 - Route: /providers/azure-speech
@@ -13397,15 +13406,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Set up the provider
   - H2: Evaluate a decision
   - H2: Limits and routing
-
-## providers/liquid-inference.md
-
-- Route: /providers/liquid-inference
-- Headings:
-  - H2: Quick start
-  - H2: Models
-  - H2: Request headers and spending
-  - H2: Errors and fallback models
 
 ## providers/litellm.md
 

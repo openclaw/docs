@@ -1333,6 +1333,10 @@
     {
       "source": "/plugins/webhooks",
       "destination": "/automation#background-execution-and-workflows"
+    },
+    {
+      "source": "/providers/liquid-inference",
+      "destination": "/providers/architect-inference"
     }
   ],
   "navigation": {
@@ -2342,12 +2346,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "providers/architect-inference",
                       "providers/bifrost",
                       "providers/claude-max-api-proxy",
                       "providers/clawrouter",
                       "providers/cloudflare-ai-gateway",
                       "providers/kilocode",
-                      "providers/liquid-inference",
                       "providers/litellm",
                       "providers/neon",
                       "providers/openrouter",
@@ -4478,12 +4482,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "zh-CN/providers/architect-inference",
                       "zh-CN/providers/bifrost",
                       "zh-CN/providers/claude-max-api-proxy",
                       "zh-CN/providers/clawrouter",
                       "zh-CN/providers/cloudflare-ai-gateway",
                       "zh-CN/providers/kilocode",
-                      "zh-CN/providers/liquid-inference",
                       "zh-CN/providers/litellm",
                       "zh-CN/providers/neon",
                       "zh-CN/providers/openrouter",
@@ -6614,12 +6618,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "zh-TW/providers/architect-inference",
                       "zh-TW/providers/bifrost",
                       "zh-TW/providers/claude-max-api-proxy",
                       "zh-TW/providers/clawrouter",
                       "zh-TW/providers/cloudflare-ai-gateway",
                       "zh-TW/providers/kilocode",
-                      "zh-TW/providers/liquid-inference",
                       "zh-TW/providers/litellm",
                       "zh-TW/providers/neon",
                       "zh-TW/providers/openrouter",
@@ -8750,12 +8754,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "ja-JP/providers/architect-inference",
                       "ja-JP/providers/bifrost",
                       "ja-JP/providers/claude-max-api-proxy",
                       "ja-JP/providers/clawrouter",
                       "ja-JP/providers/cloudflare-ai-gateway",
                       "ja-JP/providers/kilocode",
-                      "ja-JP/providers/liquid-inference",
                       "ja-JP/providers/litellm",
                       "ja-JP/providers/neon",
                       "ja-JP/providers/openrouter",
@@ -10886,12 +10890,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "es/providers/architect-inference",
                       "es/providers/bifrost",
                       "es/providers/claude-max-api-proxy",
                       "es/providers/clawrouter",
                       "es/providers/cloudflare-ai-gateway",
                       "es/providers/kilocode",
-                      "es/providers/liquid-inference",
                       "es/providers/litellm",
                       "es/providers/neon",
                       "es/providers/openrouter",
@@ -13022,12 +13026,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "pt-BR/providers/architect-inference",
                       "pt-BR/providers/bifrost",
                       "pt-BR/providers/claude-max-api-proxy",
                       "pt-BR/providers/clawrouter",
                       "pt-BR/providers/cloudflare-ai-gateway",
                       "pt-BR/providers/kilocode",
-                      "pt-BR/providers/liquid-inference",
                       "pt-BR/providers/litellm",
                       "pt-BR/providers/neon",
                       "pt-BR/providers/openrouter",
@@ -15158,12 +15162,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "ko/providers/architect-inference",
                       "ko/providers/bifrost",
                       "ko/providers/claude-max-api-proxy",
                       "ko/providers/clawrouter",
                       "ko/providers/cloudflare-ai-gateway",
                       "ko/providers/kilocode",
-                      "ko/providers/liquid-inference",
                       "ko/providers/litellm",
                       "ko/providers/neon",
                       "ko/providers/openrouter",
@@ -17294,12 +17298,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "de/providers/architect-inference",
                       "de/providers/bifrost",
                       "de/providers/claude-max-api-proxy",
                       "de/providers/clawrouter",
                       "de/providers/cloudflare-ai-gateway",
                       "de/providers/kilocode",
-                      "de/providers/liquid-inference",
                       "de/providers/litellm",
                       "de/providers/neon",
                       "de/providers/openrouter",
@@ -19430,12 +19434,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "fr/providers/architect-inference",
                       "fr/providers/bifrost",
                       "fr/providers/claude-max-api-proxy",
                       "fr/providers/clawrouter",
                       "fr/providers/cloudflare-ai-gateway",
                       "fr/providers/kilocode",
-                      "fr/providers/liquid-inference",
                       "fr/providers/litellm",
                       "fr/providers/neon",
                       "fr/providers/openrouter",
@@ -21566,12 +21570,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "hi/providers/architect-inference",
                       "hi/providers/bifrost",
                       "hi/providers/claude-max-api-proxy",
                       "hi/providers/clawrouter",
                       "hi/providers/cloudflare-ai-gateway",
                       "hi/providers/kilocode",
-                      "hi/providers/liquid-inference",
                       "hi/providers/litellm",
                       "hi/providers/neon",
                       "hi/providers/openrouter",
@@ -23702,12 +23706,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "ar/providers/architect-inference",
                       "ar/providers/bifrost",
                       "ar/providers/claude-max-api-proxy",
                       "ar/providers/clawrouter",
                       "ar/providers/cloudflare-ai-gateway",
                       "ar/providers/kilocode",
-                      "ar/providers/liquid-inference",
                       "ar/providers/litellm",
                       "ar/providers/neon",
                       "ar/providers/openrouter",
@@ -25838,12 +25842,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "it/providers/architect-inference",
                       "it/providers/bifrost",
                       "it/providers/claude-max-api-proxy",
                       "it/providers/clawrouter",
                       "it/providers/cloudflare-ai-gateway",
                       "it/providers/kilocode",
-                      "it/providers/liquid-inference",
                       "it/providers/litellm",
                       "it/providers/neon",
                       "it/providers/openrouter",
@@ -27974,12 +27978,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "vi/providers/architect-inference",
                       "vi/providers/bifrost",
                       "vi/providers/claude-max-api-proxy",
                       "vi/providers/clawrouter",
                       "vi/providers/cloudflare-ai-gateway",
                       "vi/providers/kilocode",
-                      "vi/providers/liquid-inference",
                       "vi/providers/litellm",
                       "vi/providers/neon",
                       "vi/providers/openrouter",
@@ -30110,12 +30114,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "nl/providers/architect-inference",
                       "nl/providers/bifrost",
                       "nl/providers/claude-max-api-proxy",
                       "nl/providers/clawrouter",
                       "nl/providers/cloudflare-ai-gateway",
                       "nl/providers/kilocode",
-                      "nl/providers/liquid-inference",
                       "nl/providers/litellm",
                       "nl/providers/neon",
                       "nl/providers/openrouter",
@@ -32246,12 +32250,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "fa/providers/architect-inference",
                       "fa/providers/bifrost",
                       "fa/providers/claude-max-api-proxy",
                       "fa/providers/clawrouter",
                       "fa/providers/cloudflare-ai-gateway",
                       "fa/providers/kilocode",
-                      "fa/providers/liquid-inference",
                       "fa/providers/litellm",
                       "fa/providers/neon",
                       "fa/providers/openrouter",
@@ -34382,12 +34386,12 @@
                   {
                     "group": "Ağ geçitleri ve yönlendiriciler",
                     "pages": [
+                      "tr/providers/architect-inference",
                       "tr/providers/bifrost",
                       "tr/providers/claude-max-api-proxy",
                       "tr/providers/clawrouter",
                       "tr/providers/cloudflare-ai-gateway",
                       "tr/providers/kilocode",
-                      "tr/providers/liquid-inference",
                       "tr/providers/litellm",
                       "tr/providers/neon",
                       "tr/providers/openrouter",
@@ -36518,12 +36522,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "uk/providers/architect-inference",
                       "uk/providers/bifrost",
                       "uk/providers/claude-max-api-proxy",
                       "uk/providers/clawrouter",
                       "uk/providers/cloudflare-ai-gateway",
                       "uk/providers/kilocode",
-                      "uk/providers/liquid-inference",
                       "uk/providers/litellm",
                       "uk/providers/neon",
                       "uk/providers/openrouter",
@@ -38654,12 +38658,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "id/providers/architect-inference",
                       "id/providers/bifrost",
                       "id/providers/claude-max-api-proxy",
                       "id/providers/clawrouter",
                       "id/providers/cloudflare-ai-gateway",
                       "id/providers/kilocode",
-                      "id/providers/liquid-inference",
                       "id/providers/litellm",
                       "id/providers/neon",
                       "id/providers/openrouter",
@@ -40790,12 +40794,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "pl/providers/architect-inference",
                       "pl/providers/bifrost",
                       "pl/providers/claude-max-api-proxy",
                       "pl/providers/clawrouter",
                       "pl/providers/cloudflare-ai-gateway",
                       "pl/providers/kilocode",
-                      "pl/providers/liquid-inference",
                       "pl/providers/litellm",
                       "pl/providers/neon",
                       "pl/providers/openrouter",
@@ -42926,12 +42930,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "th/providers/architect-inference",
                       "th/providers/bifrost",
                       "th/providers/claude-max-api-proxy",
                       "th/providers/clawrouter",
                       "th/providers/cloudflare-ai-gateway",
                       "th/providers/kilocode",
-                      "th/providers/liquid-inference",
                       "th/providers/litellm",
                       "th/providers/neon",
                       "th/providers/openrouter",
@@ -45062,12 +45066,12 @@
                   {
                     "group": "Gateways and routers",
                     "pages": [
+                      "ru/providers/architect-inference",
                       "ru/providers/bifrost",
                       "ru/providers/claude-max-api-proxy",
                       "ru/providers/clawrouter",
                       "ru/providers/cloudflare-ai-gateway",
                       "ru/providers/kilocode",
-                      "ru/providers/liquid-inference",
                       "ru/providers/litellm",
                       "ru/providers/neon",
                       "ru/providers/openrouter",
@@ -47198,12 +47202,12 @@
                   {
                     "group": "Gateways och routrar",
                     "pages": [
+                      "sv/providers/architect-inference",
                       "sv/providers/bifrost",
                       "sv/providers/claude-max-api-proxy",
                       "sv/providers/clawrouter",
                       "sv/providers/cloudflare-ai-gateway",
                       "sv/providers/kilocode",
-                      "sv/providers/liquid-inference",
                       "sv/providers/litellm",
                       "sv/providers/neon",
                       "sv/providers/openrouter",
