@@ -7790,6 +7790,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Older installed updaters
   - H2: Local packaged-code overrides
   - H2: Update implementation contract
+  - H2: Moved sections
   - H3: Release updates
   - H3: Uncovered database paths
   - H3: Proof for update changes
@@ -7827,6 +7828,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Choose an automatic-update schedule
   - H3: Update campaigns
   - H3: Owed plugin steps
+
+## install/updating/implementation-background.md
+
+- Route: /install/updating/implementation-background
+- Headings:
+  - H2: Implementation notes
+  - H3: Release updates
+  - H3: Uncovered database paths
+  - H3: Proof for update changes
+  - H3: Recorded contract notes
+  - H3: Migration integrity checks
 
 ## install/updating/rollback-and-recovery.md
 
