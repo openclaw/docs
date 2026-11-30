@@ -13260,7 +13260,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Before you start
   - H2: Sign in
-  - H3: Staying signed in
   - H2: Choose a model
   - H3: Thinking levels
   - H2: Plan and Gemini API key together
