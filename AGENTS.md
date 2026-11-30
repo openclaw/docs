@@ -16,6 +16,7 @@ Website UI, translations, and publishing for `docs.openclaw.ai`. English content
 - `AGENTS.md`, `README.md`.
 - `CLOUDFLARE.md` for repo-owned hosting and deployment guidance.
 - `.agents/skills/autoreview/SKILL.md` for the shared review skill entrypoint.
+- `.agents/skills/AGENTS.md` and its `CLAUDE.md` symlink for repository-owned shared skill setup.
 - `.github/pull_request_template.md` for repo-owned contribution guidance.
 - `.github/assets/**` for repo-owned README media that must not be pruned by docs sync.
 - `.github/workflows/translate-*.yml`.
@@ -46,6 +47,10 @@ Website UI, translations, and publishing for `docs.openclaw.ai`. English content
 - Translation pending logic compares source file SHA-256 with each page's `x-i18n.source_hash`.
 - Locale workers upload artifacts; the shared finalizer pushes one aggregate i18n commit.
 - If translated MDX fails, the repair step may touch only `docs/<locale>/**` and `docs/.i18n/<locale>.tm.jsonl`.
+
+## Shared maintainer skills
+
+Before Crabbox work, read [shared skill installation](.agents/skills/AGENTS.md).
 
 ## Autoreview priority
 
