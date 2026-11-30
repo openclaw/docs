@@ -5931,6 +5931,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H1: PostgreSQL operator guide
   - H2: Support matrix
+  - H2: App and node qualification
   - H2: Server-major qualification
   - H2: Native Windows qualification
   - H2: When to use PostgreSQL
