@@ -13254,6 +13254,25 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Troubleshooting
   - H2: Related
 
+## providers/google-ai-ultra-plan.md
+
+- Route: /providers/google-ai-ultra-plan
+- Headings:
+  - H2: Before you start
+  - H2: Sign in
+  - H3: Staying signed in
+  - H2: Choose a model
+  - H3: Thinking levels
+  - H2: Plan and Gemini API key together
+  - H2: Signing in from another computer
+  - H2: Limits and errors
+  - H3: Daily limits
+  - H3: No eligible plan
+  - H2: Sign out or disconnect
+  - H2: Privacy
+  - H2: Troubleshooting
+  - H2: Related
+
 ## providers/google-vertex.md
 
 - Route: /providers/google-vertex
@@ -13272,9 +13291,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Getting started
   - H2: Google AI Ultra plan
-  - H3: Sign in again every week
-  - H3: Sign in from another computer
-  - H3: Sign out and disconnect
   - H2: Gemini 4 Argon
   - H2: Gemini 4 Hydrogen
   - H2: Capabilities
