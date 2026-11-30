@@ -139,7 +139,7 @@ x-i18n:
   </Accordion>
 
   <Accordion title="需要什么运行时？">
-    需要 Node **22.22.3+**、**24.15+** 或 **25.9+**（推荐 Node 24）。`pnpm` 是仓库的包管理器。
+    Node **24.22.1+** 或 **26.12.1+** 是主要及默认运行时（推荐使用 Node 26）。`pnpm` 是仓库的包管理器。
     Bun 可以安装依赖项并运行包脚本，但无法运行 OpenClaw CLI 或 Gateway 网关，因为它缺少 `node:sqlite`。
   </Accordion>
 

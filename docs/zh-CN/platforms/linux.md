@@ -104,7 +104,7 @@ Linux v1 使用一个 Canvas 窗口。HTTP 和 HTTPS 页面可以渲染，但仅
 
 对于无头服务器、VPS 或远程 Gateway 网关，CLI 仍是最简单的选择：
 
-1. 安装 Node 24.15+（推荐）、Node 22.22.3+（LTS）或 Node 25.9+。
+1. 安装 Node 26（推荐），或其他受支持的版本：Node 24.22.1+ 或 Node 26.12.1+。
 2. `npm i -g openclaw@latest`
 3. `openclaw onboard --install-daemon`
 4. 在你的笔记本电脑上：`ssh -N -L 18789:127.0.0.1:18789 <user>@<host>`

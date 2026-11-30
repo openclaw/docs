@@ -24,7 +24,7 @@ OpenClaw 提供三个安装脚本，托管于 `openclaw.ai`。
 | [`install-cli.sh`](#install-clish) | macOS / Linux / WSL  | 通过 npm 或 git 将 Node + OpenClaw 安装到本地前缀 (`~/.openclaw`)。无需 root 权限。 |
 | [`install.ps1`](#installps1)       | Windows (PowerShell) | 按需安装 Node，通过 npm（默认）或 git 安装 OpenClaw，并可运行新手引导。       |
 
-这三个脚本均支持 Node **22.22.3+、24.15+ 或 25.9+**；全新安装默认以 Node 24 为目标版本。
+这三个脚本均支持 Node **24.x 上的 24.16.0+ 或 26.1.0+**（出于安全考虑，强烈建议使用 24.22.1+/26.12.1+）；建议使用 Node 26。Node 还必须链接到不受 WAL 重置漏洞影响的 SQLite 库。
 
 ## 快速命令
 
@@ -81,9 +81,9 @@ OpenClaw 提供三个安装脚本，托管于 `openclaw.ai`。
   <Step title="检测操作系统">
     支持 macOS 和 Linux（包括 WSL）。
   </Step>
-  <Step title="默认确保使用 Node.js 24">
-    检查 Node 版本，并在需要时安装 Node 24（macOS 使用 Homebrew，Linux 使用 NodeSource 的 apt/dnf/yum 设置脚本）。在 macOS 上，仅当安装程序需要用它安装 Node 或 Git 时才会安装 Homebrew。支持 Node 22.22.3+、Node 24.15+ 和 Node 25.9+；不支持 Node 23。
-    在 Alpine/musl Linux 上，安装程序使用 apk 软件包而非 NodeSource，并验证实际链接的 SQLite 版本。当前稳定版 Alpine 软件包源可能提供版本足够新的 Node，但其系统 SQLite 存在漏洞；出现这种情况时，请改用官方 `node:24-alpine` 容器或基于 glibc 的主机。
+  <Step title="安装受支持的 Node.js 运行时">
+    安装程序会检查 Node 版本，以及与 Node 链接的 SQLite 库是否不受 WAL 重置错误的影响。在需要时安装 Node（在 macOS 上通过 Homebrew `node` 安装 Node 26；在使用 apt/dnf/yum 的 Linux 上通过 NodeSource 设置脚本安装 Node 24 LTS）。在 macOS 上，仅当安装程序需要用它安装 Node 或 Git 时才会安装 Homebrew。支持 24.x 系列中的 Node 24.16.0+ 以及 Node 26.1.0+；出于安全考虑，强烈建议使用 24.22.1+/26.12.1+；不支持 Node 22、23 和 25。
+    在 Alpine/musl Linux 上，安装程序使用 apk 软件包而非 NodeSource，并验证实际链接的 SQLite 版本。当前稳定版 Alpine 软件包源可能提供版本足够新的 Node，但其系统 SQLite 存在漏洞；出现这种情况时，请改用官方 `node:26.12.1-alpine` 容器或基于 glibc 的主机。
   </Step>
   <Step title="确保 Git 可用">
     如果缺少 Git，则使用检测到的软件包管理器进行安装，包括 macOS 上的 Homebrew 和 Alpine 上的 apk。
@@ -206,9 +206,9 @@ OpenClaw 提供三个安装脚本，托管于 `openclaw.ai`。
 
 <Steps>
   <Step title="安装本地 Node 运行时">
-    将固定版本且受支持的 Node LTS tarball（版本嵌入脚本中并独立更新，默认 `24.15.0`）下载到 `<prefix>/tools/node-v<version>`，并验证 SHA-256。
-    Linux ARMv7 使用 Node `22.22.3`，因为没有官方 Node 24+ ARMv7 二进制文件。
-    在 Alpine/musl Linux 上，由于 Node 不为固定版本的运行时发布兼容 tarball，因此使用 `apk` 安装 `nodejs` 和 `npm`，然后验证 Node 和实际链接的 SQLite 库。当前稳定版 Alpine 软件包源即使提供版本足够新的 Node，仍可能链接存在漏洞的 SQLite；当安全检查拒绝该软件包时，请使用官方 `node:24-alpine` 容器或基于 glibc 的主机。
+    将固定版本且受支持的 Node LTS tarball（版本嵌入脚本中并独立更新，默认 `24.22.1`）下载到 `<prefix>/tools/node-v<version>`，并验证 SHA-256。
+    由于官方没有提供 Node 24+ ARMv7 二进制文件，Linux ARMv7 会在安装前停止。请在兼容硬件上使用 64 位操作系统，或使用其他受支持的主机。
+    在 Alpine/musl Linux 上，由于 Node 不为固定版本的运行时发布兼容 tarball，因此使用 `apk` 安装 `nodejs` 和 `npm`，然后验证 Node 和实际链接的 SQLite 库。当前稳定版 Alpine 软件包源即使提供版本足够新的 Node，仍可能链接存在漏洞的 SQLite；当安全检查拒绝该软件包时，请使用官方 `node:26.12.1-alpine` 容器或基于 glibc 的主机。
   </Step>
   <Step title="确保 Git 可用">
     如果缺少 Git，则尝试通过 Linux 上的 apt/dnf/yum/apk 或 macOS 上的 Homebrew 安装。
@@ -266,7 +266,7 @@ OpenClaw 提供三个安装脚本，托管于 `openclaw.ai`。
 | `--git \| --github`                     | git 方式的快捷选项                                                         |
 | `--git-dir \| --dir <path>`             | Git 检出目录（默认值：`~/openclaw`）                                  |
 | `--version <ver>`                       | OpenClaw 版本或 dist-tag（默认值：`latest`）                                |
-| `--node-version <ver>`                  | Node 版本（默认值：`24.15.0`；Linux ARMv7 上为 `22.22.3`）                     |
+| `--node-version <ver>`                  | Node 版本（默认值：`24.22.1`）                     |
 | `--json`                                | 输出 NDJSON 事件                                                              |
 | `--onboard`                             | 安装后运行 `openclaw onboard`                                            |
 | `--no-onboard`                          | 跳过新手引导（默认）                                                       |
@@ -308,8 +308,8 @@ OpenClaw 提供三个安装脚本，托管于 `openclaw.ai`。
   <Step title="确保 PowerShell + Windows 环境">
     需要 PowerShell 5+。
   </Step>
-  <Step title="确保默认使用 Node.js 24">
-    如果缺失，将依次尝试通过 winget、Chocolatey、Scoop 安装。如果没有可用的包管理器，脚本会将官方 Node.js 24 Windows zip 下载到 `%LOCALAPPDATA%\OpenClaw\deps\portable-node`，并将其添加到当前进程和用户 PATH。支持 Node 22.22.3+、Node 24.15+ 和 Node 25.9+；不支持 Node 23。
+  <Step title="安装受支持的 Node.js 运行时">
+    如果缺失，将依次尝试通过 winget、Chocolatey、Scoop 安装。如果这些方式不可用、失败或安装后仍为不受支持的运行时，脚本会将官方 Node.js 26 Windows zip 下载到 `%LOCALAPPDATA%\OpenClaw\deps\portable-node`，并将其添加到当前进程和用户 PATH。支持 24.x 系列中的 Node 24.16.0+ 以及 Node 26.1.0+；出于安全考虑，强烈建议使用 24.22.1+/26.12.1+；不支持 Node 22、23 和 25。
   </Step>
   <Step title="安装 OpenClaw">
     - `npm` 方式（默认）：使用选定的 `-Tag` 执行全局 npm 安装；安装从可写的安装程序临时目录启动，因此即使 shell 在 `C:\` 等受保护文件夹中打开，也能正常工作
