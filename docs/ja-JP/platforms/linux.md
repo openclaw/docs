@@ -109,7 +109,7 @@ Linux v1 は Canvas ウィンドウを 1 つ使用します。HTTP および HTT
 
 ヘッドレスサーバー、VPS、またはリモート Gateway では、CLI が引き続き最も簡単な選択肢です。
 
-1. Node 24.15+（推奨）、Node 22.22.3+（LTS）、または Node 25.9+ をインストールします。
+1. Node 26（推奨）、またはサポート対象の別のリリース（Node 24.22.1+ または Node 26.12.1+）をインストールします。
 2. `npm i -g openclaw@latest`
 3. `openclaw onboard --install-daemon`
 4. ノート PC から: `ssh -N -L 18789:127.0.0.1:18789 <user>@<host>`

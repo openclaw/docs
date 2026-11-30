@@ -18,7 +18,7 @@ x-i18n:
 
 ## 系统要求
 
-- **Node 22.22.3+、24.15+ 或 25.9+** - Node 24 是默认目标版本；安装脚本会自动处理。
+- **24.x 上的 Node 24.16.0+，或 26.1.0+**（出于安全考虑，强烈建议使用 24.22.1+/26.12.1+） - 建议使用 Node 26；安装脚本会自动处理。
 - **macOS、Linux 或 Windows** - Windows 用户可以从原生 Windows Hub 应用、PowerShell CLI 安装程序或 WSL2 Gateway 网关开始。请参阅 [Windows](/zh-CN/platforms/windows)。
 - 仅在从源代码构建时才需要 `pnpm`。
 

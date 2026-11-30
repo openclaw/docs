@@ -30,7 +30,7 @@ x-i18n:
 
 ## 前置要求（从源码运行）
 
-- 推荐 Node 24.15+（仍支持 Node 22 LTS，当前为 `22.22.3+`）
+- Node 24.22.1+ LTS 或 Node 26.12.1+（推荐）
 - 从源码检出时需要 `pnpm`。在开发模式下，OpenClaw 从
   `extensions/*` pnpm 工作区软件包加载内置插件，因此根目录的 `npm install`
   不会准备完整的源码树。

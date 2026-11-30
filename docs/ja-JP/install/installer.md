@@ -24,7 +24,7 @@ OpenClaw には、`openclaw.ai` から配信される 3 つのインストーラ
 | [`install-cli.sh`](#install-clish) | macOS / Linux / WSL  | Node と OpenClaw を npm または git 経由でローカルプレフィックス（`~/.openclaw`）にインストールします。root 権限は不要です。 |
 | [`install.ps1`](#installps1)       | Windows (PowerShell) | 必要に応じて Node をインストールし、npm（デフォルト）または git 経由で OpenClaw をインストールします。オンボーディングも実行できます。       |
 
-3 つすべてが Node **22.22.3+、24.15+、または 25.9+** をサポートしています。新規インストールでは Node 24 がデフォルトの対象です。
+3 つすべてが Node **24.x の 24.16.0 以降、または 26.1.0 以降**（セキュリティ上、24.22.1以降/26.12.1以降を強く推奨） をサポートしています。Node 26 を推奨します。Node は、WAL リセットのバグの影響を受けない SQLite ライブラリにもリンクされている必要があります。
 
 ## クイックコマンド
 
@@ -81,9 +81,9 @@ macOS/Linux/WSL でのほとんどの対話型インストールに推奨され�
   <Step title="OS を検出">
     macOS と Linux（WSL を含む）をサポートします。
   </Step>
-  <Step title="デフォルトで Node.js 24 を確保">
-    Node のバージョンを確認し、必要に応じて Node 24 をインストールします（macOS では Homebrew、Linux では NodeSource の apt/dnf/yum セットアップスクリプト）。macOS では、インストーラーが Node または Git のために必要とする場合に限り Homebrew をインストールします。Node 22.22.3+、Node 24.15+、Node 25.9+ がサポートされ、Node 23 はサポートされません。
-    Alpine/musl Linux では、インストーラーは NodeSource の代わりに apk パッケージを使用し、実際にリンクされている SQLite のバージョンを検証します。現在の安定版 Alpine パッケージストリームでは、十分に新しい Node が提供されていても、脆弱なシステム SQLite が使用される場合があります。その場合は、代わりに公式の `node:24-alpine` コンテナまたは glibc ベースのホストを使用してください。
+  <Step title="サポート対象の Node.js ランタイムをインストールする">
+    インストーラーは、Node のバージョンと、Node にリンクされている SQLite ライブラリが WAL リセットのバグの影響を受けないかどうかの両方を確認します。必要に応じて Node をインストールします（macOS では Homebrew `node` を介した Node 26、Linux の apt/dnf/yum では NodeSource セットアップスクリプトを介した Node 24 LTS）。macOS では、インストーラーが Node または Git のために必要とする場合に限り Homebrew をインストールします。24.x では Node 24.16.0+、および Node 26.1.0+ がサポートされます。セキュリティ上、24.22.1+/26.12.1+ を強く推奨します。Node 22、23、25 はサポートされません。
+    Alpine/musl Linux では、インストーラーは NodeSource の代わりに apk パッケージを使用し、実際にリンクされている SQLite のバージョンを検証します。現在の安定版 Alpine パッケージストリームでは、十分に新しい Node が提供されていても、脆弱なシステム SQLite が使用される場合があります。その場合は、代わりに公式の `node:26.12.1-alpine` コンテナまたは glibc ベースのホストを使用してください。
   </Step>
   <Step title="Git を確保">
     Git がない場合、検出されたパッケージマネージャーを使用してインストールします。これには macOS の Homebrew と Alpine の apk が含まれます。
@@ -205,9 +205,9 @@ TTY が利用できず、インストール方式も設定されていない場�
 
 <Steps>
   <Step title="ローカル Node ランタイムをインストール">
-    固定されたサポート対象の Node LTS tarball（バージョンはスクリプトに埋め込まれ、個別に更新されます。デフォルトは `24.15.0`）を `<prefix>/tools/node-v<version>` にダウンロードし、SHA-256 を検証します。
-    公式の Node 24+ ARMv7 バイナリが利用できないため、Linux ARMv7 では Node `22.22.3` を使用します。
-    固定ランタイム用の互換性のある tarball が Node から公開されていない Alpine/musl Linux では、`apk` を使用して `nodejs` と `npm` をインストールし、Node と実際にリンクされている SQLite ライブラリの両方を検証します。現在の安定版 Alpine パッケージストリームでは、十分に新しい Node でも脆弱な SQLite がリンクされる場合があります。安全性チェックによってパッケージが拒否された場合は、公式の `node:24-alpine` コンテナまたは glibc ベースのホストを使用してください。
+    固定されたサポート対象の Node LTS tarball（バージョンはスクリプトに埋め込まれ、個別に更新されます。デフォルトは `24.22.1`）を `<prefix>/tools/node-v<version>` にダウンロードし、SHA-256 を検証します。
+    公式の Node 24+ ARMv7 バイナリは提供されていないため、Linux ARMv7 ではインストール前に停止します。互換性のあるハードウェア上で 64 ビット OS を使用するか、別のサポート対象ホストを使用してください。
+    固定ランタイム用の互換性のある tarball が Node から公開されていない Alpine/musl Linux では、`apk` を使用して `nodejs` と `npm` をインストールし、Node と実際にリンクされている SQLite ライブラリの両方を検証します。現在の安定版 Alpine パッケージストリームでは、十分に新しい Node でも脆弱な SQLite がリンクされる場合があります。安全性チェックによってパッケージが拒否された場合は、公式の `node:26.12.1-alpine` コンテナまたは glibc ベースのホストを使用してください。
   </Step>
   <Step title="Git を確保">
     Git がない場合、Linux では apt/dnf/yum/apk、macOS では Homebrew を使用してインストールを試みます。
@@ -265,7 +265,7 @@ TTY が利用できず、インストール方式も設定されていない場�
 | `--git \| --github`                     | git 方式のショートカット                                                         |
 | `--git-dir \| --dir <path>`             | Git チェックアウトディレクトリ（デフォルト: `~/openclaw`）                                  |
 | `--version <ver>`                       | OpenClaw のバージョンまたは dist-tag（デフォルト: `latest`）                                |
-| `--node-version <ver>`                  | Node のバージョン（デフォルト: `24.15.0`、Linux ARMv7 では `22.22.3`）                     |
+| `--node-version <ver>`                  | Node のバージョン（デフォルト: `24.22.1`）                     |
 | `--json`                                | NDJSON イベントを出力                                                              |
 | `--onboard`                             | インストール後に `openclaw onboard` を実行                                            |
 | `--no-onboard`                          | オンボーディングをスキップ（デフォルト）                                                       |
@@ -307,8 +307,8 @@ TTY が利用できず、インストール方式も設定されていない場�
   <Step title="PowerShell と Windows 環境を確保">
     PowerShell 5 以降が必要です。
   </Step>
-  <Step title="デフォルトで Node.js 24 を確保">
-    見つからない場合、winget、Chocolatey、Scoop の順にインストールを試みます。利用可能なパッケージマネージャーがない場合、スクリプトは公式の Node.js 24 Windows zip を `%LOCALAPPDATA%\OpenClaw\deps\portable-node` にダウンロードし、現在のプロセスとユーザーの PATH に追加します。Node 22.22.3 以降、Node 24.15 以降、Node 25.9 以降がサポートされます。Node 23 はサポートされません。
+  <Step title="サポート対象の Node.js ランタイムをインストールする">
+    見つからない場合、winget、Chocolatey、Scoop の順にインストールを試みます。これらの方法が利用できない、失敗する、またはサポート対象外のランタイムが残る場合、スクリプトは公式の Node.js 26 Windows zip を `%LOCALAPPDATA%\OpenClaw\deps\portable-node` にダウンロードし、現在のプロセスとユーザーの PATH に追加します。24.x 系の Node 24.16.0 以降および Node 26.1.0 以降がサポートされます。セキュリティ上、24.22.1 以降/26.12.1 以降を強く推奨します。Node 22、23、25 はサポートされません。
   </Step>
   <Step title="OpenClaw をインストール">
     - `npm` 方式（デフォルト）: 選択した `-Tag` を使用したグローバル npm インストール。書き込み可能なインストーラーの一時ディレクトリから起動するため、`C:\` などの保護されたフォルダーで開いたシェルでも動作します
