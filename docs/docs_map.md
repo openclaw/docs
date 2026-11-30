@@ -5951,6 +5951,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Understand refusals
   - H2: Backup and restore
   - H3: Capture both server data and local state
+  - H3: Physical backups and primary replacement
   - H3: Restore all PostgreSQL stores
   - H4: Run an isolated restore drill
   - H3: Recover a retained agent store
