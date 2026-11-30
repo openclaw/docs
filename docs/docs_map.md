@@ -5466,6 +5466,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/doctor/config-migrations
 - Headings:
+  - H2: Google AI Ultra plan pilot
   - H2: Plugin prompt-modification permission
   - H2: Retired A2UI widgets
   - H2: Skill library tool split
