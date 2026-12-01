@@ -1465,6 +1465,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Runtime behavior
   - H2: Inbound text batching
   - H2: Message behavior
+  - H2: Receive OpenClaw notifications
 
 ## channels/telegram/mini-app.md
 
@@ -18384,6 +18385,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Service worker is not ready
   - H3: Web Push asks for a Doctor migration
   - H3: An enabled notification does not arrive
+  - H3: A chat app account says Not delivered
   - H3: Tests arrive but approval requests do not
   - H3: A mention is missing or produces no browser alert
   - H2: Related
