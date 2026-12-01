@@ -4607,6 +4607,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Optional OpenClaw pull request attribution
   - H2: Merging duplicate profiles
   - H2: Channel identity links
+  - H3: Connect your own channel account
   - H3: Assign to me from a channel
   - H2: GitHub connections
   - H3: Inspect publication readiness
