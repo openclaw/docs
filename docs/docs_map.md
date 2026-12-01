@@ -3752,6 +3752,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Invite someone who already has a profile
   - H3: How the tunnel reaches the Gateway
   - H3: Turn on remote access
+  - H3: Owner alerts
   - H3: Membership
   - H2: Local model lean mode
   - H2: Experimental does not mean hidden
@@ -18372,6 +18373,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Receive human mention alerts
   - H3: Use more than one Gateway on one phone
   - H2: Receive notifications in chat apps
+  - H2: OpenClaw ID owner alerts
   - H2: Enable notifications in the macOS app
   - H3: Background session completion
   - H2: Troubleshooting
