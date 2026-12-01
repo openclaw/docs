@@ -13094,6 +13094,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Troubleshooting
   - H2: Security behavior
   - H2: Related
+  - H2: OpenCode proxy session identity
 
 ## providers/cloudflare-ai-gateway.md
 
