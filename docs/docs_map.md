@@ -18373,6 +18373,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Receive human mention alerts
   - H3: Use more than one Gateway on one phone
   - H2: Receive notifications in chat apps
+  - H3: Message layout
   - H2: OpenClaw ID owner alerts
   - H2: Enable notifications in the macOS app
   - H3: Background session completion
