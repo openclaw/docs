@@ -13088,6 +13088,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Image generation
   - H3: Native Google images
   - H2: Native Gradium speech
+  - H2: Explicit Google continuation
   - H2: Quotas and usage
   - H2: Pool dashboard
   - H2: Troubleshooting
