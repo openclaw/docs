@@ -16856,6 +16856,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Tab cleanup ownership
   - H3: Screenshot vision (text-only model support)
   - H2: Use Brave or another Chromium-based browser
+  - H3: Try Ardia on Linux
 
 ## tools/browser/existing-session.md
 
