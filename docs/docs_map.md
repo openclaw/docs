@@ -4865,6 +4865,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Troubleshooting
   - H2: Upgrade and downgrade
   - H2: Behavior and limits
+  - H2: Observe model calls
   - H2: Verification
 
 ## gateway/cloud-workers/per-project-default-profiles.md
