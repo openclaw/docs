@@ -9735,6 +9735,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Device-aware policy
   - H3: Sender-aware policy in one file
   - H3: Tool call observation
+  - H3: Tool attempts and automatic reviews
   - H3: Exec environment hook
   - H3: Tool result persistence
 
