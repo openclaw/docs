@@ -334,7 +334,7 @@ clawhub scan download @scope/demo --version 2.0.0 --kind plugin --output report.
 #### GitHub Actions
 
 ClawHub ships an official reusable workflow at
-[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/43d4baf7bb04f944801ac29c75d801b9a8c065e0/.github/workflows/skill-publish.yml)
+[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/0287dab1519772032560637cb11479b64a6eac9d/.github/workflows/skill-publish.yml)
 for skill repos and catalog repos.
 
 Typical catalog setup:
@@ -818,10 +818,11 @@ clawhub publisher create opik --display-name "Opik"
 - Code-plugin folders are packed into a ClawPack npm tarball before upload so
   OpenClaw installs can verify the exact artifact. Bundle-plugin folders still
   use the extracted-file publish path.
-- Bundles need exactly one supported bundle marker with a non-empty `name`, not
-  an added `openclaw.plugin.json` envelope. The name determines the canonical
-  bundle runtime identity. `--bundle-format` must match the marker's `codex`,
-  `claude`, or `cursor` format. Multiple bundle markers are rejected. Explicit
+- A bundle can contain manifests for several hosts. ClawHub selects the first
+  present in OpenClaw's order: Codex, Cursor, then Claude. The selected manifest
+  must declare a non-empty `name`, which determines the canonical runtime identity.
+  No added `openclaw.plugin.json` envelope is required. If supplied,
+  `--bundle-format` must match the selected manifest. Explicit
   native entrypoints take precedence during family detection; use the matching
   family rather than rewriting a manifest. All original files remain uploaded
   and inspected, including companion skill and native manifests.
@@ -926,7 +927,7 @@ Notes:
 #### GitHub Actions
 
 ClawHub also ships an official reusable workflow at
-[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/43d4baf7bb04f944801ac29c75d801b9a8c065e0/.github/workflows/package-publish.yml)
+[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/0287dab1519772032560637cb11479b64a6eac9d/.github/workflows/package-publish.yml)
 for plugin repos.
 
 Typical caller setup:
