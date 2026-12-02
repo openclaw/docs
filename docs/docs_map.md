@@ -16498,6 +16498,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: AI connection options
   - H3: Automatic selection
   - H3: Codex login and isolation
+  - H3: Claude Code login
   - H3: Other connections
   - H2: If AI setup stalls
   - H2: Related
