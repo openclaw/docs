@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Install","### Sources and locators","### Config includes and invalid-config repair","### --force confirmation and reinstall vs update","### --pin scope","### --acknowledge-install-policy-warning","### ClawHub security audit","### Hook packs and npm specs","### Git repositories","### Archives","### Marketplace shorthand","### Local paths and bundle formats","## Enable installed plugins"]
     prompt_version: 32
+    source_component_anchors: [["tabOpen","marketplace-sources"],["tabOpen","remote-marketplace-rules"]]
     source_hash: e9942c04c17a06430001b854edecebef04725a036bd35576859a9154ea42bbe0
     source_path: cli/plugins/install.md
     workflow: 17
@@ -96,7 +97,7 @@ ClawHub 软件包以及 OpenClaw 的随附和官方目录均为受信任的安�
 Doctor 修复期间无需 `--accept-capabilities`。本地
 副本和未经验证的来源即使与官方插件同名，仍需征得能力使用同意。
 此豁免不会授予 OAuth、操作系统或运行时工具权限。请参阅
-[能力使用同意](/zh-CN/plugins/manage-plugins#capability-consent)。
+[能力使用同意](https://docs.openclaw.ai/plugins/manage-plugins#capability-consent)。
 
 通过 `plugins.load.paths` 选用的本地副本，包括通过 `--link` 安装的副本，
 不会继承官方软件包的信任。`--force` 不会改变这一边界。
@@ -182,7 +183,7 @@ OpenClaw 会在安装前检查声明的插件 API 和最低网关兼容性要求
 
 如果你的 `plugins` 节或正在修改的 `plugins.entries.<id>` 条目来自单文件 `$include`，`plugins install/update/enable/disable/uninstall` 会将更改写入负责该更改的最深层被包含文件，并保持 `openclaw.json` 不变。根级包含（指根对象定义了 `$include` 的配置中的所有节）、包含数组、带有同级覆盖项的包含、跨多个被包含文件的更改，以及自身文件仍定义了嵌套 `$include` 的包含，都会被拒绝，不会被展平。有关支持的结构，请参阅[配置包含](/zh-CN/gateway/configuration)。
 
-如果安装前的配置无效，`plugins install` 通常会拒绝继续，并提示你先运行 `openclaw doctor --fix`。Doctor 负责[旧配置键迁移](/zh-CN/gateway/doctor#detailed-behavior-and-rationale)，也可以隔离无效的插件条目。Gateway 在启动和热重载时会拒绝无效的插件配置，不会执行该修复。对于插件安装前已存在的无效配置，唯一的例外是内置插件的一种有限恢复流程，仅适用于明确选择启用 `openclaw.install.allowInvalidConfigRecovery` 的插件。
+如果安装前的配置无效，`plugins install` 通常会拒绝继续，并提示你先运行 `openclaw doctor --fix`。Doctor 负责[旧配置键迁移](https://docs.openclaw.ai/gateway/doctor#detailed-behavior-and-rationale)，也可以隔离无效的插件条目。Gateway 在启动和热重载时会拒绝无效的插件配置，不会执行该修复。对于插件安装前已存在的无效配置，唯一的例外是内置插件的一种有限恢复流程，仅适用于明确选择启用 `openclaw.install.allowInvalidConfigRecovery` 的插件。
 
 如果现有宿主配置有效，但缺少新安装插件自身的配置，OpenClaw 会将该安装记录为已禁用，避免写入无效的启用条目。先配置 `plugins.entries.<id>.config`，然后运行 `openclaw plugins enable <id>`。如果插件的配置条目已存在但无效，安装会失败，并且不会改写该条目。
 
@@ -203,7 +204,7 @@ OpenClaw 会在安装前检查声明的插件 API 和最低网关兼容性要求
 
 如果检测到已知类型的 npm 项目损坏或安装元数据不完整，OpenClaw 会将受影响的 `node_modules`、锁文件和 shrinkwrap 文件隔离到暂存目录之外，并尝试重建一次。如果重建失败，报告的隔离路径仍然可用。恢复失败时，原有项目保持不变。
 
-安装先前已移除的插件会替换其卸载标记，并默认启用该插件。覆盖重装已禁用的现有安装时，会保留其 `enabled: false`。`--no-enable` 也会保留这一选择。`--force` 不会批准能力。如果没有可复用的有效同意记录，请在提交安装前审核并接受这些能力。之后可使用 `openclaw plugins enable <id>` 激活插件。请参阅[能力同意](/zh-CN/plugins/manage-plugins#capability-consent)。
+安装先前已移除的插件会替换其卸载标记，并默认启用该插件。覆盖重装已禁用的现有安装时，会保留其 `enabled: false`。`--no-enable` 也会保留这一选择。`--force` 不会批准能力。如果没有可复用的有效同意记录，请在提交安装前审核并接受这些能力。之后可使用 `openclaw plugins enable <id>` 激活插件。请参阅[能力同意](https://docs.openclaw.ai/plugins/manage-plugins#capability-consent)。
 
 如果对已安装的插件 ID 运行 `plugins install`，OpenClaw 会停止操作，并提示你使用 `plugins update <id-or-npm-spec>` 执行常规升级，或在确实要从其他来源覆盖当前安装时使用 `plugins install <package> --force`。任意来源仍会显示交互式来源警告。非交互式安装必须在审核后传入 `--force`。受信任的 ClawHub 和 OpenClaw 目录来源无需传入该选项。使用 `--link` 时，`--force` 会确认来源，但不会改变链接路径安装模式。
 
@@ -361,7 +362,7 @@ openclaw plugins install -l ./my-plugin
 只要该工作区插件仍处于禁用状态或未列入允许列表，
 本地频道插件的设置代码就不会运行。链接安装
 和显式的 `plugins.load.paths` 条目遵循其解析后插件来源所对应的常规策略。参见
-[配置插件策略](/zh-CN/tools/plugin#configure-plugin-policy)
+[配置插件策略](https://docs.openclaw.ai/tools/plugin#configure-plugin-policy)
 和[配置参考](/gateway/config-extensions#plugins)。
 
 通过 npm 安装时，使用 `--pin` 可将解析出的精确软件包规范（`name@version`）保存到托管插件索引中，默认行为仍是不固定版本。

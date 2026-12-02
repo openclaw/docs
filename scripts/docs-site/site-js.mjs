@@ -262,7 +262,7 @@ function revealTarget(target){
   }
   for(const accordion of animated)accordion.removeAttribute("data-accordion-reveal");
 }
-function scrollTarget(hash){if(hash){const id=fragmentId(hash);const found=document.getElementById(id);const target=found?.classList.contains("anchor-alias")?found.closest("h1,h2,h3,h4,h5,h6"):found;revealTarget(target);target?.scrollIntoView();tocSpyHoldUntil=Date.now()+900;setActiveTocLink(target?.id)}else{scrollTo({top:0,behavior:"instant"})}}
+function scrollTarget(hash){if(hash){const id=fragmentId(hash);const found=document.getElementById(id);const target=found?.classList.contains("anchor-alias")?(found.closest("h1,h2,h3,h4,h5,h6,.oc-accordion,.oc-step,.oc-tab")??found):found;revealTarget(target);target?.scrollIntoView();tocSpyHoldUntil=Date.now()+900;setActiveTocLink(target?.id)}else{scrollTo({top:0,behavior:"instant"})}}
 let tocObserver=null;let tocSizeObserver=null;let tocScrollHandler=null;let tocSpyHoldUntil=0;let currentDocKey=location.pathname+location.search;
 function tocLinkId(link){return fragmentId(link.hash)}
 function syncTocCurrentFade(){

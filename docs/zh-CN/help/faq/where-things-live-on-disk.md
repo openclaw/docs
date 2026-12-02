@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Where things live on disk"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","is-all-data-used-with-openclaw-saved-locally"],["accordionOpen","where-does-openclaw-store-its-data"],["accordionOpen","where-should-agents-md-soul-md-user-md-memory-md-live"],["accordionOpen","can-i-make-soul-md-bigger"],["accordionOpen","recommended-backup-strategy"],["accordionOpen","how-do-i-completely-uninstall-openclaw"],["accordionOpen","can-agents-work-outside-the-workspace"],["accordionOpen","remote-mode-where-is-the-session-store"]]
     source_hash: aadd91de8cbbba6319f4ce7058047f3d30586de92dd352b236b652e3caffdff5
     source_path: help/faq/where-things-live-on-disk.md
     workflow: 17
@@ -48,7 +49,7 @@ x-i18n:
     旧版 `auth-profiles.json` 文件由 `openclaw doctor --fix` 导入；
     新登录会写入 SQLite。智能体本地配置档案会覆盖作为读取后备的
     共享基础配置。较早的安装会将该共享存储保留在主智能体的数据库中，直到
-    doctor 将其迁移；参见[认证凭据语义](/zh-CN/auth-credential-semantics#agent-copy-portability)。
+    doctor 将其迁移；参见[认证凭据语义](https://docs.openclaw.ai/auth-credential-semantics#agent-copy-portability)。
 
     你的**工作区**（AGENTS.md、记忆文件、技能等）是独立的，通过 `agents.defaults.workspace` 配置（默认：`~/.openclaw/workspace`）。
 

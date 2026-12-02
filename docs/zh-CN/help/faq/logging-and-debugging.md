@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Logging and debugging"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","where-are-logs"],["accordionOpen","how-do-i-start-stop-restart-the-gateway-service"],["accordionOpen","i-closed-my-terminal-on-windows-how-do-i-restart-openclaw"],["accordionOpen","the-gateway-is-up-but-replies-never-arrive-what-should-i-check"],["accordionOpen","disconnected-from-gateway-no-reason-what-now"],["accordionOpen","telegram-setmycommands-fails-what-should-i-check"],["accordionOpen","tui-shows-no-output-what-should-i-check"],["accordionOpen","how-do-i-completely-stop-then-start-the-gateway"],["accordionOpen","eli5-openclaw-gateway-restart-vs-openclaw-gateway"],["accordionOpen","fastest-way-to-get-more-details-when-something-fails"]]
     source_hash: 460ef3377da5056a406a6929e457c521807d0f3e4fdcebf1fdfde49f5e5172b1
     source_path: help/faq/logging-and-debugging.md
     workflow: 17
@@ -18,7 +19,7 @@ x-i18n:
 
 <AccordionGroup>
   <Accordion title="日志在哪里？">
-    文件日志（结构化）：位于所选状态目录下的 `logs/openclaw-YYYY-MM-DD.log`，命名配置档案则使用 `logs/openclaw-<profile>-YYYY-MM-DD.log`。备用位置参见[日志位置](/zh-CN/logging#where-logs-live)。通过 `logging.file` 设置固定路径；通过 `logging.level` 设置文件日志级别；通过 `--verbose` 和 `logging.consoleLevel` 设置控制台输出的详细程度。
+    文件日志（结构化）：位于所选状态目录下的 `logs/openclaw-YYYY-MM-DD.log`，命名配置档案则使用 `logs/openclaw-<profile>-YYYY-MM-DD.log`。备用位置参见[日志位置](https://docs.openclaw.ai/logging#where-logs-live)。通过 `logging.file` 设置固定路径；通过 `logging.level` 设置文件日志级别；通过 `--verbose` 和 `logging.consoleLevel` 设置控制台输出的详细程度。
 
     最快的实时日志查看方式：
 

@@ -58,7 +58,7 @@ JSON 将该结果包含在 `gatewayRuntime` 中，不可用时则为 `null`。
 | `hook-only`         | 只有钩子，没有能力、工具、命令、服务或路由 |
 | `non-capability`    | 有工具/命令/服务，但没有能力                       |
 
-有关能力模型的更多信息，请参阅[插件形态](/zh-CN/plugins/architecture#plugin-shapes)。
+有关能力模型的更多信息，请参阅[插件形态](https://docs.openclaw.ai/plugins/architecture#plugin-shapes)。
 
 <Note>
 `--json` 标志会输出适用于脚本处理和审计的机器可读报告。`inspect --all` 会呈现一张覆盖所有插件的表格，包含形态、能力种类、兼容性提示、捆绑包能力和钩子摘要等列。`info` 是 `inspect` 的别名。

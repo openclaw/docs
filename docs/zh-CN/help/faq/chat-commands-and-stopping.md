@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Chat commands, aborting tasks, and \"it will not stop\""]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-do-i-stop-internal-system-messages-from-showing-in-chat"],["accordionOpen","how-do-i-stop-cancel-a-running-task"],["accordionOpen","how-do-i-send-a-discord-message-from-telegram-cross-context-messaging-denied"],["accordionOpen","why-does-it-feel-like-the-bot-ignores-rapid-fire-messages"]]
     source_hash: b660557067e25f4bcda5e29f233ed6669099d7f927a710086f308ef3ebf86348
     source_path: help/faq/chat-commands-and-stopping.md
     workflow: 17
@@ -30,7 +31,7 @@ x-i18n:
 
     如果仍有过多消息：检查控制界面中的会话设置，将详细输出设为**继承**；确认你使用的机器人配置文件中没有配置 `verboseDefault: "on"`。
 
-    文档：[思考与详细输出](/zh-CN/tools/thinking)、[安全](/zh-CN/gateway/security/index#reasoning-and-verbose-output-in-groups)。
+    文档：[思考与详细输出](/zh-CN/tools/thinking)、[安全](https://docs.openclaw.ai/gateway/security#reasoning-and-verbose-output-in-groups)。
 
   </Accordion>
 

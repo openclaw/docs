@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Sandboxing and memory"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","is-there-a-dedicated-sandboxing-doc"],["accordionOpen","docker-feels-limited-how-do-i-enable-full-features"],["accordionOpen","can-i-keep-dms-personal-but-make-groups-public-sandboxed-with-one-agent"],["accordionOpen","how-do-i-bind-a-host-folder-into-the-sandbox"],["accordionOpen","how-does-memory-work"],["accordionOpen","memory-keeps-forgetting-things-how-do-i-make-it-stick"],["accordionOpen","does-memory-persist-forever-what-are-the-limits"],["accordionOpen","does-semantic-memory-search-require-an-openai-api-key"]]
     source_hash: 3ccccddbdc6ebb54cbb4ddb8ca8b5dcfd9d31ff46cbfe089eca320950b2b5b4f
     source_path: help/faq/sandboxing-and-memory.md
     workflow: 17
@@ -35,7 +36,7 @@ x-i18n:
   <Accordion title="1 つのエージェントで、DM は個人用のまま、グループは公開用としてサンドボックスで実行できますか？">
     はい。非公開のやり取りが **DM**、公開のやり取りが**グループ**であれば可能です。`agents.defaults.sandbox.mode: "non-main"` を設定すると、グループやチャンネルのセッション（メイン以外のキー）は設定されたサンドボックスバックエンドで実行され、メインの DM セッションは引き続きホスト上で実行されます。Docker には `backend: "docker"`、Podman には `backend: "podman"` を選択します。`tools.sandbox.tools` を使用して、サンドボックス内のセッションで利用できるツールを制限します。
 
-    セットアップ手順: [グループ: 個人用 DM + 公開グループ](/ja-JP/channels/groups#pattern-personal-dms-public-groups-single-agent)。設定キーのリファレンス: [ゲートウェイ設定](/ja-JP/gateway/config-agents/sandbox#agentsdefaultssandbox)。
+    セットアップ手順: [グループ: 個人用 DM + 公開グループ](/ja-JP/channels/groups#pattern-personal-dms-public-groups-single-agent)。設定キーのリファレンス: [ゲートウェイ設定](https://docs.openclaw.ai/gateway/config-agents/sandbox#agentsdefaultssandbox)。
 
   </Accordion>
 
@@ -44,7 +45,7 @@ x-i18n:
 
     OpenClaw は、正規化されたパスと、既存の最も深い祖先を通じて解決した実際のパスの両方に対してバインド元を検証します。そのため、パスの最後の要素がまだ存在しない場合でも、親のシンボリックリンクを利用した境界の逸脱は拒否されます。
 
-    [サンドボックス](/ja-JP/gateway/sandboxing#multiple-folders-for-one-agent)および[サンドボックス・ツールポリシー・昇格権限の違い](/ja-JP/gateway/sandbox-vs-tool-policy-vs-elevated#bind-mounts-security-quick-check)を参照してください。
+    [サンドボックス](https://docs.openclaw.ai/gateway/sandboxing#multiple-folders-for-one-agent)および[サンドボックス・ツールポリシー・昇格権限の違い](https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated#bind-mounts-security-quick-check)を参照してください。
 
   </Accordion>
 

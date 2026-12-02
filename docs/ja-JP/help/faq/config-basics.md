@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Config basics"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","what-format-is-the-config-where-is-it"],["accordionOpen","i-set-gateway-bind-lan-or-tailnet-and-now-nothing-listens-the-ui-says-unauthorized"],["accordionOpen","why-do-i-need-a-token-on-localhost-now"],["accordionOpen","do-i-have-to-restart-after-changing-config"],["accordionOpen","how-do-i-enable-web-search-and-web-fetch"],["accordionOpen","config-apply-wiped-my-config-how-do-i-recover-and-avoid-this"],["accordionOpen","how-do-i-run-a-central-gateway-with-specialized-workers-across-devices"],["accordionOpen","can-the-openclaw-browser-run-headless"],["accordionOpen","how-do-i-use-brave-for-browser-control"]]
     source_hash: 0e6e60fa8e3b972b1773228cf17c792bdd5f5318a689524cc4d79086dc982006
     source_path: help/faq/config-basics.md
     workflow: 17
@@ -140,7 +141,7 @@ x-i18n:
 
     防止方法: 小さな変更には`openclaw config set`、対話的な編集には`openclaw configure`、不慣れなパスの調査には`config.schema.lookup`（浅い階層のスキーマノードと直下の子要素の概要を返します）、RPCによる部分編集には`config.patch`を使用します。`config.apply`は設定全体を置き換える場合に限って使用してください。エージェント向けの`gateway`ランタイムツールは、従来の`tools.bash.*`エイリアス経由でも、`tools.exec.ask` / `tools.exec.security`の書き換えを拒否します。
 
-    ドキュメント: [設定](/ja-JP/cli/config)、[設定の構成](/ja-JP/cli/configure)、[ゲートウェイのトラブルシューティング](/ja-JP/gateway/troubleshooting#gateway-rejected-invalid-config)、[診断ツール](/ja-JP/gateway/doctor)。
+    ドキュメント: [設定](/ja-JP/cli/config)、[設定の構成](/ja-JP/cli/configure)、[ゲートウェイのトラブルシューティング](https://docs.openclaw.ai/gateway/troubleshooting#gateway-rejected-invalid-config)、[診断ツール](/ja-JP/gateway/doctor)。
 
   </Accordion>
 

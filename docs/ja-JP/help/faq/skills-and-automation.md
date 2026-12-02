@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Skills and automation"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-do-i-customize-skills-without-keeping-the-repo-dirty"],["accordionOpen","can-i-load-skills-from-a-custom-folder"],["accordionOpen","how-can-i-use-different-models-or-settings-for-different-tasks"],["accordionOpen","the-bot-freezes-while-doing-heavy-work-how-do-i-offload-that"],["accordionOpen","how-do-thread-bound-subagent-sessions-work-on-discord"],["accordionOpen","a-subagent-finished-but-the-completion-update-went-to-the-wrong-place-or-never-posted-what-should-i-check"],["accordionOpen","cron-or-reminders-do-not-fire-what-should-i-check"],["accordionOpen","cron-fired-but-nothing-was-sent-to-the-channel-why"],["accordionOpen","why-did-an-isolated-cron-run-switch-models-or-retry-once"],["accordionOpen","how-do-i-install-skills-on-linux"],["accordionOpen","can-openclaw-run-tasks-on-a-schedule-or-continuously-in-the-background"],["accordionOpen","can-i-run-apple-macos-only-skills-from-linux"],["accordionOpen","do-you-have-a-notion-or-heygen-integration"],["accordionOpen","how-do-i-use-my-existing-signed-in-chrome-with-openclaw"]]
     source_hash: 46b040c48064d7a6ccdc2508881a3644636eae4ac229914ff9c0c7c8ff94bd6e
     source_path: help/faq/skills-and-automation.md
     workflow: 17

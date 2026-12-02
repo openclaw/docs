@@ -264,7 +264,7 @@ clawhub --workdir ~/.openclaw uninstall @owner/my-skill
 clawhub --workdir "$OPENCLAW_STATE_DIR" uninstall @owner/my-skill
 ```
 
-默认的[技能监视器](/zh-CN/tools/skills#snapshots-and-refresh)会在智能体的下一轮运行中检测到
+默认的[技能监视器](https://docs.openclaw.ai/tools/skills#snapshots-and-refresh)会在智能体的下一轮运行中检测到
 技能已移除。如果已禁用监视，请启动新会话。
 
 ## 个人技能库
@@ -364,7 +364,7 @@ openclaw skills library refresh --session <session-key> --skill-id <skill-id>
 将所有权转移给团队需要管理员权限。保存操作默认对
 新会话生效。对于现有会话，需显式附加或刷新
 已选技能。移除技能会保留已选择的修订版本。参见
-[个人技能库的所有权与修订版本](/zh-CN/tools/skills#personal-skills-on-a-shared-gateway)。
+[个人技能库的所有权与修订版本](https://docs.openclaw.ai/tools/skills#personal-skills-on-a-shared-gateway)。
 
 ## 技能工坊
 

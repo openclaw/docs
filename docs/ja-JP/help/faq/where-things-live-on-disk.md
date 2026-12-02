@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Where things live on disk"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","is-all-data-used-with-openclaw-saved-locally"],["accordionOpen","where-does-openclaw-store-its-data"],["accordionOpen","where-should-agents-md-soul-md-user-md-memory-md-live"],["accordionOpen","can-i-make-soul-md-bigger"],["accordionOpen","recommended-backup-strategy"],["accordionOpen","how-do-i-completely-uninstall-openclaw"],["accordionOpen","can-agents-work-outside-the-workspace"],["accordionOpen","remote-mode-where-is-the-session-store"]]
     source_hash: aadd91de8cbbba6319f4ce7058047f3d30586de92dd352b236b652e3caffdff5
     source_path: help/faq/where-things-live-on-disk.md
     workflow: 17
@@ -48,7 +49,7 @@ x-i18n:
     従来の`auth-profiles.json`ファイルは`openclaw doctor --fix`によってインポートされます。
     新しいログインではSQLiteに書き込まれます。エージェントローカルのプロファイルは、共有のリードスルー
     ベースより優先されます。古いインストールでは、doctorが再配置するまで、その共有ストアはメインエージェントのデータベース内に
-    保持されます。[認証資格情報のセマンティクス](/ja-JP/auth-credential-semantics#agent-copy-portability)を参照してください。
+    保持されます。[認証資格情報のセマンティクス](https://docs.openclaw.ai/auth-credential-semantics#agent-copy-portability)を参照してください。
 
     **ワークスペース**（AGENTS.md、メモリファイル、スキルなど）は別にあり、`agents.defaults.workspace`で設定します（デフォルト: `~/.openclaw/workspace`）。
 

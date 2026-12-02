@@ -264,7 +264,7 @@ CLI 保存 Markdown 报告时，会输出报告路径和一条**读取报告**�
 
 OpenClaw 2026.9.2 可以在旧记录仍处于运行状态时准入新的 CLI 更新。
 长时间无活动的记录不会阻止更新程序通过准入。请正常升级。如果状态查询仍显示旧运行，请从更新后的安装中运行
-`openclaw update repair`。参见[更新](/zh-CN/install/updating#stale-update-history)。
+`openclaw update repair`。参见[更新](https://docs.openclaw.ai/install/updating#stale-update-history)。
 
 聊天中的完成通知会简要说明结果和下一步操作。要查看诊断信息和恢复说明，请在控制界面中打开**设置 → 更新**，或在终端运行
 `openclaw update status`。面向用户的状态输出、控制界面的更新视图和 `openclaw status` 更新行都会使用详细报告，更新成功时也是如此。
@@ -497,7 +497,7 @@ Doctor 会指出被废弃的运行，并说明为何无法确定其最终结果�
 仅凭一条旧的 `requested` 记录行无法证明其更新程序已经退出。2026.9.2
 更新程序在记录第一个暂存步骤之前，可能仍在等待软件包管理器或软件包注册表的预检完成。
 显式恢复其陈旧记录行之前，请先停止尚未写入记录的旧更新程序。
-请参阅[数据库架构](/zh-CN/reference/database-schemas#update-run-ledger)。
+请参阅[数据库架构](https://docs.openclaw.ai/reference/database-schemas#update-run-ledger)。
 
 运行会记录从发出服务停止请求到验证 Gateway 正在运行这段时间的
 `downtimeMs`。暂存、候选版本验证和激活前修复均不计入。验证
@@ -515,6 +515,6 @@ Doctor 会指出被废弃的运行，并说明为何无法确定其最终结果�
 Doctor 会报告这次延迟。新的 Gateway 已在使用迁移后的内容，
 并会在达到时限后发布架构版本。智能体数据库迁移待完成、缺少状态元数据
 或内容迁移失败时，仍会生成 `update-schema-bump-unfenced`，并附上
-[手动更新命令](/zh-CN/install/updating#updating-from-2026.9.2-across-a-schema-bump)。
+[手动更新命令](https://docs.openclaw.ai/install/updating#updating-from-2026.9.2-across-a-schema-bump)。
 有关确切的发布规则以及旧版 CLI 停滞时其最终报告仍面临的风险，
-请参阅[数据库架构](/zh-CN/reference/database-schemas#schema-bumps-and-older-updaters)。
+请参阅[数据库架构](https://docs.openclaw.ai/reference/database-schemas#schema-bumps-and-older-updaters)。

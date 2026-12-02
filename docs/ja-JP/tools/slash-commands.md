@@ -11,6 +11,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Three command types","## Fork a conversation","## Configuration","## Command list","### Core commands","### Bundled plugin commands","### Skill commands","## `/tools`: what the agent can use now","## `/loop`: recurring conversation work","## `/model`: model selection","## `/config`: on-disk config writes","## `/mcp`: MCP server config","## `/debug`: runtime-only overrides","## `/plugins`: plugin management","## `/trace`: plugin trace output","## `/btw`: side questions","## Surface notes","## Provider usage and status","## Related"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","directive-behavior-details"],["accordionOpen","sessions-and-runs"],["accordionOpen","model-and-run-controls"],["accordionOpen","verbose-trace-fast-reasoning-safety"],["accordionOpen","model-switching-details"],["accordionOpen","discovery-and-status"],["accordionOpen","skills-allowlists-approvals"],["accordionOpen","subagents-and-acp"],["accordionOpen","owner-only-writes-and-admin"],["accordionOpen","voice-tts-channel-control"],["accordionOpen","skill-command-dispatch"],["accordionOpen","native-command-arguments"],["accordionOpen","session-scoping-per-surface"],["accordionOpen","slack-specifics"],["accordionOpen","fast-path-and-inline-shortcuts"],["accordionOpen","argument-notes"]]
     source_hash: dbbd6987c29a77dd4b212e4e17e4214c612b76cc88f7c0a888ed91a08fd15bd6
     source_path: tools/slash-commands.md
     workflow: 17
@@ -363,7 +364,7 @@ Gateway 管理者にセッションのリセットを依頼するか、コマン
 
       </Accordion>
       <Accordion title="モデル切り替えの詳細">
-        - モデルはセッションの作成時に選択することを推奨する。モデルによってコンテキストの上限、プロンプトやツールの挙動、プロンプトキャッシュの挙動が異なる場合があるため、既存のセッションでモデルを変更するのは高度な操作となる。[セッションのモデルを選択する](/ja-JP/concepts/models#choose-a-model-for-a-session)を参照。
+        - モデルはセッションの作成時に選択することを推奨する。モデルによってコンテキストの上限、プロンプトやツールの挙動、プロンプトキャッシュの挙動が異なる場合があるため、既存のセッションでモデルを変更するのは高度な操作となる。[セッションのモデルを選択する](https://docs.openclaw.ai/concepts/models#choose-a-model-for-a-session)を参照。
 
         **適用範囲の概要**。`-s` はこのセッションのみを変更し、`-a` はエージェントのデフォルトも更新し、`-g` は共有のグローバルデフォルトも更新する。フラグを指定しない場合、`agents.defaults.modelSelectionScope` が設定されていれば、その設定が適用される。省略した場合は、このセッションのみが変更される。
 
@@ -458,7 +459,7 @@ Gateway 管理者にセッションのリセットを依頼するか、コマン
     通知がスキップされた場合、結果は更新の実行記録と
     コントロール UI に残り、通知が別のチャットに転送されることはない。内部セッションでは
     会話記録に通知を受け取れる。詳細は
-    [チャットからの更新](/ja-JP/install/updating#from-chat)を参照。
+    [チャットからの更新](https://docs.openclaw.ai/install/updating#from-chat)を参照。
 
   </Accordion>
 
@@ -479,7 +480,7 @@ Gateway 管理者にセッションのリセットを依頼するか、コマン
 | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `/dreaming [on\|off\|status\|help]`                                                 | メモリのドリーミングを切り替える（オーナーまたはゲートウェイ管理者）。[ドリーミング](/ja-JP/concepts/dreaming)を参照                                                                                                            |
 | `/pair [qr\|status\|pending\|approve\|cleanup\|notify]`                             | デバイスのペアリングを管理する。[ペアリング](/ja-JP/channels/pairing)を参照                                                                                                                                        |
-| [`/voice`](/ja-JP/nodes/talk#choose-a-talk-voice-from-chat) `status\|list\|set <voiceId>` | Talk の音声設定を管理する。Discord でのネイティブ名は `/talkvoice`                                                                                                                                    |
+| [`/voice`](https://docs.openclaw.ai/nodes/talk#choose-a-talk-voice-from-chat) `status\|list\|set <voiceId>` | Talk の音声設定を管理する。Discord でのネイティブ名は `/talkvoice`                                                                                                                                    |
 | `/codex <action> ...`                                                               | Codex の app-server ハーネスへの紐付け、実行中の指示、状態の確認を行う（status、threads、resume、model、fast、permissions、compact、review、mcp、skills など）。[Codex ハーネス](/ja-JP/plugins/codex-harness)を参照 |
 
 LINE 専用: `/card ...`（リッチカードのプリセット。[LINE](/ja-JP/channels/line) を参照）
@@ -655,7 +656,7 @@ Telegramのモデル一覧ではコールバックボタンを使用する。選
 `/plugins enable|disable` と `/plugins install` は、稼働中の Gateway の
 プラグインライフサイクルを通じて変更を適用し、Gateway を再起動せずにランタイムへの適用結果を報告します。
 新しいエージェントターンでは、更新されたプラグインランタイムが使用されます。
-[変更の適用と検査](/ja-JP/plugins/manage-plugins#apply-changes-and-inspect)を参照してください。
+[変更の適用と検査](https://docs.openclaw.ai/plugins/manage-plugins#apply-changes-and-inspect)を参照してください。
 
 パッケージ指定では、デフォルトで ClawHub が使用されます。バージョンやタグを付けずにプラグイン ID だけを指定した場合は、
 同梱プラグインや公式カタログ向けの CLI ショートカットが引き続き有効です。npm を明示的に選択するには `npm:<package>` を使用します。
@@ -728,7 +729,7 @@ TUI と
     - **Telegram のネイティブコマンド：**テキストコマンドと同様に、チャットセッションで実行されます。
     - 共通の返信ディスパッチ処理を経由するネイティブコマンドは、コマンド送信元のセッションがアーカイブされている場合、実行前にそのセッションを元の場所で復元します。セッション ID と履歴は保持されます。再起動時の復旧用トゥームストーン、アクティブなワーカー配置、人間以外からのリクエストや認可されていないリクエストは引き続きブロックされ、復旧手順が案内されます。アーカイブと保持のポリシーに変更はありません。Discord でステータス表示や選択画面を直接開くショートカットは、このディスパッチ経路を使用しません。
     - **`/login`** を使用するには、プライベートチャットまたはコントロール UI のセッションが必要です。サインインを開始せずにプロバイダーのボタンを表示します。API キーの設定とローカルセットアップは、コントロール UI に引き継がれます。`/login codex` は引き続き OpenAI のデバイスペアリングを選択します。再試行を案内するメッセージには、使用する接続コマンドが明記されます。
-    - **`/login openrouter`** は、Gateway の管理対象 HTTPS アドレスを経由して、ブラウザーでサインインするためのアクションを送信します。ブラウザーでアクセスを承認してから、チャットに戻って保存された結果を確認します。アドレスの要件については、[OpenRouter](/ja-JP/providers/openrouter#getting-started)を参照してください。保留中のサインインを取り消すには、`/login cancel` を使用します。
+    - **`/login openrouter`** は、Gateway の管理対象 HTTPS アドレスを経由して、ブラウザーでサインインするためのアクションを送信します。ブラウザーでアクセスを承認してから、チャットに戻って保存された結果を確認します。アドレスの要件については、[OpenRouter](https://docs.openclaw.ai/providers/openrouter#getting-started)を参照してください。保留中のサインインを取り消すには、`/login cancel` を使用します。
     - ログイン後、モデル制限によってそのプロバイダーのすべてのモデルが非表示になっている場合、OpenClaw はそれらのモデルに `<provider>/*` を追加し、その旨を完了メッセージに記載します。そのプロバイダーのモデルがすでに一部指定されている制限は変更されません。
     - チャットからのログインでは、保存された認証情報が実行中の Gateway に直接適用されます。サインイン状態を確認できない場合は、`/login refresh` に続けて `/models` を使用します。再認証は不要です。
     - **`/stop`** はアクティブなチャットセッションを対象とし、選択した実行を中止して、その実行の通常の Gateway コマンドやサンドボックスコマンドを停止します。すでにプロセスハンドルを返したコマンドも対象です。停止処理がキャンセルの準備をしている間、後続のモデル実行、コマンド、キューに入っている入力には影響しません。コマンドのクリーンアップが完了するまで待機し、完了を確認できない場合はエラーを報告します。`background: true` で起動したサービスは実行を続けるため、それぞれのプロセスハンドルを使用して個別に停止します。

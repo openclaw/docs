@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Security and access control"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","is-it-safe-to-expose-openclaw-to-inbound-dms"],["accordionOpen","is-prompt-injection-only-a-concern-for-public-bots"],["accordionOpen","is-openclaw-less-safe-because-it-uses-typescript-node-instead-of-rust-wasm"],["accordionOpen","i-saw-reports-about-exposed-openclaw-instances-what-should-i-check"],["accordionOpen","are-clawhub-skills-and-third-party-plugins-safe-to-install"],["accordionOpen","should-my-bot-have-its-own-email-github-account-or-phone-number"],["accordionOpen","can-i-give-it-autonomy-over-my-text-messages-and-is-that-safe"],["accordionOpen","can-i-use-cheaper-models-for-personal-assistant-tasks"],["accordionOpen","i-ran-start-in-telegram-but-did-not-get-a-pairing-code"],["accordionOpen","whatsapp-will-it-message-my-contacts-how-does-pairing-work"]]
     source_hash: e150435fd7cd5d4235d158b39192682e2bead482162cc1813db7f6a352224c5d
     source_path: help/faq/security-and-access-control.md
     workflow: 17

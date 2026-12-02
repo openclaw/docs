@@ -298,7 +298,7 @@ JSON には `runStatusError` が含まれ、実行に関するフィールドは
 
 OpenClaw 2026.9.2 では、古い行が実行中のままでも、新しい CLI 更新を受け付けられます。
 アクティビティが途絶えた行がアップデーターの受け付けを妨げることはありません。通常どおりにアップグレードし、古い実行が引き続きステータスに表示される場合は、
-更新済みのインストールから `openclaw update repair` を実行します。[更新](/ja-JP/install/updating#stale-update-history)を参照してください。
+更新済みのインストールから `openclaw update repair` を実行します。[更新](https://docs.openclaw.ai/install/updating#stale-update-history)を参照してください。
 
 チャットの完了通知には、簡潔な結果と次の手順が表示されます。診断情報と復旧手順を確認するには、
 Control UI で **設定 → 更新** を開くか、ターミナルで `openclaw update status` を実行します。
@@ -539,7 +539,7 @@ Doctorは放棄された実行を特定し、その結果を確定できない�
 古い `requested` の行だけでは、そのアップデーターが終了したことの証明にはなりません。2026.9.2の
 アップデーターは、最初のステージング手順を記録する前に、パッケージマネージャーまたは
 レジストリの事前チェックの完了を待っている場合があります。実行手順が記録されていない旧アップデーターは、
-古くなった行を明示的に復旧する前に停止してください。[データベーススキーマ](/ja-JP/reference/database-schemas#update-run-ledger)を参照してください。
+古くなった行を明示的に復旧する前に停止してください。[データベーススキーマ](https://docs.openclaw.ai/reference/database-schemas#update-run-ledger)を参照してください。
 
 実行には、サービスの停止を要求してからGatewayの稼働が
 確認されるまでの `downtimeMs` が記録されます。ステージング、候補の検証、アクティブ化前の修復は対象外です。検証の
@@ -559,7 +559,7 @@ Doctorは放棄された実行を特定し、その結果を確定できない�
 すでに移行済みの内容を使用しており、期限が過ぎるとバージョンを公開します。
 エージェントデータベースの移行が保留中の場合、状態のメタデータが欠落している場合、
 または内容の移行が失敗した場合は、引き続き `update-schema-bump-unfenced` が出力され、
-[手動更新コマンド](/ja-JP/install/updating#updating-from-2026.9.2-across-a-schema-bump)が示されます。
-[データベーススキーマ](/ja-JP/reference/database-schemas#schema-bumps-and-older-updaters)では、
+[手動更新コマンド](https://docs.openclaw.ai/install/updating#updating-from-2026.9.2-across-a-schema-bump)が示されます。
+[データベーススキーマ](https://docs.openclaw.ai/reference/database-schemas#schema-bumps-and-older-updaters)では、
 バージョン公開の正確なルールと、処理が止まった旧CLIの最終レポートに残るリスクを
 説明しています。

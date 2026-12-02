@@ -8,6 +8,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Media and attachments"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","my-skill-generated-an-image-pdf-but-nothing-was-sent"]]
     source_hash: 3f4cba95ee31590140990697f624fb7d87c9f37990a4bb293f73951a45d92df1
     source_path: help/faq/media-and-attachments.md
     workflow: 17

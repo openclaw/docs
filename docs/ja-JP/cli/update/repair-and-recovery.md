@@ -54,7 +54,7 @@ Codex、OpenCode、Piの順で選ばれて起動します。取得済みの更�
 非対話セッション（入力または出力のパイプ接続を含む）を使用した更新は、診断情報を収集し、
 外部のコーディングエージェントを起動せずに引き継ぎ用コマンドを出力します。対象となる
 失敗では、更新の所有権とサービスの補償処理が確定した後に、設定された推論環境で
-[失敗後のトリアージ](/ja-JP/install/updating#unattended-repair-on-your-own-inference)を開始できます。`--json`を使用すると、トリアージの出力は標準エラー出力に送られるため、標準出力には
+[失敗後のトリアージ](https://docs.openclaw.ai/install/updating#unattended-repair-on-your-own-inference)を開始できます。`--json`を使用すると、トリアージの出力は標準エラー出力に送られるため、標準出力には
 元の更新結果が保持されます。診断情報の収集に失敗しても、更新の
 失敗が隠されることはありません。
 
@@ -290,7 +290,7 @@ Doctorを新たに起動する前です。すでに最新で、これらのい�
 Doctorは警告を出し、既存のメンテナンスおよび更新の
 所有権の下で修復を続行します。必須の移行バックアップは、引き続き必要です。
 完全な復旧用コピーが必要な場合は、アップグレード前に
-[検証済みのバックアップ](/ja-JP/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)を取得してください。
+[検証済みのバックアップ](https://docs.openclaw.ai/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)を取得してください。
 
 #### 移行時の保持状態を検査する
 
@@ -440,7 +440,7 @@ Linux および macOS ホストでは更新が復旧を完了します。Windows
 この名前を持つディレクトリがどちらの形式にも一致しない場合、そのディレクトリは保持され、
 OpenClaw の更新プログラムが作成したランタイムに一致しないと報告されます。OpenClaw が削除することはありません。
 アンインストール前に `openclaw doctor --fix` を実行してください。Windows で手動削除するには、
-拡張長パスのプレフィックスが必要です（[アンインストール](/ja-JP/install/uninstall#remove-the-cli)）。準備が未完了の場合は、
+拡張長パスのプレフィックスが必要です（[アンインストール](https://docs.openclaw.ai/install/uninstall#remove-the-cli)）。準備が未完了の場合は、
 引き続き、可能な限り即座にクリーンアップを行います。処理を完了できていないワーカーは、
 失敗理由とともにランタイムを保持します。クリーンアップの警告が、元の更新結果に
 置き換わることはありません。先行する終了コードが非ゼロであれば、ワーカーの処理完了を待つ間も非ゼロのままです。
@@ -686,10 +686,10 @@ CLIを使用してください。元の封印済みヘルパーには、元の�
 その後の更新を許可する根拠としても使用されません。未完了の操作には引き続き互換性のある
 復旧所有者が必要です。この動作によって、すでにブロックされている古いCLIに
 新しい修復実装が提供されるわけではありません。完了済みの`anchor-retired`履歴については、
-[独立ヘルパーによる復旧](/ja-JP/install/updating#recover-a-completed-receipt-with-an-older-updater)
+[独立ヘルパーによる復旧](https://docs.openclaw.ai/install/updating#recover-a-completed-receipt-with-an-older-updater)
 を使用すると、レシートを保持し、インストールを置き換えることなく
 元のアップデーターのブロックを解除できます。限定された条件で検証済みの、再マウントされた`publishing`の場合は、
-[独立した確定処理専用の修復](/ja-JP/install/updating#recover-an-unfinished-publication-after-a-remount)
+[独立した確定処理専用の修復](https://docs.openclaw.ai/install/updating#recover-an-unfinished-publication-after-a-remount)
 でも、パッケージを置き換えることなく、古いアップデーターの最初の段階のブロックを解除できます。
 その他の未完了の復旧には、引き続き元の所有者が必要です。
 
@@ -1295,7 +1295,7 @@ Doctor や起動時の移行によって生成された検証済みの元デー�
 検証がない場合、たとえば `--no-restart` の後では、完了したばかりの更新のキャプチャは、
 その更新が修復または有効化の前に失敗した場合を除き、
 **後の成功した更新**によって置き換えられるまで残ります。ダウングレードできるようにするには、更新前に
-[検証済みのバックアップ](/ja-JP/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)を
+[検証済みのバックアップ](https://docs.openclaw.ai/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)を
 作成してください。同一性のチェックは変わりません。未完了の実行、保留中の
 復旧、未解決の失敗またはロールバックに関連するキャプチャ、孤立したコピーやマニフェストに記載されていないコピー、
 処理が阻まれている成果物は残ります。単独実行された Doctor のキャプチャには Doctor のルールが適用されます。
@@ -1654,6 +1654,6 @@ JSON の結果には `stateDir`、`status`、`artifacts`、`missingOriginals`、
 Doctor の復元では、意図的に廃棄された原本と保留中のクリーンアップが
 明示的に報告されます。更新もクリーンアップも、状態全体のバックアップを自動作成することはありません。
 これらの復旧用原本は、**アップグレード前の完全なバックアップではありません**。バックアップの対象範囲については、
-[更新前：検証済みのバックアップを作成する](/ja-JP/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)
-を参照してください。保持された原本の復元については、[Doctor による復旧](/ja-JP/cli/doctor#session-sqlite-migration)
+[更新前：検証済みのバックアップを作成する](https://docs.openclaw.ai/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)
+を参照してください。保持された原本の復元については、[Doctor による復旧](https://docs.openclaw.ai/cli/doctor#session-sqlite-migration)
 を参照してください。

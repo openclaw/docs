@@ -1080,7 +1080,7 @@ Doctor が中断された場合は、引き続き書き込みを行うプロセ�
 | `--timeout <seconds>`                            | 更新先の解決、準備、再起動の追跡を含む、更新全体の時間制限を秒単位で指定します。省略すると、リリースの準備には45分の期限が適用され、チェックとランチャーによる試行にはそれぞれの制限が適用されます。                                                                                                                                                                          |
 | `--drain-timeout <seconds>`                      | イミュータブルなインストールでのみ、候補のチェックや準備状態の期限とは独立して、中断前のドレインの時間制限を上書きします。`update recover` でも受け付けます。正常に復旧する場合は、プロセスが停止されることはありません。                                                                                                                                                                              |
 | `--yes`                                          | 確認プロンプト（ダウングレードの確認など）をスキップします。                                                                                                                                                                                                                                                                                                                                  |
-| `--reapply-local-overrides`                      | 現在、リリースを事前準備する方式の更新では受け付けません。編集内容を保存し、このフラグなしで更新してから、[上書きを手動で再適用](/ja-JP/install/updating#local-packaged-code-overrides)してください。                                                                                                                                                                                                                          |
+| `--reapply-local-overrides`                      | 現在、リリースを事前準備する方式の更新では受け付けません。編集内容を保存し、このフラグなしで更新してから、[上書きを手動で再適用](https://docs.openclaw.ai/install/updating#local-packaged-code-overrides)してください。                                                                                                                                                                                                                          |
 | `--accept-capabilities`                          | 更新後の同期時に、各プラグインについてレビュー済みの権限変更を承認します。承認の対象は準備済みの権限の範囲に厳密に限られます。権限チェックの無効化や、今後の変更に対する信頼の設定は行いません。                                                                                                                                                                                                |
 | `--full-integrity-check`                         | リリースを事前準備する方式の更新では受け付けません。移行に関するすべてのチェックを行うには、`openclaw doctor --fix --full-integrity-check` を別途使用してください。`update repair` では引き続き受け付けます。`update wizard` は選択された更新方式に従います。                                                                                                                                                                               |
 
@@ -1227,7 +1227,7 @@ Nix モード（`OPENCLAW_NIX_MODE=1`）では、変更を伴う `openclaw updat
 旧バージョンでは設定が壊れる可能性があるため、ダウングレードには確認が必要です。
 インストール環境ですでにセッションを SQLite に移行している場合は、ファイルベースの旧バージョンを起動する前に、
 アーカイブされた旧形式のトランスクリプトアーティファクトを復元してください。詳しくは
-[Doctor：セッションを SQLite に移行した後のダウングレード](/ja-JP/cli/doctor#downgrading-after-session-sqlite-migration)を参照してください。
+[Doctor：セッションを SQLite に移行した後のダウングレード](https://docs.openclaw.ai/cli/doctor#downgrading-after-session-sqlite-migration)を参照してください。
 </Warning>
 
 ## `update wizard`

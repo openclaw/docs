@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Sessions and multiple chats"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-do-i-start-a-fresh-conversation"],["accordionOpen","do-sessions-reset-automatically-if-i-never-send-new"],["accordionOpen","is-there-a-way-to-make-a-team-of-openclaw-instances-one-ceo-and-many-agents"],["accordionOpen","why-did-context-get-truncated-mid-task-how-do-i-prevent-it"],["accordionOpen","how-do-i-completely-reset-openclaw-but-keep-it-installed"],["accordionOpen","i-am-getting-context-too-large-errors-how-do-i-reset-or-compact"],["accordionOpen","why-am-i-seeing-llm-request-rejected-messages-content-tool-use-input-field-required"],["accordionOpen","why-am-i-getting-heartbeat-messages-every-30-minutes"],["accordionOpen","do-i-need-to-add-a-bot-account-to-a-whatsapp-group"],["accordionOpen","how-do-i-get-the-jid-of-a-whatsapp-group"],["accordionOpen","why-does-openclaw-not-reply-in-a-group"],["accordionOpen","do-groups-threads-share-context-with-dms"],["accordionOpen","how-many-workspaces-and-agents-can-i-create"],["accordionOpen","can-i-run-multiple-bots-or-chats-at-the-same-time-slack-and-how-should-i-set-that-up"]]
     source_hash: 0d729a6f1f8297272b34b64b2329dcf721b6f55b47e202ccca86f9ee13315b3e
     source_path: help/faq/sessions-and-chats.md
     workflow: 17

@@ -77,7 +77,7 @@ TypeScript 7.0.2，并将 `rootDir` 设置为 `src`，使编译后的入口保�
 `package.json.openclaw.controlUi` 中声明；`plugins build` 会写入不可变的打包
 资源及其清单声明。
 
-插件 API 处于[实验阶段](/zh-CN/plugins/sdk-overview#api-stability)。
+插件 API 处于[实验阶段](https://docs.openclaw.ai/plugins/sdk-overview#api-stability)。
 启用插件后，脚手架的原生浏览器 UI 默认可用；
 无需在实验室中选择启用。现有的高级禁用设置仍然有效。请参阅
 [启用自定义插件 UI](/plugins/feature-plugins#enable-custom-plugin-ui)。

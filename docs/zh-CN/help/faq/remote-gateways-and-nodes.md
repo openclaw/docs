@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Remote gateways and nodes"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-do-commands-propagate-between-telegram-the-gateway-and-nodes"],["accordionOpen","how-can-my-agent-access-my-computer-if-the-gateway-is-hosted-remotely"],["accordionOpen","tailscale-is-connected-but-i-get-no-replies-what-now"],["accordionOpen","can-two-openclaw-instances-talk-to-each-other-local-vps"],["accordionOpen","do-i-need-separate-vpses-for-multiple-agents"],["accordionOpen","is-there-a-benefit-to-using-a-node-on-my-personal-laptop-instead-of-ssh-from-a-vps"],["accordionOpen","do-nodes-run-a-gateway-service"],["accordionOpen","is-there-an-api-rpc-way-to-apply-config"],["accordionOpen","minimal-sane-config-for-a-first-install"],["accordionOpen","how-do-i-set-up-tailscale-on-a-vps-and-connect-from-my-mac"],["accordionOpen","how-do-i-connect-a-mac-node-to-a-remote-gateway-tailscale-serve"],["accordionOpen","should-i-install-on-a-second-laptop-or-just-add-a-node"]]
     source_hash: 1071e3e90290f4152302ad99c3b230410f53148d897cf7356e92fc5e83da8482
     source_path: help/faq/remote-gateways-and-nodes.md
     workflow: 17

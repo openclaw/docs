@@ -11,6 +11,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## What it does","### Validation and activation","#### Private rehearsal by older installed updaters","#### Inspection before staging","#### Owed steps","### Recovery limits","### Compatibility-checked package rollback","### Restart handoff","#### Update validation and service definitions","#### Shell installers","#### Linux without a service manager","#### Node runtime for package-manager updates","#### macOS LaunchAgent verification","#### When restart is skipped or fails","### Control-plane response shape","## Git checkout flow","### Channel selection","### Update steps","### Git checkouts that run from releases","## Plugin sync details","## Package-manager installs","### Replacing the package directory","### Release directories on OpenClaw-owned prefixes","### Local packaged overrides"]
     prompt_version: 32
+    source_component_anchors: [["stepOpen","verify-clean-worktree"],["stepOpen","resolve-the-target"],["stepOpen","build-a-candidate"],["stepOpen","validate-the-candidate"],["stepOpen","activate-and-verify"],["stepOpen","sync-plugins"]]
     source_hash: 2a9c71015c8ab435bf4f832d38a948e9e19b7a833ea31557d87b7f369e8286d9
     source_path: cli/update/how-updates-run.md
     workflow: 17
@@ -528,7 +529,7 @@ OAuth のみを使う環境や、プロバイダーの認証情報がない環�
 その初回更新で親プロセスが適用する期限は延長できない。
 以降の更新には、前述の新しいアップデーターの時間枠が適用される。
 2026.9.4 のリハーサルで5分以内にチェックを完了できないホストでは、
-引き続き[手動アップグレードによる復旧手順](/ja-JP/install/updating#alternative-re-run-the-installer)が必要となる。
+引き続き[手動アップグレードによる復旧手順](https://docs.openclaw.ai/install/updating#alternative-re-run-the-installer)が必要となる。
 
 コピーの前に、アップデーターは更新チェックに必要な共有およびエージェントの SQLite
 データベースファイル群、インストール済みプラグインのペイロードと依存関係ツリーの
@@ -645,14 +646,14 @@ Gateway の起動 ID は、最後の観測時点まで一致している必要�
 スキーマ契約が無効な場合は、引き続き有効化を拒否します。
 データベーススキーマの事前チェックでは、互換性のないダウングレードを引き続き拒否します。これらの古い更新先は、
 スキーマを変更しない自動ロールバックに対応していません。
-[ダウングレードの確定処理](/ja-JP/install/updating#roll-back-a-package-install)を参照してください。
+[ダウングレードの確定処理](https://docs.openclaw.ai/install/updating#roll-back-a-package-install)を参照してください。
 
 更新を阻止する検証エラーが発生した場合は、稼働中の Gateway を停止せずに
 ステージング済みの更新を破棄します。アップデーターは推論を実行せず、使い捨ての
 検証用コピーも修復しません。失敗した更新の処理が確定し、その所有権が解放された後に、
 条件を満たす失敗は事後のトリアージに進めます。トリアージでは元の失敗結果が保持されます。
 インストール環境を修復しても、その更新結果が成功に変わることはありません。
-[無人修復](/ja-JP/install/updating#unattended-repair-on-your-own-inference)を参照してください。
+[無人修復](https://docs.openclaw.ai/install/updating#unattended-repair-on-your-own-inference)を参照してください。
 
 公開済みの 2026.9.4 アップデーターは、引き続き候補版に推論を使う修復ワーカーを要求できます。
 候補版はその通信プロトコルを維持し、推論機能をロードしたりオペレーターの状態を変更したりせずに、修復を利用できないと返します。
@@ -961,7 +962,7 @@ Doctor が書き込み証跡を提示できない場合、ロールバックに�
 この保護は、実行中のアップデーターに備わる機能です。これをインストールしても 2026.9.1 または 2026.9.5 のドライバーに保護がさかのぼって適用されることはありません。修正済みのドライバーが実行する以降のパッケージ更新が保護されます。
 以前の全状態チェックポイントの記録を再適用することも、独立したバックアップの代わりになることもありません。
 検証に使用する非公開のスナップショットは、リハーサル用の使い捨てコピーです。
-大きな更新を行う前に、[検証済みの独立したバックアップ](/ja-JP/install/updating#before-updating-create-a-verified-backup)を作成します。
+大きな更新を行う前に、[検証済みの独立したバックアップ](https://docs.openclaw.ai/install/updating#before-updating-create-a-verified-backup)を作成します。
 
 スキーマや設定が不明または変更済みの場合、それを根拠に復元が許可されることはありません。
 互換性を確認できない場合、アップデーターはロールバックを拒否し、状態と保持済みのパッケージ関連ファイルを保存したうえで、失敗した操作を報告します。
@@ -984,7 +985,7 @@ finalize` を使っても、この拒否は回避できません。互換性の�
 有効化または検証中に初めて作成されたデータベースは、その種類について新しいインストールがサポートするスキーマバージョンを使用している場合に限り、スキーマに影響しないものとして扱われます。既存のデータベースが見つからない場合や、新規データベースが別のバージョンを使用している場合は、ロールバックできません。
 新規データベースは以前のパッケージでも読み取れる必要があります。読み取りに対応しているか不明な場合や互換性がない場合、ロールバックは `rollback-state-unverified` とともに拒否されます。
 アップデーターは以前の世代を復元し、その稼働を確認してから `rolled-back` を完了します。失敗したチェックは、その理由として記録に残します。
-復元とパッケージマネージャーの保護条件については、[自動ロールバック](/ja-JP/install/updating#automatic-schema-neutral-rollback)を参照してください。
+復元とパッケージマネージャーの保護条件については、[自動ロールバック](https://docs.openclaw.ai/install/updating#automatic-schema-neutral-rollback)を参照してください。
 新バージョンの Doctor 自身がメイン設定ファイルに対して行う移行は、新規インストール後の初回更新でもロールバックを妨げません。
 別個の `$include` ファイルでは、有効化前の設定内容が保持されている必要があります。
 Doctor が取得済みの更新前の設定を読み込んでおり、現在のファイルが Doctor の報告した出力と一致している必要があります。
@@ -996,7 +997,7 @@ Doctor が取得済みの更新前の設定を読み込んでおり、現在の�
 有効化時の Doctor 実行後に設定ファイルが変更された場合や、更新候補の起動前に移行済みデータベースを安全に復元できない場合は、`state-migrated-no-rollback` とともに自動ロールバックが拒否されます。
 アップデーターは失敗の結果と移行済みの状態を保持します。ロールバック自体が失敗した場合は、パッケージとサービスの復旧に関する診断情報が保持されます。
 失敗後に任意で実行できる[トリアージ](/cli/triage)は、更新の所有権とサービスの補償処理が確定してから開始されます。失敗した更新の記録を書き換えたり、新たに再起動を許可したりすることはありません。
-これらの一時的な検証用スナップショットには全状態が含まれていません。[ロールバック](/ja-JP/install/updating#rollback)を参照してください。
+これらの一時的な検証用スナップショットには全状態が含まれていません。[ロールバック](https://docs.openclaw.ai/install/updating#rollback)を参照してください。
 新バージョンの Doctor や起動時のチェックがスキーマ状態に書き込んだ可能性があり、その後に状態を検証できない場合、`rollback-state-unverified` とともにロールバックが拒否されます。状態が不明な場合は、スキーマに影響しないものとして扱われることはありません。
 新バージョンのプロセスがまだ状態を開いていない段階（たとえば、以前の Gateway が処理を継続したまま Git でリリースを切り替える場合）でストアを読み取れなければ、データに危険は及ばないため、警告を記録して更新を続行します。
 
@@ -1477,7 +1478,7 @@ Gateway がそのコミットで稼働している証拠がある場合に限り
 `doctor --fix` にも同じ処理が適用される。コア更新後の同期処理では、再起動前にインストールを試みる。
 対象を取得できない場合は、その名前を明記した警告を残し、コアの更新を続行する。既存の記録にある
 レジストリとソースの選択は維持される。検証済みの公式パッケージには、既存の
-[機能への同意の免除](/ja-JP/plugins/manage-plugins#capability-consent)が適用される。
+[機能への同意の免除](https://docs.openclaw.ai/plugins/manage-plugins#capability-consent)が適用される。
 
 `@openclaw/*` パッケージを npm または信頼済みの公式 ClawHub からインストールした場合、条件を満たす管理対象のリリース固定指定は、
 更新が成功するとカタログのデフォルトセレクターに戻る。
@@ -1619,7 +1620,7 @@ OpenClaw はプラグインの `@extended-stable` を照会せず、npm の `lat
 
 ### パッケージディレクトリの置き換え
 
-入れ替え処理は、[パッケージ配置ジャーナル](/ja-JP/install/updating#package-publication-recovery)の有無にかかわらず、
+入れ替え処理は、[パッケージ配置ジャーナル](https://docs.openclaw.ai/install/updating#package-publication-recovery)の有無にかかわらず、
 ステージングされたパッケージを所定のパスに配置する。
 macOS と Linux では、どちらの方法でも 1 回のアトミックな交換で配置する（Linux では `renameat2` と
 `RENAME_EXCHANGE`、macOS では `renamex_np` と `RENAME_SWAP` を使用する）。そのため、
@@ -1775,7 +1776,7 @@ pnpm は OpenClaw のバージョンごとに個別のパッケージディレ�
 または別の OpenClaw ビルドがジャーナルを書き込んだ場合、アップデーターは残件を処理しない。
 その場合は処理を拒否し、理由と次の手順を表示する。指示される手順は、別のアップデーターの終了を待つ、
 再インストールする、復旧コマンドを実行する、のいずれかである。
-[未完了の公開とロールバック](/ja-JP/install/updating#unfinished-publication-and-rollback)を参照。
+[未完了の公開とロールバック](https://docs.openclaw.ai/install/updating#unfinished-publication-and-rollback)を参照。
 
 その状態を読み取れるのは、公開の意図と
 3つすべてのディレクトリの識別情報が記録されている場合に限られる。公開の意図が記録されていない状態で
@@ -1937,7 +1938,7 @@ macOS/Linux の pnpm と Bun では、対象パッケージを管理するグロ
 そのグローバルプロジェクトに同時変更があった場合は、有効化を中止します。Windows での Bun の更新は、
 ステージングを行うアップデーターではバイナリランチャーを移動できないため、サービスの停止前に拒否されます。
 インストールを管理している Bun を使用して
-[手動で更新](/ja-JP/install/updating#alternative-manual-npm-pnpm-or-bun)してください。
+[手動で更新](https://docs.openclaw.ai/install/updating#alternative-manual-npm-pnpm-or-bun)してください。
 pnpm または Bun が管理するパッケージインストールを `--channel dev` で Git に切り替える操作も、
 有効化前に拒否されます。現時点では、ステージングしたソースチェックアウトを公開するには
 npm が管理するパッケージのシンボリックリンクが必要です。パッケージからパッケージへの更新は、

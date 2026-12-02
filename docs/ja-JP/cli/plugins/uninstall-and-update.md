@@ -10,6 +10,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Uninstall","## Update","## Reload","### Development: reload edited bundled code","### Inspect retained references"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","resolving-plugin-id-vs-npm-spec"],["accordionOpen","beta-channel-updates"],["accordionOpen","existing-plugin-source-choices"],["accordionOpen","version-checks-and-integrity-drift"],["accordionOpen","acknowledge-install-policy-warning-on-update"],["accordionOpen","clawhub-security-audit-on-update"]]
     source_hash: ce891f4e1a8f9e3a521ba06ee218ff369219589c5617e48bb26bbca65345765d
     source_path: cli/plugins/uninstall-and-update.md
     workflow: 17
@@ -236,7 +237,7 @@ AOT ホストで読み込めるのは埋め込みプラグインのみです。
 待たずにリロードできます。実行中のターンは次のモデルステップで一時停止して、新しいバージョンで再開するため、
 リロードは数秒で完了します。リロードのステータスには、どの
 プラグインのターンが引き継がれ、どのプラグインのターンが待機を続けるかが表示されます。
-[安全にリロードできるプラグイン](/ja-JP/plugins/sdk-runtime#reload-safe-plugins)を参照してください。
+[安全にリロードできるプラグイン](https://docs.openclaw.ai/plugins/sdk-runtime#reload-safe-plugins)を参照してください。
 
 `--wait` でも、同じ置き換え処理が終わるまで新しい実行は待機します。Ctrl+C を押すと待機がキャンセルされます。
 ゲートウェイへのリクエストの接続を切断してもキャンセルされます。新しい世代の公開前に

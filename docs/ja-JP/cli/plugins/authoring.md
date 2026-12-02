@@ -78,7 +78,7 @@ TypeScriptを7.0.2に固定し、`rootDir`を`src`に設定することで、コ
 `package.json.openclaw.controlUi`で宣言され、`plugins build`が不変のバンドル済み
 アセットとそのマニフェスト宣言を書き込みます。
 
-プラグインAPIは[実験的](/ja-JP/plugins/sdk-overview#api-stability)です。
+プラグインAPIは[実験的](https://docs.openclaw.ai/plugins/sdk-overview#api-stability)です。
 ひな形のネイティブブラウザーUIは、プラグインを有効にするとデフォルトで利用可能になります。
 ラボでのオプトインは不要です。既存の詳細なオプトアウト設定は引き続き尊重されます。
 [カスタムプラグインUIを有効にする](/plugins/feature-plugins#enable-custom-plugin-ui)を参照してください。

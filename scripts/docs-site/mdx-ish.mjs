@@ -1,4 +1,5 @@
-import { createDocsMarkdown, parseDocsDocument, rewriteDocsRelativeLinks, parseAttrs, markerPrefix, inlineMarkerPrefix } from "../../.openclaw-sync/lib/docs-markdown.mjs";
+import { componentAliases, sectionComponents } from "./translated-component-anchors.mjs";
+import { createDocsMarkdown, parseDocsDocument, parseFrontmatter, rewriteDocsRelativeLinks, parseAttrs, markerPrefix, inlineMarkerPrefix } from "../../.openclaw-sync/lib/docs-markdown.mjs";
 import hljs from "highlight.js/lib/core";
 import bash from "highlight.js/lib/languages/bash";
 import css from "highlight.js/lib/languages/css";
@@ -209,11 +210,16 @@ function mermaidHtml(source) {
 }
 
 export function renderMdxish(markdown, md, options) {
-  const { tokens, env } = parseDocsDocument(markdown, md, options);
-  return rewriteDocsRelativeLinks(frameArticleMedia(attachReleasePointToggles(postprocess(md.renderer.render(tokens, md.options, env)))), options);
+  const doc = parseDocsDocument(markdown, md, options);
+  const { tokens, env } = doc;
+  const aliases = markdown.includes("source_component_anchors:")
+    ? componentAliases(parseFrontmatter(markdown).data["x-i18n"]?.source_component_anchors, doc)
+    : [];
+  return rewriteDocsRelativeLinks(frameArticleMedia(attachReleasePointToggles(postprocess(md.renderer.render(tokens, md.options, env), aliases))), options);
 }
 
-function postprocess(html) {
+function postprocess(html, aliases) {
+  let componentIndex = 0;
   const state = {
     cta: [],
     ctaCard: [],
@@ -221,7 +227,16 @@ function postprocess(html) {
   };
   return normalizeHtmlAttributes(html)
     .replace(new RegExp(`<p>${markerPrefix}:([^<]+)</p>`, "g"), (_, payload) => {
-      const html = expandMarker(payload, state);
+      let html = expandMarker(payload, state);
+      const kind = payload.split(":")[0];
+      if (sectionComponents.has(kind)) {
+        const alias = aliases[componentIndex++];
+        if (alias) {
+          // Inside the disclosure so fragment navigation also opens its ancestors.
+          const span = `<span id="${escapeAttr(alias)}" class="anchor-alias" aria-hidden="true"></span>`;
+          html = html.replace(kind === "accordionOpen" ? /<summary>/ : /^<[^>]+>/, (open) => open + span);
+        }
+      }
       const encodedId = payload.split(":")[2];
       const id = encodedId ? Buffer.from(encodedId, "base64url").toString("utf8") : "";
       return id ? html.replace(/^<[a-z]+/, (tag) => `${tag} id="${escapeAttr(id)}"`) : html;

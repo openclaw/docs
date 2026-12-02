@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Env vars and .env loading"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-does-openclaw-load-environment-variables"],["accordionOpen","i-started-the-gateway-via-the-service-and-my-env-vars-disappeared-what-now"],["accordionOpen","i-set-copilot-github-token-but-models-status-shows-shell-env-off-why"]]
     source_hash: 984beb8f8cdd805eb217ec82a4eb664f8a958f46a324ed76676ef26a87e993ba
     source_path: help/faq/env-vars.md
     workflow: 17
@@ -23,7 +24,7 @@ x-i18n:
     - 現在の作業ディレクトリにある `.env`。
     - `~/.openclaw/.env`（`$OPENCLAW_STATE_DIR/.env`）にあるグローバルなフォールバック用の `.env`。
 
-    通常、どちらの `.env` ファイルも既存の環境変数を上書きしません。OpenClaw がインストールした systemd サービスでは、グローバルの `.env` が置き換えられるのは、OpenClaw が管理対象として記録したサービスの値だけです。運用者が管理するサービスの値が引き続き優先されます。プロバイダーの認証情報とエンドポイントルーティングのキーは、ワークスペースの `.env` における例外です。`GEMINI_API_KEY`、`XAI_API_KEY`、`MISTRAL_API_KEY` などのキーや、`_ENDPOINT` で終わるすべてのキー（およびその他の組み込みプロバイダーの認証用またはエンドポイント用の環境変数）は、ワークスペースの `.env` からは読み込まれず、プロセス環境、`~/.openclaw/.env`、または設定の `env.vars` に配置する必要があります。
+    通常、どちらの `.env` ファイルも既存の環境変数を上書きしません。OpenClaw がインストールした systemd サービスでは、グローバルの `.env` で上書きできるのは、OpenClaw が管理対象として記録したサービスの値だけです。運用者が管理するサービスの値が引き続き優先されます。プロバイダーの認証情報とエンドポイントルーティングのキーは、ワークスペースの `.env` における例外です。`GEMINI_API_KEY`、`XAI_API_KEY`、`MISTRAL_API_KEY` などのキーや、`_ENDPOINT` で終わるすべてのキー（およびその他の組み込みプロバイダーの認証用またはエンドポイント用の環境変数）は、ワークスペースの `.env` からは読み込まれず、プロセス環境、`~/.openclaw/.env`、または設定の `env.vars` に配置する必要があります。
 
     設定内のインライン環境変数は、プロセス環境に存在しない場合にのみ適用されます。
 

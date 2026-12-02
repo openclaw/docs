@@ -54,7 +54,7 @@ Codex、OpenCode，然后是 Pi。它会直接传递捕获的更新失败信息�
 非交互式会话（包括通过管道传递输入或输出）的更新会收集诊断信息
 并打印交接命令，而不会启动外部编程智能体。符合条件的
 失败可在更新管理权和服务补偿操作确定后，通过配置的推理服务启动
-[失败后分诊](/zh-CN/install/updating#unattended-repair-on-your-own-inference)。
+[失败后分诊](https://docs.openclaw.ai/install/updating#unattended-repair-on-your-own-inference)。
 使用 `--json` 时，分诊输出会发送到 stderr，以便 stdout 保留
 原始更新结果。诊断信息收集失败绝不会掩盖更新
 失败。
@@ -291,7 +291,7 @@ WAL 模式头部；它绝不会忽略头部字段，也不会只比较行。临�
 Doctor 会发出警告，并在现有的维护和更新
 所有权下继续修复。所需的迁移备份要求仍然适用。
 如果需要完整的恢复副本，请在升级前创建
-[经过验证的备份](/zh-CN/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)。
+[经过验证的备份](https://docs.openclaw.ai/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)。
 
 #### 检查迁移保留情况
 
@@ -440,7 +440,7 @@ OpenClaw 包识别运行时，即使安装已移至新路径（pnpm 全局安装
 名称相同但与这两种结构均不匹配的目录会被保留，并报告其不符合
 OpenClaw 更新程序创建的运行时结构；OpenClaw 永远不会删除它。卸载前请运行
 `openclaw doctor --fix`；在 Windows 上手动删除时需要使用
-扩展长度路径前缀（[卸载](/zh-CN/install/uninstall#remove-the-cli)）。准备未完成时，
+扩展长度路径前缀（[卸载](https://docs.openclaw.ai/install/uninstall#remove-the-cli)）。准备未完成时，
 仍会立即尽力清理。尚未完成收尾的工作进程会保留其运行时，并附带
 失败原因。清理警告不会替代原始更新
 结果。在等待工作进程结束期间，先前的非零退出状态会保持不变。
@@ -683,10 +683,10 @@ version; content could not be re-verified`。原始日志、辅助程序和
 后续更新的授权依据。未完成的操作仍需要兼容的
 恢复所有者。此行为不会向已被阻塞的旧版 CLI 提供
 新版修复实现。对于已完成的 `anchor-retired` 历史记录，请使用
-[独立辅助程序恢复](/zh-CN/install/updating#recover-a-completed-receipt-with-an-older-updater)
+[独立辅助程序恢复](https://docs.openclaw.ai/install/updating#recover-a-completed-receipt-with-an-older-updater)
 来保留回执并解除原更新器的阻塞，而无需替换其
 安装。对于已在严格限定范围内验证的重新挂载 `publishing` 情形，
-[独立的仅收尾修复](/zh-CN/install/updating#recover-an-unfinished-publication-after-a-remount)
+[独立的仅收尾修复](https://docs.openclaw.ai/install/updating#recover-an-unfinished-publication-after-a-remount)
 也可以解除旧版更新器在第一阶段的阻塞，而无需替换软件包。
 其他未完成的恢复仍需要其原所有者处理。
 
@@ -1289,7 +1289,7 @@ SQLite 行，继续执行后续修复，并且不会在后续
 验证，例如在 `--no-restart` 之后，刚完成的更新所生成的捕获副本
 会一直保留，直到**后续成功的更新**将其取代，除非该更新在
 修复或激活之前失败。要保留降级途径，请在更新前创建
-[经过验证的备份](/zh-CN/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)。
+[经过验证的备份](https://docs.openclaw.ai/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)。
 身份检查保持不变。未完成的运行、待处理的
 恢复、尚未解决的失败或已回滚捕获副本、孤立或未列入清单的副本，
 以及受阻的制品都会保留。独立运行的 Doctor 所生成的捕获副本遵循 Doctor 规则：
@@ -1649,6 +1649,6 @@ JSON 结果包含 `stateDir`、`status`、`artifacts`、`missingOriginals` 和 `
 Doctor 还原会明确报告有意处置的原件和待完成的清理
 操作。更新和清理都不会自动创建完整状态备份；
 这些恢复原件**并不是完整的升级前备份**。请参阅
-[更新前：创建经过验证的备份](/zh-CN/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)
-了解备份覆盖范围，并参阅 [Doctor 恢复](/zh-CN/cli/doctor#session-sqlite-migration)
+[更新前：创建经过验证的备份](https://docs.openclaw.ai/install/updating/rollback-and-recovery#before-updating-create-a-verified-backup)
+了解备份覆盖范围，并参阅 [Doctor 恢复](https://docs.openclaw.ai/cli/doctor#session-sqlite-migration)
 了解如何还原保留的原件。

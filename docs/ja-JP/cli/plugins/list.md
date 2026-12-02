@@ -68,9 +68,9 @@ OpenClaw がインストール元の出自情報を記録できるようにし�
 
 ランタイムフックをデバッグする場合：
 
-- `openclaw plugins inspect <id> --runtime --json` は、モジュールを読み込む検査処理で得られた登録済みフックと診断情報を表示します。ランタイム検査では、キャッシュを使用せず、有効化も行わないレジストリを使用し、結果を表示する前に検査用の利用権を解放します。その解放に伴って必要になる破棄処理の完了を待機し、失敗した場合は成功結果を返しません。SDK ホストが検査から取得したプロバイダーコールバックを引き続き借用している場合、そのホストはコールバックを支えるリソースを保持し、後で破棄に失敗した場合は終了処理中に報告します。[保持される SDK 契約](/ja-JP/plugins/sdk-migration/compatibility-policy#retained-helper-contracts)を参照してください。この処理は実行中の Gateway を停止せず、コンテキストエンジンのファクトリーも呼び出しません。ランタイム検査で依存関係がインストールされることはありません。従来の依存関係の状態をクリーンアップするか、設定で参照されている、ダウンロード可能な欠落プラグインを復旧するには、`openclaw doctor --fix` を使用してください。
+- `openclaw plugins inspect <id> --runtime --json` は、モジュールを読み込む検査処理で得られた登録済みフックと診断情報を表示します。ランタイム検査では、キャッシュを使用せず、有効化も行わないレジストリを使用し、結果を表示する前に検査用の利用権を解放します。その解放に伴って必要になる破棄処理の完了を待機し、失敗した場合は成功結果を返しません。SDK ホストが検査から取得したプロバイダーコールバックを引き続き借用している場合、そのホストはコールバックを支えるリソースを保持し、後で破棄に失敗した場合は終了処理中に報告します。[保持される SDK 契約](https://docs.openclaw.ai/plugins/sdk-migration/compatibility-policy#retained-helper-contracts)を参照してください。この処理は実行中の Gateway を停止せず、コンテキストエンジンのファクトリーも呼び出しません。ランタイム検査で依存関係がインストールされることはありません。従来の依存関係の状態をクリーンアップするか、設定で参照されている、ダウンロード可能な欠落プラグインを復旧するには、`openclaw doctor --fix` を使用してください。
 - `openclaw gateway status --deep --require-rpc` は、到達可能な Gateway の URL/プロファイル、サービス/プロセスの手掛かり、設定パス、および RPC の正常性を確認します。
-- フックのみのプラグインがランタイム検査に表示されない場合は、その[フックの起動意図](/ja-JP/tools/plugin#plugin-hooks)を確認してください。プラグインの明示的な有効化とマニフェストの `activation.onCapabilities: ["hook"]`、または `allowConversationAccess: true` などの起動を指示する `plugins.entries.<id>.hooks` ポリシーのいずれかが必要です。全体の無効化、拒否、および制限的な許可リストが引き続き優先されます。
+- フックのみのプラグインがランタイム検査に表示されない場合は、その[フックの起動意図](https://docs.openclaw.ai/tools/plugin#plugin-hooks)を確認してください。プラグインの明示的な有効化とマニフェストの `activation.onCapabilities: ["hook"]`、または `allowConversationAccess: true` などの起動を指示する `plugins.entries.<id>.hooks` ポリシーのいずれかが必要です。全体の無効化、拒否、および制限的な許可リストが引き続き優先されます。
 - 同梱されていない会話フック（`before_model_resolve`、`agent_turn_prepare`、`before_prompt_build`、`before_agent_reply`、`llm_input`、`llm_output`、`before_agent_run`、`before_agent_finalize`、`agent_end`）には `plugins.entries.<id>.hooks.allowConversationAccess=true` が必要です。
 - `session_end` メタデータには会話へのアクセス権は不要です。その範囲が制限された `ctx.endedTranscript` リーダーにはアクセス権が必要で、付与されていない場合は `conversation-access-required` を報告します。
 

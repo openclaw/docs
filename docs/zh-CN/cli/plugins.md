@@ -96,7 +96,7 @@ openclaw plugins marketplace refresh [--feed-profile <name>] [--expected-sha256 
 
 要调查安装、检查、卸载或注册表刷新缓慢的问题，请在运行
 命令时加上 `OPENCLAW_PLUGIN_LIFECYCLE_TRACE=1`。跟踪会将各阶段耗时写入
-标准错误输出，并保持 JSON 输出可解析。参见[调试](/zh-CN/help/debugging#plugin-lifecycle-trace)。
+标准错误输出，并保持 JSON 输出可解析。参见[调试](https://docs.openclaw.ai/help/debugging#plugin-lifecycle-trace)。
 
 <Note>
 在 Nix 模式（`OPENCLAW_NIX_MODE=1`）下，`openclaw.json` 不可变。`install`、`update`、`uninstall`、`enable` 和 `disable` 均会拒绝运行。请在此安装的 Nix 源配置中管理这些选项（对于 nix-openclaw，使用 `programs.openclaw.config` 或 `instances.<name>.config`），然后重新构建。无需记录新的能力使用同意时，仍可重新加载；该操作会保留配置和安装状态。参见以智能体为先的[快速开始](https://github.com/openclaw/nix-openclaw#quick-start)。

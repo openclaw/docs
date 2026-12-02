@@ -96,7 +96,7 @@ openclaw plugins marketplace refresh [--feed-profile <name>] [--expected-sha256 
 
 インストール、検査、アンインストール、レジストリ更新の遅延を調査するには、
 `OPENCLAW_PLUGIN_LIFECYCLE_TRACE=1` を指定してコマンドを実行してください。トレースは各フェーズの所要時間を
-標準エラー出力に書き込み、JSON 出力は解析可能な状態に保ちます。[デバッグ](/ja-JP/help/debugging#plugin-lifecycle-trace)を参照してください。
+標準エラー出力に書き込み、JSON 出力は解析可能な状態に保ちます。[デバッグ](https://docs.openclaw.ai/help/debugging#plugin-lifecycle-trace)を参照してください。
 
 <Note>
 Nix モード（`OPENCLAW_NIX_MODE=1`）では、`openclaw.json` は変更できません。`install`、`update`、`uninstall`、`enable`、`disable` はすべて実行を拒否します。これらの選択は、このインストールの Nix ソース（nix-openclaw では `programs.openclaw.config` または `instances.<name>.config`）で管理し、その後再ビルドしてください。新たな機能への同意を記録する必要がない場合、再読み込みは引き続き利用できます。設定とインストール状態は保持されます。エージェントを主な対象とした[クイックスタート](https://github.com/openclaw/nix-openclaw#quick-start)を参照してください。

@@ -10,6 +10,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Uninstall","## Update","## Reload","### Development: reload edited bundled code","### Inspect retained references"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","resolving-plugin-id-vs-npm-spec"],["accordionOpen","beta-channel-updates"],["accordionOpen","existing-plugin-source-choices"],["accordionOpen","version-checks-and-integrity-drift"],["accordionOpen","acknowledge-install-policy-warning-on-update"],["accordionOpen","clawhub-security-audit-on-update"]]
     source_hash: ce891f4e1a8f9e3a521ba06ee218ff369219589c5617e48bb26bbca65345765d
     source_path: cli/plugins/uninstall-and-update.md
     workflow: 17
@@ -235,7 +236,7 @@ Gateway 状态和日志会显示排队任务数和截止时间，命令会等待
 正在执行的轮次会在下一个模型步骤暂停，并在新版本上继续，
 因此重新加载可在几秒内完成。重新加载状态会显示哪些插件的轮次会交接，
 以及哪些插件的轮次仍需等待。请参阅
-[可安全重新加载的插件](/zh-CN/plugins/sdk-runtime#reload-safe-plugins)。
+[可安全重新加载的插件](https://docs.openclaw.ai/plugins/sdk-runtime#reload-safe-plugins)。
 
 `--wait` 同样会让新的运行等待替换完成。按 Ctrl+C 可取消
 等待，断开对应的 Gateway 请求也会取消等待。发布前，

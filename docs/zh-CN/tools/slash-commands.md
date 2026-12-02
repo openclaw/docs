@@ -11,6 +11,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Three command types","## Fork a conversation","## Configuration","## Command list","### Core commands","### Bundled plugin commands","### Skill commands","## `/tools`: what the agent can use now","## `/loop`: recurring conversation work","## `/model`: model selection","## `/config`: on-disk config writes","## `/mcp`: MCP server config","## `/debug`: runtime-only overrides","## `/plugins`: plugin management","## `/trace`: plugin trace output","## `/btw`: side questions","## Surface notes","## Provider usage and status","## Related"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","directive-behavior-details"],["accordionOpen","sessions-and-runs"],["accordionOpen","model-and-run-controls"],["accordionOpen","verbose-trace-fast-reasoning-safety"],["accordionOpen","model-switching-details"],["accordionOpen","discovery-and-status"],["accordionOpen","skills-allowlists-approvals"],["accordionOpen","subagents-and-acp"],["accordionOpen","owner-only-writes-and-admin"],["accordionOpen","voice-tts-channel-control"],["accordionOpen","skill-command-dispatch"],["accordionOpen","native-command-arguments"],["accordionOpen","session-scoping-per-surface"],["accordionOpen","slack-specifics"],["accordionOpen","fast-path-and-inline-shortcuts"],["accordionOpen","argument-notes"]]
     source_hash: dbbd6987c29a77dd4b212e4e17e4214c612b76cc88f7c0a888ed91a08fd15bd6
     source_path: tools/slash-commands.md
     workflow: 17
@@ -363,7 +364,7 @@ Topics** 权限。私信、频道私信话题和未启用话题线程的群组�
 
       </Accordion>
       <Accordion title="模型切换详情">
-        - 建议在创建会话时选择模型。由于不同模型的上下文限制、提示词和工具的行为以及提示词缓存行为可能各不相同，在已有会话中更换模型属于高级操作。参见[为会话选择模型](/zh-CN/concepts/models#choose-a-model-for-a-session)。
+        - 建议在创建会话时选择模型。由于不同模型的上下文限制、提示词和工具的行为以及提示词缓存行为可能各不相同，在已有会话中更换模型属于高级操作。参见[为会话选择模型](https://docs.openclaw.ai/concepts/models#choose-a-model-for-a-session)。
 
         **各选项的作用范围：** `-s` 仅更改当前会话，`-a` 还会更新智能体默认值，`-g` 还会更新共享的全局默认值。未指定标志时，若已设置 `agents.defaults.modelSelectionScope`，则采用该设置。未指定时仅更改当前会话。
 
@@ -458,7 +459,7 @@ Topics** 权限。私信、频道私信话题和未启用话题线程的群组�
     如果跳过某条通知，更新结果会保留在更新运行记录和
     控制界面中，该通知不会转发到其他聊天。内部会话
     可以在会话记录中接收通知。参见
-    [从聊天中更新](/zh-CN/install/updating#from-chat)。
+    [从聊天中更新](https://docs.openclaw.ai/install/updating#from-chat)。
 
   </Accordion>
 
@@ -479,7 +480,7 @@ Topics** 权限。私信、频道私信话题和未启用话题线程的群组�
 | ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | `/dreaming [on\|off\|status\|help]`                                                 | 开启或关闭记忆做梦功能（所有者或网关管理员）。参见[做梦](/zh-CN/concepts/dreaming)                                                                                                            |
 | `/pair [qr\|status\|pending\|approve\|cleanup\|notify]`                             | 管理设备配对。参见[配对](/zh-CN/channels/pairing)                                                                                                                                        |
-| [`/voice`](/zh-CN/nodes/talk#choose-a-talk-voice-from-chat) `status\|list\|set <voiceId>` | 管理 Talk 语音配置。Discord 原生命令名称：`/talkvoice`                                                                                                                                    |
+| [`/voice`](https://docs.openclaw.ai/nodes/talk#choose-a-talk-voice-from-chat) `status\|list\|set <voiceId>` | 管理 Talk 语音配置。Discord 原生命令名称：`/talkvoice`                                                                                                                                    |
 | `/codex <action> ...`                                                               | 绑定、引导和查看 Codex app-server 运行框架（包括 status、threads、resume、model、fast、permissions、compact、review、mcp、skills 等）。参见 [Codex 运行框架](/zh-CN/plugins/codex-harness) |
 
 仅限 LINE：`/card ...`（富媒体卡片预设，参见 [LINE](/zh-CN/channels/line)）
@@ -655,7 +656,7 @@ Telegram 使用回调按钮浏览模型。所做的选择始终仅对当前会�
 `/plugins enable|disable` 和 `/plugins install` 通过正在运行的网关的
 插件生命周期机制应用更改，并报告运行时应用结果，无需重启网关。
 智能体的新轮次会使用更新后的插件运行时。参见
-[应用更改并检查](/zh-CN/plugins/manage-plugins#apply-changes-and-inspect)。
+[应用更改并检查](https://docs.openclaw.ai/plugins/manage-plugins#apply-changes-and-inspect)。
 
 软件包规格默认使用 ClawHub。不带版本或标签的插件 ID
 仍可使用 CLI 为内置插件和官方目录提供的简写。使用 `npm:<package>` 可显式选择 npm。
@@ -728,7 +729,7 @@ Git、归档文件、`npm-pack:` 和本地路径来源都会触发来源警告�
     - **Telegram 原生命令：**与文本命令一样，在聊天会话中运行。
     - 原生命令走共享回复分发流程时，如果发出命令的会话已归档，会在执行前就地恢复该会话。会话 ID 和历史记录会保留。存在重启恢复墓碑记录或已分配活跃工作进程时，命令仍会被拦截。非人类发送方或未经授权的请求也仍会被拦截，并给出恢复指引。归档和保留策略保持不变。Discord 的直接状态查询和选择器快捷方式不走此分发流程。
     - **`/login`** 要求在私聊或控制界面会话中使用。它会显示提供商按钮，但不会启动登录。API 密钥和本地设置需转到控制界面完成。`/login codex` 仍会选择 OpenAI 设备配对。重试提示会给出确切的连接命令。
-    - **`/login openrouter`** 通过网关托管的 HTTPS 地址发起浏览器登录。请在浏览器中批准访问，然后返回聊天查看已保存的结果。地址要求参见 [OpenRouter](/zh-CN/providers/openrouter#getting-started)。使用 `/login cancel` 可取消待完成的登录。
+    - **`/login openrouter`** 通过网关托管的 HTTPS 地址发起浏览器登录。请在浏览器中批准访问，然后返回聊天查看已保存的结果。地址要求参见 [OpenRouter](https://docs.openclaw.ai/providers/openrouter#getting-started)。使用 `/login cancel` 可取消待完成的登录。
     - 登录后，如果模型限制隐藏了该提供商的所有模型，OpenClaw 会为这些模型添加 `<provider>/*`，并在完成消息中说明。已指定该提供商部分模型的限制保持不变。
     - 通过聊天登录时，已保存的凭据会直接应用到正在运行的网关。如果无法确认登录状态，请先使用 `/login refresh`，再使用 `/models`，无需重新进行身份验证。
     - **`/stop`** 作用于当前聊天会话，用于中止选中的运行，并停止该运行发起的常规网关命令或沙箱命令，包括已返回进程句柄的命令。停止操作在准备取消期间不会影响后续模型运行、命令或排队等待处理的输入。它会等待命令清理完成，并在无法确认清理结果时报告错误。通过 `background: true` 启动的服务会继续运行，需要使用各自的进程句柄单独停止。

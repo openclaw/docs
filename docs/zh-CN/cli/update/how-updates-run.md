@@ -11,6 +11,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## What it does","### Validation and activation","#### Private rehearsal by older installed updaters","#### Inspection before staging","#### Owed steps","### Recovery limits","### Compatibility-checked package rollback","### Restart handoff","#### Update validation and service definitions","#### Shell installers","#### Linux without a service manager","#### Node runtime for package-manager updates","#### macOS LaunchAgent verification","#### When restart is skipped or fails","### Control-plane response shape","## Git checkout flow","### Channel selection","### Update steps","### Git checkouts that run from releases","## Plugin sync details","## Package-manager installs","### Replacing the package directory","### Release directories on OpenClaw-owned prefixes","### Local packaged overrides"]
     prompt_version: 32
+    source_component_anchors: [["stepOpen","verify-clean-worktree"],["stepOpen","resolve-the-target"],["stepOpen","build-a-candidate"],["stepOpen","validate-the-candidate"],["stepOpen","activate-and-verify"],["stepOpen","sync-plugins"]]
     source_hash: 2a9c71015c8ab435bf4f832d38a948e9e19b7a833ea31557d87b7f369e8286d9
     source_path: cli/update/how-updates-run.md
     workflow: 17
@@ -632,7 +633,7 @@ macOS 和 Linux 上均如此。调用方取消或进程自行以失败状态退�
 安装较新的候选版本无法延长这些由父进程设定的截止时间。
 后续更新会使用上文所述的新版更新程序时间预算。
 如果主机无法在 2026.9.4 演练的 5 分钟窗口内完成检查，
-仍需采用[手动升级恢复方式](/zh-CN/install/updating#alternative-re-run-the-installer)。
+仍需采用[手动升级恢复方式](https://docs.openclaw.ai/install/updating#alternative-re-run-the-installer)。
 
 复制前，更新程序会测量更新检查所需的共享 SQLite 数据库文件组、
 智能体 SQLite 数据库文件组，以及已安装的插件文件及其
@@ -705,10 +706,10 @@ TMPDIR=/var/tmp openclaw update --yes
 插件清单无效、注册表错误无法归因，或未通过必需的核心启动或就绪检查，仍会导致验证失败。失败记录包含失败阶段、已用时间和限定范围的诊断信息。更新程序会尝试终止进程树并清理临时状态。如果在限定时间内无法确认终止请求已执行完毕且子进程已关闭，更新程序会在验证结果之外单独记录一条维护警告。就绪、子进程关闭和临时副本清理都无法证明所有后代进程均已停止。临时副本清理仍按尽力而为的原则执行。此报告由发起更新的更新程序生成，新版本无法改变旧版更新程序的清理行为。
 启动检查验证新版本能否使用复制的状态完成核心启动。实际的渠道和提供商行为会在激活后检查。
 早于迁移续接功能的目标版本会将运行时验证记为不可用，并沿用当前更新程序的现有收尾流程。如果存在续接入口，但其架构契约无效，仍会拒绝激活。
-数据库架构预检仍会拒绝不兼容的降级。这些旧版目标不支持自动执行保持架构不变的回滚。请参阅[降级收尾](/zh-CN/install/updating#roll-back-a-package-install)。
+数据库架构预检仍会拒绝不兼容的降级。这些旧版目标不支持自动执行保持架构不变的回滚。请参阅[降级收尾](https://docs.openclaw.ai/install/updating#roll-back-a-package-install)。
 
 遇到阻断性验证失败时，会丢弃已暂存的更新，当前提供服务的网关继续运行。更新程序不会运行推理，也不会修复一次性验证副本。更新失败进入最终状态并释放其所有权后，符合条件的失败可以进入故障排查流程。排查会保留原始失败结果，即使安装已修复，该次更新仍记为失败。
-请参阅[无人值守修复](/zh-CN/install/updating#unattended-repair-on-your-own-inference)。
+请参阅[无人值守修复](https://docs.openclaw.ai/install/updating#unattended-repair-on-your-own-inference)。
 
 已发布的 2026.9.4 更新程序仍可向候选版本请求推理修复工作进程。候选版本保留该通信协议，并返回修复不可用，无须加载推理功能或更改操作员状态。已安装的更新程序仍负责第一步及其失败报告。
 
@@ -916,7 +917,7 @@ Gateway 启动时不会重试待补做步骤。启用自动更新后，如果 Ga
 
 这项保护由已经在运行的更新程序提供。安装带有这项保护的版本不会将保护补充到 2026.9.1 或 2026.9.5 的驱动程序中。保护适用于之后由修复后的驱动程序执行的软件包更新。
 它不会重放旧的全量状态检查点记录，也不会替代独立备份。用于验证的私有快照是可丢弃的预演副本。执行重大更新前，请创建一份
-[经过验证的独立备份](/zh-CN/install/updating#before-updating-create-a-verified-backup)。
+[经过验证的独立备份](https://docs.openclaw.ai/install/updating#before-updating-create-a-verified-backup)。
 
 架构或配置未知或发生变化时，不能据此授权恢复。无法确认兼容性时，更新程序会拒绝回滚，保留状态和已留存的软件包材料，并报告失败的操作。仅恢复旧软件包无法证明服务可以安全启动。
 
@@ -930,14 +931,14 @@ finalize` 无法绕过这项拒绝。请保留这些记录及其中指明的所�
 在激活或软件包恢复得到验证之前，旧版软件包的目录树会一直保留。如果激活在确认有可用的软件包之前失败，且无法验证回滚，收尾时会保留备份并报告其位置。请保留该备份并在重启前修复安装，对于无法继续迁移的旧版目标也是如此。
 自动回滚要求已保留旧版软件包且该软件包在更新前通过了验证，配置内容自激活阶段的 Doctor 运行结束后一直未变，而且原有的共享 SQLite 数据库和受影响的各智能体 SQLite 数据库的 `user_version` 值兼容，其中包括通过上述启动前恢复流程还原的数据库。
 在激活或验证期间首次创建的数据库，只有处于新安装版本为该类数据库所支持的架构版本时，才视为不影响架构兼容性。原有数据库缺失或新数据库使用其他架构版本都会阻止回滚。
-旧版软件包还必须能够读取新建的数据库。如果无法确认支持情况或已知不兼容，更新程序会拒绝回滚并报告 `rollback-state-unverified`。更新程序会恢复上一个版本，并验证它正在运行，然后完成 `rolled-back`，同时将未通过的检查保留为原因。有关恢复和软件包管理器的保护措施，请参阅[自动回滚](/zh-CN/install/updating#automatic-schema-neutral-rollback)。
+旧版软件包还必须能够读取新建的数据库。如果无法确认支持情况或已知不兼容，更新程序会拒绝回滚并报告 `rollback-state-unverified`。更新程序会恢复上一个版本，并验证它正在运行，然后完成 `rolled-back`，同时将未通过的检查保留为原因。有关恢复和软件包管理器的保护措施，请参阅[自动回滚](https://docs.openclaw.ai/install/updating#automatic-schema-neutral-rollback)。
 新版本的 Doctor 对主配置文件所做的迁移不会阻止回滚，全新安装后的首次更新也是如此。单独存放的 `$include` 文件必须保留激活前的配置内容。Doctor 必须已读取并使用捕获的更新前配置，而且当前文件必须与它报告的输出一致。恢复时会持有常规的配置写入锁，并在写入前重新核对捕获时的哈希值。
 必要时，回滚会将主配置恢复为 Doctor 运行前捕获的确切字节，包括先前的写入方标记，并将权限设为仅所有者可访问（`0600`）。
 操作人员在激活后对配置所做的编辑会阻止恢复，包括 Doctor 读取配置前或最后一次写入后所做的编辑。后续操作会指明发生变更的配置文件。单凭失败无法授权重启新版本。
 
 如果配置文件在激活阶段的 Doctor 运行后发生变化，或无法在候选版本启动前安全恢复迁移后的数据库，更新程序会拒绝自动回滚并报告
 `state-migrated-no-rollback`。更新程序会保留失败结果和迁移后的状态。如果回滚本身也失败，则会保留软件包和服务恢复的诊断信息。
-可选的失败后[故障排查](/cli/triage)只会在更新控制权的交接和服务补偿操作都结束后启动。它不会改写失败的更新记录，也不会授予新的重启权限。这些临时验证快照不属于全量状态备份，请参阅[回滚](/zh-CN/install/updating#rollback)。
+可选的失败后[故障排查](/cli/triage)只会在更新控制权的交接和服务补偿操作都结束后启动。它不会改写失败的更新记录，也不会授予新的重启权限。这些临时验证快照不属于全量状态备份，请参阅[回滚](https://docs.openclaw.ai/install/updating#rollback)。
 如果新版本的 Doctor 或启动检查可能已写入架构状态，之后又无法验证该状态，则会拒绝回滚并报告 `rollback-state-unverified`。未知状态一律不能视为不影响架构兼容性。在新版本的任何进程打开状态存储之前（例如切换 Git 发行版本时，原有 Gateway 仍在提供服务），存储不可读只会被记录为警告，数据未面临风险，更新会继续。
 
 如果更新在激活前失败，恢复流程会对现有 Gateway 执行一次观测，无需等待其启动，也不会重启它。原生服务检查和监听端口检查共用更新已有的观测时限，检查耗时不会占用单独为健康检查请求设置的较短超时时间。显式设置的更短检查时限和总截止时间仍然适用。安装的更新程序包含此修正时，修正才会生效，已经在运行的旧版更新程序不受影响。
@@ -1326,7 +1327,7 @@ Gateway 就绪后，试运行结束。
 
 ## 插件同步细节
 
-更新稳定版时，如果已配置的 OpenClaw 自有官方插件缺少安装记录，OpenClaw 会使用选定核心版本同一发行组中的插件进行修复。此前升级导致原先捆绑的插件丢失时，这也适用于 `doctor --fix`。核心更新后的协调过程会在重启前尝试安装。如果目标不可用，系统会发出指明目标的警告，同时继续更新核心。现有记录会保留原有的注册表和来源选择。经过验证的官方软件包适用现有的[能力授权豁免](/zh-CN/plugins/manage-plugins#capability-consent)。
+更新稳定版时，如果已配置的 OpenClaw 自有官方插件缺少安装记录，OpenClaw 会使用选定核心版本同一发行组中的插件进行修复。此前升级导致原先捆绑的插件丢失时，这也适用于 `doctor --fix`。核心更新后的协调过程会在重启前尝试安装。如果目标不可用，系统会发出指明目标的警告，同时继续更新核心。现有记录会保留原有的注册表和来源选择。经过验证的官方软件包适用现有的[能力授权豁免](https://docs.openclaw.ai/plugins/manage-plugins#capability-consent)。
 
 对于通过 npm 安装或从受信任的官方 ClawHub 来源安装的 `@openclaw/*` 软件包，符合条件的托管版本锁定会在更新成功后恢复使用目录的默认选择器。记录中的选择器必须指定一个确切的 OpenClaw 发行版本，且该版本不得高于已安装的核心版本。同一软件包还必须在目录中有经过验证的默认目标。此规则涵盖此前记录的自动和手动版本锁定。当前插件更新命令显式指定的选择器优先。不符合条件的版本锁定、版本范围、显式标签和其他来源均沿用现有策略。
 
@@ -1375,7 +1376,7 @@ npm 目标不可用或注册表无法访问时，原本成功的核心更新不�
 
 ### 替换软件包目录
 
-无论是否使用[软件包发布日志](/zh-CN/install/updating#package-publication-recovery)，交换操作都会发布暂存的软件包。在 macOS 和 Linux 上，两种方式都通过一次原子交换完成发布（Linux 使用带有 `RENAME_EXCHANGE` 的 `renameat2`，macOS 使用带有 `RENAME_SWAP` 的 `renamex_np`）。因此，即使更新程序或其托管的辅助程序异常退出，或者机器宕机，软件包路径也始终指向一个完整的软件包。发起该调用的工具与下文发行版目录转换所用的工具相同。更新结果中的 `package-swap` 步骤显示为 `published by an atomic exchange (<tool>)`。
+无论是否使用[软件包发布日志](https://docs.openclaw.ai/install/updating#package-publication-recovery)，交换操作都会发布暂存的软件包。在 macOS 和 Linux 上，两种方式都通过一次原子交换完成发布（Linux 使用带有 `RENAME_EXCHANGE` 的 `renameat2`，macOS 使用带有 `RENAME_SWAP` 的 `renamex_np`）。因此，即使更新程序或其托管的辅助程序异常退出，或者机器宕机，软件包路径也始终指向一个完整的软件包。发起该调用的工具与下文发行版目录转换所用的工具相同。更新结果中的 `package-swap` 步骤显示为 `published by an atomic exchange (<tool>)`。
 
 在 POSIX 系统上，如果 npm 更新已准备好发布日志，就会记录发布意图，在日志的恢复目录中将候选软件包命名为 `previous`，然后将该名称与软件包路径交换。交换后，新软件包即安装就位，旧软件包位于 `previous` 下。发布完成后，所有读取恢复信息的程序都会在该位置查找旧软件包。
 
@@ -1492,7 +1493,7 @@ pnpm 为每个 OpenClaw 版本分配独立的软件包目录，激活时会移�
 或者日志由不同的 OpenClaw 构建写入，更新程序就不会处理该遗留状态。
 它会拒绝执行，给出原因及下一步操作，包括等待另一个更新程序、重新安装或运行恢复命令。
 参见
-[未完成的发布与回滚](/zh-CN/install/updating#unfinished-publication-and-rollback)。
+[未完成的发布与回滚](https://docs.openclaw.ai/install/updating#unfinished-publication-and-rollback)。
 
 只有结合已记录的意图和全部三个目录的已记录标识，才会读取这一状态。
 如果读取程序发现了这种目录布局，却找不到对应的发布意图，就会在标识检查时拒绝接受该状态。
@@ -1639,7 +1640,7 @@ status` 会列出当前使用及保留的发行版。
 保留包管理器的清单、锁文件和同级软件包，以便回滚。
 如果该全局项目发生并发更改，激活会中止。Windows 上通过 Bun 安装的软件包
 会在服务停止前被拒绝更新，因为暂存更新程序无法迁移 Bun 的二进制启动器。请使用管理该安装的 Bun
-进行[手动更新](/zh-CN/install/updating#alternative-manual-npm-pnpm-or-bun)。
+进行[手动更新](https://docs.openclaw.ai/install/updating#alternative-manual-npm-pnpm-or-bun)。
 如果使用 `--channel dev` 将由 pnpm 或 Bun 管理的软件包安装切换为 Git 安装，
 也会在激活前被拒绝。目前，通过暂存方式启用源码检出目录
 需要 npm 管理的软件包符号链接。通过管理该安装的包管理器，

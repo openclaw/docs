@@ -58,7 +58,7 @@ JSON には、その結果を `gatewayRuntime` として含め、取得できな
 | `hook-only`         | フックのみで、機能、ツール、コマンド、サービス、ルートはなし |
 | `non-capability`    | ツール、コマンド、サービスはあるが、機能はなし                       |
 
-機能モデルの詳細については、[プラグインの形態](/ja-JP/plugins/architecture#plugin-shapes)を参照してください。
+機能モデルの詳細については、[プラグインの形態](https://docs.openclaw.ai/plugins/architecture#plugin-shapes)を参照してください。
 
 <Note>
 `--json` フラグは、スクリプト処理や監査に適した機械可読のレポートを出力します。`inspect --all` は、形態、機能の種類、互換性に関する通知、バンドルの機能、フックの概要を列に持つ、管理対象全体の表を表示します。`info` は `inspect` のエイリアスです。

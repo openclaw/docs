@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Chat commands, aborting tasks, and \"it will not stop\""]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-do-i-stop-internal-system-messages-from-showing-in-chat"],["accordionOpen","how-do-i-stop-cancel-a-running-task"],["accordionOpen","how-do-i-send-a-discord-message-from-telegram-cross-context-messaging-denied"],["accordionOpen","why-does-it-feel-like-the-bot-ignores-rapid-fire-messages"]]
     source_hash: b660557067e25f4bcda5e29f233ed6669099d7f927a710086f308ef3ebf86348
     source_path: help/faq/chat-commands-and-stopping.md
     workflow: 17
@@ -30,7 +31,7 @@ x-i18n:
 
     それでも不要なメッセージが表示される場合は、コントロール UI のセッション設定を確認し、詳細出力を**継承**に設定します。また、設定に `verboseDefault: "on"` が含まれるボットプロファイルを使用していないことを確認します。
 
-    ドキュメント：[思考と詳細出力](/ja-JP/tools/thinking)、[セキュリティ](/ja-JP/gateway/security/index#reasoning-and-verbose-output-in-groups)。
+    ドキュメント：[思考と詳細出力](/ja-JP/tools/thinking)、[セキュリティ](https://docs.openclaw.ai/gateway/security#reasoning-and-verbose-output-in-groups)。
 
   </Accordion>
 

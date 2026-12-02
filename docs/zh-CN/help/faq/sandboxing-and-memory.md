@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Sandboxing and memory"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","is-there-a-dedicated-sandboxing-doc"],["accordionOpen","docker-feels-limited-how-do-i-enable-full-features"],["accordionOpen","can-i-keep-dms-personal-but-make-groups-public-sandboxed-with-one-agent"],["accordionOpen","how-do-i-bind-a-host-folder-into-the-sandbox"],["accordionOpen","how-does-memory-work"],["accordionOpen","memory-keeps-forgetting-things-how-do-i-make-it-stick"],["accordionOpen","does-memory-persist-forever-what-are-the-limits"],["accordionOpen","does-semantic-memory-search-require-an-openai-api-key"]]
     source_hash: 3ccccddbdc6ebb54cbb4ddb8ca8b5dcfd9d31ff46cbfe089eca320950b2b5b4f
     source_path: help/faq/sandboxing-and-memory.md
     workflow: 17
@@ -35,7 +36,7 @@ x-i18n:
   <Accordion title="能否用一个智能体保持私信私密，同时让群组公开并在沙箱中运行？">
     可以，前提是私密流量来自**私信**，公开流量来自**群组**。设置 `agents.defaults.sandbox.mode: "non-main"`，使群组/频道会话（非主会话键）在配置的沙箱后端中运行，而主私信会话仍在宿主机上运行。使用 Docker 时选择 `backend: "docker"`，使用 Podman 时选择 `backend: "podman"`。通过 `tools.sandbox.tools` 限制沙箱会话中可用的工具。
 
-    设置指南：[群组：私人私信 + 公开群组](/zh-CN/channels/groups#pattern-personal-dms-public-groups-single-agent)。配置键参考：[网关配置](/zh-CN/gateway/config-agents/sandbox#agentsdefaultssandbox)。
+    设置指南：[群组：私人私信 + 公开群组](/zh-CN/channels/groups#pattern-personal-dms-public-groups-single-agent)。配置键参考：[网关配置](https://docs.openclaw.ai/gateway/config-agents/sandbox#agentsdefaultssandbox)。
 
   </Accordion>
 
@@ -44,7 +45,7 @@ x-i18n:
 
     OpenClaw 会同时根据规范化路径和通过最深层现有祖先目录解析出的真实路径来验证绑定挂载源，因此，即使路径的最后一段尚不存在，通过符号链接父目录逃逸的路径也会被拒绝。
 
-    请参阅[沙箱](/zh-CN/gateway/sandboxing#multiple-folders-for-one-agent)和[沙箱、工具策略与提权](/zh-CN/gateway/sandbox-vs-tool-policy-vs-elevated#bind-mounts-security-quick-check)。
+    请参阅[沙箱](https://docs.openclaw.ai/gateway/sandboxing#multiple-folders-for-one-agent)和[沙箱、工具策略与提权](https://docs.openclaw.ai/gateway/sandbox-vs-tool-policy-vs-elevated#bind-mounts-security-quick-check)。
 
   </Accordion>
 

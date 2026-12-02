@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## First 60 seconds if something is broken","## Quick start and first-run setup","## Models, failover, and auth profiles","## Miscellaneous","## Where each section moved","## Related"]
     prompt_version: 32
+    source_component_anchors: [["stepOpen","quick-status"],["stepOpen","pasteable-report-safe-to-share"],["stepOpen","daemon-%2B-port-state"],["stepOpen","deep-checks"],["stepOpen","tail-the-latest-log"],["stepOpen","run-the-doctor-repairs"],["stepOpen","gateway-snapshot-ws-only"],["accordionOpen","what-is-the-default-model-for-anthropic-with-an-api-key"]]
     source_hash: 557e4e7acc6314500ec2c19204464e6f5437adb157e817bd71fbb73c8b658db4
     source_path: help/faq.md
     workflow: 17

@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Install","### Sources and locators","### Config includes and invalid-config repair","### --force confirmation and reinstall vs update","### --pin scope","### --acknowledge-install-policy-warning","### ClawHub security audit","### Hook packs and npm specs","### Git repositories","### Archives","### Marketplace shorthand","### Local paths and bundle formats","## Enable installed plugins"]
     prompt_version: 32
+    source_component_anchors: [["tabOpen","marketplace-sources"],["tabOpen","remote-marketplace-rules"]]
     source_hash: e9942c04c17a06430001b854edecebef04725a036bd35576859a9154ea42bbe0
     source_path: cli/plugins/install.md
     workflow: 17
@@ -65,7 +66,7 @@ ClawHub のパッケージと OpenClaw の同梱・公式カタログは、信�
 </Warning>
 
 同梱プラグインと、公式カタログに掲載された検証済みの自社プラグインでは、セットアップ、インストール、有効化、更新、Doctor による修復の際に `--accept-capabilities` は不要です。ローカルコピーや未検証のソースには、パッケージ名が公式プラグインと一致していても、引き続き機能への同意が必要です。この免除によって、OAuth、オペレーティングシステム、ランタイムツールの権限が付与されることはありません。
-[機能への同意](/ja-JP/plugins/manage-plugins#capability-consent)を参照してください。
+[機能への同意](https://docs.openclaw.ai/plugins/manage-plugins#capability-consent)を参照してください。
 
 `--link` によるインストールを含め、`plugins.load.paths` 経由で選択したローカルコピーは、公式パッケージの信頼性を引き継ぎません。`--force` でも、この扱いは変わりません。
 チャネルの永続的な受信キューなどで信頼済みのプラグイン状態が必要な場合、起動時に拒否されたことが記録され、チャネルはブロックされたままになり、自動で再試行されることはありません。Doctor と `openclaw update status` では、稼働中の Gateway に記録された失敗を、ソースや解決方法とともに確認できます。公式 npm パッケージまたは ClawHub に掲載されているパッケージをインストールし、`plugins.load.paths` からローカルの上書き設定を削除してから、チャネルを再起動します。
@@ -119,7 +120,7 @@ OpenClaw はインストール前に、公開情報に示されているプラ�
 
 `plugins` セクション、または変更対象の `plugins.entries.<id>` エントリが単一ファイルの `$include` で定義されている場合、`plugins install/update/enable/disable/uninstall` は、変更対象を定義している最も深いインクルード先のファイルに変更を直接書き込み、`openclaw.json` には手を加えません。ルートでのインクルード（ルートオブジェクトに `$include` が記述されている設定の全セクション）、インクルードの配列、同じ階層に上書き指定があるインクルード、複数のインクルード先ファイルにまたがる変更、インクルード先のファイル自体にネストされた `$include` の記述が残っているインクルードは、フラット化されずに拒否されます。サポートされる形式については、[設定のインクルード](/ja-JP/gateway/configuration)を参照してください。
 
-インストール前の設定が不正な場合、通常、`plugins install` は処理を続行せず、先に `openclaw doctor --fix` を実行するよう案内します。Doctor は[従来のキーの移行](/ja-JP/gateway/doctor#detailed-behavior-and-rationale)を担当し、不正なプラグインエントリを隔離できます。Gateway の起動およびホットリロードでは、その修復を実行せずに、不正なプラグイン設定を拒否します。既存の設定が不正でもプラグインをインストールできる唯一の例外は、`openclaw.install.allowInvalidConfigRecovery` を明示的に有効にしたバンドル済みプラグインに限って利用できる復旧手順です。
+インストール前の設定が不正な場合、通常、`plugins install` は処理を続行せず、先に `openclaw doctor --fix` を実行するよう案内します。Doctor は[従来のキーの移行](https://docs.openclaw.ai/gateway/doctor#detailed-behavior-and-rationale)を担当し、不正なプラグインエントリを隔離できます。Gateway の起動およびホットリロードでは、その修復を実行せずに、不正なプラグイン設定を拒否します。既存の設定が不正でもプラグインをインストールできる唯一の例外は、`openclaw.install.allowInvalidConfigRecovery` を明示的に有効にしたバンドル済みプラグインに限って利用できる復旧手順です。
 
 既存のホスト設定が正常で、新たにインストールしたプラグイン自体の設定が存在しない場合、OpenClaw は不正なエントリを有効な状態で書き込む代わりに、無効化した状態でインストールを記録します。`plugins.entries.<id>.config` を設定してから、`openclaw plugins enable <id>` を実行してください。既存のプラグイン設定エントリが存在しても、その内容が不正であれば、エントリは書き換えられず、インストールは失敗します。
 
@@ -140,7 +141,7 @@ OpenClaw はインストール前に、公開情報に示されているプラ�
 
 既知の npm プロジェクトの破損やインストールメタデータの欠落を検出すると、OpenClaw は影響を受けた `node_modules`、ロックファイル、shrinkwrap ファイルをステージングディレクトリの外に隔離し、再構築を 1 回試行します。失敗後も、表示された隔離先のパスを利用できます。復旧に失敗した場合、以前のプロジェクトは変更されません。
 
-以前に削除したプラグインをインストールすると、アンインストールマーカーが置き換えられ、デフォルトで有効になります。無効化されている既存のインストールに上書きして再インストールする場合、その `enabled: false` は保持されます。`--no-enable` でもその選択が保持されます。`--force` でケイパビリティが承認されることはありません。過去の有効な同意を再利用できない場合は、インストールが確定する前に、ケイパビリティを確認して同意してください。その後、`openclaw plugins enable <id>` でプラグインを有効にしてください。[ケイパビリティへの同意](/ja-JP/plugins/manage-plugins#capability-consent)を参照してください。
+以前に削除したプラグインをインストールすると、アンインストールマーカーが置き換えられ、デフォルトで有効になります。無効化されている既存のインストールに上書きして再インストールする場合、その `enabled: false` は保持されます。`--no-enable` でもその選択が保持されます。`--force` でケイパビリティが承認されることはありません。過去の有効な同意を再利用できない場合は、インストールが確定する前に、ケイパビリティを確認して同意してください。その後、`openclaw plugins enable <id>` でプラグインを有効にしてください。[ケイパビリティへの同意](https://docs.openclaw.ai/plugins/manage-plugins#capability-consent)を参照してください。
 
 すでにインストールされているプラグイン ID に対して `plugins install` を実行すると、OpenClaw は処理を停止し、通常のアップグレードには `plugins update <id-or-npm-spec>`、別のソースから意図的に現在のインストールを上書きする場合には `plugins install <package> --force` を使うよう案内します。任意のソースについては引き続き、対話形式で出所に関する警告が表示されます。非対話型のインストールでは、確認後に `--force` を渡す必要があります。信頼済みの ClawHub および OpenClaw カタログのソースでは不要です。`--link` を使う場合、`--force` はソースを承認しますが、パスをリンクするインストール方式は変更しません。
 
@@ -300,7 +301,7 @@ POSIX システムでは、ローカルパスはファイルシステムがた�
 そのため、そのワークスペースプラグインが無効になっているか許可リストに含まれていない間は、
 ローカルのチャンネルプラグインのセットアップコードは実行されません。リンクとしてインストールしたプラグインと
 明示的な`plugins.load.paths`エントリには、解決後のプラグインの出所に応じた通常のポリシーが適用されます。
-[プラグインポリシーの設定](/ja-JP/tools/plugin#configure-plugin-policy)
+[プラグインポリシーの設定](https://docs.openclaw.ai/tools/plugin#configure-plugin-policy)
 と[設定リファレンス](/gateway/config-extensions#plugins)を参照してください。
 
 npm からのインストール時に`--pin`を使用すると、既定では固定しない動作を維持したまま、解決された厳密な指定（`name@version`）を管理対象プラグインのインデックスに保存できます。

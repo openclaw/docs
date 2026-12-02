@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Logging and debugging"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","where-are-logs"],["accordionOpen","how-do-i-start-stop-restart-the-gateway-service"],["accordionOpen","i-closed-my-terminal-on-windows-how-do-i-restart-openclaw"],["accordionOpen","the-gateway-is-up-but-replies-never-arrive-what-should-i-check"],["accordionOpen","disconnected-from-gateway-no-reason-what-now"],["accordionOpen","telegram-setmycommands-fails-what-should-i-check"],["accordionOpen","tui-shows-no-output-what-should-i-check"],["accordionOpen","how-do-i-completely-stop-then-start-the-gateway"],["accordionOpen","eli5-openclaw-gateway-restart-vs-openclaw-gateway"],["accordionOpen","fastest-way-to-get-more-details-when-something-fails"]]
     source_hash: 460ef3377da5056a406a6929e457c521807d0f3e4fdcebf1fdfde49f5e5172b1
     source_path: help/faq/logging-and-debugging.md
     workflow: 17
@@ -18,7 +19,7 @@ x-i18n:
 
 <AccordionGroup>
   <Accordion title="ログはどこにありますか？">
-    ファイルログ（構造化）：選択した状態ディレクトリ内の `logs/openclaw-YYYY-MM-DD.log`、または名前付きプロファイルの場合は `logs/openclaw-<profile>-YYYY-MM-DD.log` にあります。フォールバック先については[ログの保存場所](/ja-JP/logging#where-logs-live)を参照してください。固定パスは `logging.file`、ファイルログのレベルは `logging.level`、コンソール出力の詳細度は `--verbose` と `logging.consoleLevel` で設定します。
+    ファイルログ（構造化）：選択した状態ディレクトリ内の `logs/openclaw-YYYY-MM-DD.log`、または名前付きプロファイルの場合は `logs/openclaw-<profile>-YYYY-MM-DD.log` にあります。フォールバック先については[ログの保存場所](https://docs.openclaw.ai/logging#where-logs-live)を参照してください。固定パスは `logging.file`、ファイルログのレベルは `logging.level`、コンソール出力の詳細度は `--verbose` と `logging.consoleLevel` で設定します。
 
     手早くログを追跡する方法：
 

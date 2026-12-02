@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## What is OpenClaw?"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","what-is-openclaw-in-one-paragraph"],["accordionOpen","can-my-team-share-one-openclaw"],["accordionOpen","value-proposition"],["accordionOpen","i-just-set-it-up-what-should-i-do-first"],["accordionOpen","what-are-the-top-five-everyday-use-cases-for-openclaw"],["accordionOpen","can-openclaw-help-with-lead-gen-outreach-ads-and-blogs-for-a-saas"],["accordionOpen","is-openclaw-owned-by-openai"],["accordionOpen","what-does-openclaw-send-to-the-foundation"],["accordionOpen","how-is-openclaw-funded-and-how-does-that-compare"],["accordionOpen","what-are-the-advantages-vs-claude-code-for-web-development"]]
     source_hash: a144b8a6aa627518f6fa599f049ff04c32132a95efcca0c7d707b8b6a8f38083
     source_path: help/faq/what-is-openclaw.md
     workflow: 17
@@ -22,7 +23,7 @@ x-i18n:
   </Accordion>
 
   <Accordion title="我的团队可以共享一个 OpenClaw 吗？">
-    可以。共享网关是一种受到全面支持的一等部署方式：会话会记录不可更改的创建者、可分配的所有者，以及向会话发送过提示的人员；控制界面会实时显示谁正在查看和输入；共享会话产生的提交还可以附带 `Co-authored-by` 尾注，注明参与引导的人员。[命名操作员角色](/zh-CN/gateway/operator-scopes#named-operator-roles)限定了每位团队成员可以执行的操作。
+    可以。共享网关是一种受到全面支持的一等部署方式：会话会记录不可更改的创建者、可分配的所有者，以及向会话发送过提示的人员；控制界面会实时显示谁正在查看和输入；共享会话产生的提交还可以附带 `Co-authored-by` 尾注，注明参与引导的人员。[命名操作员角色](https://docs.openclaw.ai/gateway/operator-scopes#named-operator-roles)限定了每位团队成员可以执行的操作。
 
     需要遵守一个边界：一个网关就是一个信任域。请与彼此信任的人共享；互相敌对的用户需要使用独立的网关。参见[多人协作](/start/multiplayer)、[多用户模式](/zh-CN/concepts/multi-user)和[安全](/zh-CN/gateway/security)。
 

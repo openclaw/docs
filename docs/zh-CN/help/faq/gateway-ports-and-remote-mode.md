@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Gateway: ports, \"already running\", and remote mode"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","what-port-does-the-gateway-use"],["accordionOpen","why-does-openclaw-gateway-status-report-a-running-process-but-a-failed-connection"],["accordionOpen","why-does-openclaw-gateway-status-show-config-cli-and-config-service-different"],["accordionOpen","what-does-another-gateway-instance-is-already-listening-mean"],["accordionOpen","how-do-i-run-openclaw-in-remote-mode-client-connects-to-a-gateway-elsewhere"],["accordionOpen","the-control-ui-says-unauthorized-or-keeps-reconnecting-what-now"],["accordionOpen","i-set-gateway-bind-tailnet-but-it-listens-only-on-loopback"],["accordionOpen","can-i-run-multiple-gateways-on-the-same-host"],["accordionOpen","what-does-invalid-handshake-code-1008-mean"]]
     source_hash: d90857d3dfc1edb3bcf003d623d0a360edd68c19f8855f5fe447ed7cc15b4cf3
     source_path: help/faq/gateway-ports-and-remote-mode.md
     workflow: 17

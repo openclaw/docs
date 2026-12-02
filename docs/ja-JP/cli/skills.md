@@ -265,7 +265,7 @@ clawhub --workdir ~/.openclaw uninstall @owner/my-skill
 clawhub --workdir "$OPENCLAW_STATE_DIR" uninstall @owner/my-skill
 ```
 
-デフォルトの[スキル変更監視](/ja-JP/tools/skills#snapshots-and-refresh)は、次のエージェントターンで
+デフォルトの[スキル変更監視](https://docs.openclaw.ai/tools/skills#snapshots-and-refresh)は、次のエージェントターンで
 削除を検知する。監視が無効な場合は、新しいセッションを開始する。
 
 ## 個人用スキルライブラリ
@@ -365,7 +365,7 @@ CLI 接続がプレゼンスに表示されない場合でも、同じ永続的�
 所有権をチームに移すには、管理者権限が必要です。保存した内容は
 デフォルトで新しいセッションに反映されます。既存のセッションに反映するには、スキルを明示的に追加するか、
 選択済みのスキルを更新します。削除しても、すでに選択されているリビジョンは保持されます。
-[個人ライブラリの所有権とリビジョン](/ja-JP/tools/skills#personal-skills-on-a-shared-gateway)を参照してください。
+[個人ライブラリの所有権とリビジョン](https://docs.openclaw.ai/tools/skills#personal-skills-on-a-shared-gateway)を参照してください。
 
 ## スキルワークショップ
 

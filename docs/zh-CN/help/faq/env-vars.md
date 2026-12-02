@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Env vars and .env loading"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","how-does-openclaw-load-environment-variables"],["accordionOpen","i-started-the-gateway-via-the-service-and-my-env-vars-disappeared-what-now"],["accordionOpen","i-set-copilot-github-token-but-models-status-shows-shell-env-off-why"]]
     source_hash: 984beb8f8cdd805eb217ec82a4eb664f8a958f46a324ed76676ef26a87e993ba
     source_path: help/faq/env-vars.md
     workflow: 17

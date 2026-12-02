@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## What is OpenClaw?"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","what-is-openclaw-in-one-paragraph"],["accordionOpen","can-my-team-share-one-openclaw"],["accordionOpen","value-proposition"],["accordionOpen","i-just-set-it-up-what-should-i-do-first"],["accordionOpen","what-are-the-top-five-everyday-use-cases-for-openclaw"],["accordionOpen","can-openclaw-help-with-lead-gen-outreach-ads-and-blogs-for-a-saas"],["accordionOpen","is-openclaw-owned-by-openai"],["accordionOpen","what-does-openclaw-send-to-the-foundation"],["accordionOpen","how-is-openclaw-funded-and-how-does-that-compare"],["accordionOpen","what-are-the-advantages-vs-claude-code-for-web-development"]]
     source_hash: a144b8a6aa627518f6fa599f049ff04c32132a95efcca0c7d707b8b6a8f38083
     source_path: help/faq/what-is-openclaw.md
     workflow: 17
@@ -22,7 +23,7 @@ x-i18n:
   </Accordion>
 
   <Accordion title="チームで1つのOpenClawを共有できますか？">
-    はい。共有ゲートウェイは正式にサポートされる主要なデプロイ形態です。セッションには、変更できない作成者、割り当て可能な所有者、プロンプトを送信した人が記録されます。コントロールUIには、閲覧中や入力中の人がリアルタイムで表示されます。また、共有セッションからのコミットには、そのセッションを方向づけた人の`Co-authored-by`トレーラーを付けられます。[名前付きオペレーターロール](/ja-JP/gateway/operator-scopes#named-operator-roles)によって、各チームメンバーが実行できる操作が制限されます。
+    はい。共有ゲートウェイは正式にサポートされる主要なデプロイ形態です。セッションには、変更できない作成者、割り当て可能な所有者、プロンプトを送信した人が記録されます。コントロールUIには、閲覧中や入力中の人がリアルタイムで表示されます。また、共有セッションからのコミットには、そのセッションを方向づけた人の`Co-authored-by`トレーラーを付けられます。[名前付きオペレーターロール](https://docs.openclaw.ai/gateway/operator-scopes#named-operator-roles)によって、各チームメンバーが実行できる操作が制限されます。
 
     守るべき境界があります。1つのゲートウェイは1つの信頼ドメインです。互いに信頼できる人と共有してください。互いに敵対するユーザーには、別々のゲートウェイが必要です。[マルチプレイヤー](/start/multiplayer)、[マルチユーザーモード](/ja-JP/concepts/multi-user)、[セキュリティ](/ja-JP/gateway/security)を参照してください。
 

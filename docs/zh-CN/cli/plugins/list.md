@@ -68,9 +68,9 @@ ID，并将可信的 ID 复制到 `openclaw.json` 中的 `plugins.allow`。当
 
 调试运行时钩子时：
 
-- `openclaw plugins inspect <id> --runtime --json` 会显示通过加载模块进行的一轮检查所获得的已注册钩子和诊断信息。运行时检查使用不缓存、不激活插件的注册表，并在输出结果前释放其检查占用。它会等待此次释放应触发的资源清理完成；如果清理失败，就不会返回成功结果。如果 SDK 宿主仍在借用此次检查中的提供商回调，该宿主会保留支撑这些回调的资源，并在拆除过程中报告后续发生的任何清理失败；请参阅[保留的 SDK 契约](/zh-CN/plugins/sdk-migration/compatibility-policy#retained-helper-contracts)。这不会停止正在运行的网关，也不会调用上下文引擎工厂。运行时检查绝不会安装依赖；请使用 `openclaw doctor --fix` 清理旧版依赖状态，或恢复配置中引用但已缺失的可下载插件。
+- `openclaw plugins inspect <id> --runtime --json` 会显示通过加载模块进行的一轮检查所获得的已注册钩子和诊断信息。运行时检查使用不缓存、不激活插件的注册表，并在输出结果前释放其检查占用。它会等待此次释放应触发的资源清理完成；如果清理失败，就不会返回成功结果。如果 SDK 宿主仍在借用此次检查中的提供商回调，该宿主会保留支撑这些回调的资源，并在拆除过程中报告后续发生的任何清理失败；请参阅[保留的 SDK 契约](https://docs.openclaw.ai/plugins/sdk-migration/compatibility-policy#retained-helper-contracts)。这不会停止正在运行的网关，也不会调用上下文引擎工厂。运行时检查绝不会安装依赖；请使用 `openclaw doctor --fix` 清理旧版依赖状态，或恢复配置中引用但已缺失的可下载插件。
 - `openclaw gateway status --deep --require-rpc` 会确认可访问的网关 URL/配置档案、服务/进程提示、配置路径和 RPC 健康状况。
-- 如果运行时检查中没有出现仅提供钩子的插件，请确认其[钩子启动意图](/zh-CN/tools/plugin#plugin-hooks)：可以是在清单中设置 `activation.onCapabilities: ["hook"]` 并显式启用插件，也可以是采用表示需要启动的 `plugins.entries.<id>.hooks` 策略，例如 `allowConversationAccess: true`。全局禁用、拒绝规则和限制性允许列表仍具有更高优先级。
+- 如果运行时检查中没有出现仅提供钩子的插件，请确认其[钩子启动意图](https://docs.openclaw.ai/tools/plugin#plugin-hooks)：可以是在清单中设置 `activation.onCapabilities: ["hook"]` 并显式启用插件，也可以是采用表示需要启动的 `plugins.entries.<id>.hooks` 策略，例如 `allowConversationAccess: true`。全局禁用、拒绝规则和限制性允许列表仍具有更高优先级。
 - 非内置的对话钩子（`before_model_resolve`、`agent_turn_prepare`、`before_prompt_build`、`before_agent_reply`、`llm_input`、`llm_output`、`before_agent_run`、`before_agent_finalize`、`agent_end`）需要 `plugins.entries.<id>.hooks.allowConversationAccess=true`。
 - `session_end` 元数据不需要对话访问权限。其限定读取范围的 `ctx.endedTranscript` 读取器则需要，并会在未获授权时报告 `conversation-access-required`。
 

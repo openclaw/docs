@@ -9,6 +9,7 @@ x-i18n:
     postprocess_version: locale-links-v2
     source_headings: ["## Config basics"]
     prompt_version: 32
+    source_component_anchors: [["accordionOpen","what-format-is-the-config-where-is-it"],["accordionOpen","i-set-gateway-bind-lan-or-tailnet-and-now-nothing-listens-the-ui-says-unauthorized"],["accordionOpen","why-do-i-need-a-token-on-localhost-now"],["accordionOpen","do-i-have-to-restart-after-changing-config"],["accordionOpen","how-do-i-enable-web-search-and-web-fetch"],["accordionOpen","config-apply-wiped-my-config-how-do-i-recover-and-avoid-this"],["accordionOpen","how-do-i-run-a-central-gateway-with-specialized-workers-across-devices"],["accordionOpen","can-the-openclaw-browser-run-headless"],["accordionOpen","how-do-i-use-brave-for-browser-control"]]
     source_hash: 0e6e60fa8e3b972b1773228cf17c792bdd5f5318a689524cc4d79086dc982006
     source_path: help/faq/config-basics.md
     workflow: 17
@@ -140,7 +141,7 @@ x-i18n:
 
     避免这种情况：使用 `openclaw config set` 进行小幅更改，使用 `openclaw configure` 进行交互式编辑，使用 `config.schema.lookup` 检查不熟悉的路径（返回浅层架构节点及其直接子节点摘要），使用 `config.patch` 进行部分 RPC 编辑——仅在替换完整配置时使用 `config.apply`。面向智能体的 `gateway` 运行时工具拒绝重写 `tools.exec.ask` / `tools.exec.security`，即使通过旧版 `tools.bash.*` 别名也不例外。
 
-    文档：[配置](/zh-CN/cli/config)、[配置向导](/zh-CN/cli/configure)、[网关故障排查](/zh-CN/gateway/troubleshooting#gateway-rejected-invalid-config)、[诊断工具](/zh-CN/gateway/doctor)。
+    文档：[配置](/zh-CN/cli/config)、[配置向导](/zh-CN/cli/configure)、[网关故障排查](https://docs.openclaw.ai/gateway/troubleshooting#gateway-rejected-invalid-config)、[诊断工具](/zh-CN/gateway/doctor)。
 
   </Accordion>
 

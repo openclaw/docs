@@ -863,7 +863,7 @@ ssh -T user@gateway-host 'openclaw update --yes' </dev/null
 | `--timeout <seconds>` | 以秒为单位的更新总时限，涵盖目标解析、版本准备和对重启过程的跟踪。未指定时，版本准备的时限为 45 分钟，检查和启动器试运行仍各自受原有时限约束。 |
 | `--drain-timeout <seconds>` | 仅适用于不可变安装。覆盖中断前等待现有任务结束的时限，独立于候选版本检查和就绪截止时间。`update recover` 也接受此标志。恢复过程中，健康的进程始终保持运行。 |
 | `--yes` | 跳过确认提示（例如降级确认）。 |
-| `--reapply-local-overrides` | 预先准备版本的更新方式目前不接受此标志。请保存修改，在不使用此标志的情况下更新，然后[手动重新应用覆盖项](/zh-CN/install/updating#local-packaged-code-overrides)。 |
+| `--reapply-local-overrides` | 预先准备版本的更新方式目前不接受此标志。请保存修改，在不使用此标志的情况下更新，然后[手动重新应用覆盖项](https://docs.openclaw.ai/install/updating#local-packaged-code-overrides)。 |
 | `--accept-capabilities` | 在更新后同步期间，接受每个插件经过审查的能力变更。这只确认暂存版本所列的具体能力范围，不会禁用能力检查，也不会为未来的变更建立信任。 |
 | `--full-integrity-check` | 预先准备版本的更新方式不接受此标志。请单独使用 `openclaw doctor --fix --full-integrity-check` 执行完整的迁移检查。`update repair` 仍接受此标志，`update wizard` 遵循所选的更新路径。 |
 
@@ -1010,7 +1010,7 @@ Git 安装的情况。如果无法解析目标版本，`targetVersion` 仍为 `n
 降级需要确认，因为较旧的版本可能会破坏配置。
 如果此安装已将会话迁移到 SQLite，请先恢复已归档的旧版
 会话记录文件，再启动使用文件存储的旧版本。请参阅
-[Doctor：将会话迁移到 SQLite 后降级](/zh-CN/cli/doctor#downgrading-after-session-sqlite-migration)。
+[Doctor：将会话迁移到 SQLite 后降级](https://docs.openclaw.ai/cli/doctor#downgrading-after-session-sqlite-migration)。
 </Warning>
 
 ## `update wizard`
