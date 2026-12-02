@@ -8516,7 +8516,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /platforms/mac/bundled-gateway
 - Headings:
-  - H2: Automatic setup
+  - H2: First-run setup
   - H3: Terminal commands
   - H3: Existing and development Gateways
   - H3: Set up Chrome
@@ -16461,9 +16461,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /start/onboarding
 - Headings:
-  - H2: Automatic first run
+  - H2: First run
   - H2: macOS prompts
-  - H2: Manual setup
+  - H2: Setup steps
   - H2: AI connection options
   - H3: Automatic selection
   - H3: Codex login and isolation
