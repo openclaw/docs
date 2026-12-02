@@ -35,8 +35,8 @@ x-i18n:
     - **エージェントのデフォルト + 現在のセッション**：所有者/管理者による `/model <model> -a`（または `--agent`）は、選択されたエージェントを更新します。
     - **グローバルのデフォルト + 現在のセッション**：所有者/管理者による `/model <model> -g`（または `--global`）は、`agents.defaults.model` を更新します。
 
-    `/model <model>` を単独で使用した場合、任意の[モデル選択スコープ](/gateway/config-agents/models#agentsdefaultsmodelselectionscope)を設定しない限り、
-    所有者/管理者の操作で設定済みのデフォルトを永続化する動作が維持されます。
+    [モデル選択のスコープ](/gateway/config-agents/models#agentsdefaultsmodelselectionscope)を設定していない場合、
+    フラグなしの `/model <model>` は、所有者や管理者が実行しても現在のセッションだけを変更します。
 
     例 - 同じモデルに対して、エージェントごとに異なる設定を使用：
 

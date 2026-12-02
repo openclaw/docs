@@ -35,8 +35,8 @@ x-i18n:
     - **智能体默认值 + 当前会话**：所有者/管理员使用 `/model <model> -a`（或 `--agent`）更新所选智能体。
     - **全局默认值 + 当前会话**：所有者/管理员使用 `/model <model> -g`（或 `--global`）更新 `agents.defaults.model`。
 
-    单独使用 `/model <model>` 时，会保留所有者/管理员对已配置默认值的持久化行为，除非
-    你设置了可选的[模型选择范围](/gateway/config-agents/models#agentsdefaultsmodelselectionscope)。
+    如果没有设置[模型选择范围](/gateway/config-agents/models#agentsdefaultsmodelselectionscope)，
+    不带范围标志的 `/model <model>` 只会更改当前会话，即使执行命令的是所有者或管理员。
 
     示例——相同模型，不同智能体使用不同设置：
 
