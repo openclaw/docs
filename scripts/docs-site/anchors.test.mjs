@@ -1,4 +1,6 @@
 import assert from "node:assert/strict";
+import { createHash } from "node:crypto";
+import { preserveSourceComponentAnchors } from "./translated-component-anchors.mjs";
 import { after, before, test } from "node:test";
 import { chromium } from "playwright";
 import { createMarkdownRenderer, renderMdxish } from "./mdx-ish.mjs";
@@ -41,6 +43,29 @@ test("published component anchors survive slugify upgrades", async () => {
         assert.equal(resolveDocsFragment(`#${id}`, new Set(actual)), id);
       }
     }
+  } finally { await page.close(); }
+});
+
+test("translated disclosures keep local IDs and accept the matching English section links", async () => {
+  const source = '<Accordion title="Where is my reply?">Answer</Accordion>\n\n<Step title="Update policy">Step</Step>';
+  const hash = createHash("sha256").update(source).digest("hex");
+  const translation = `---\nx-i18n:\n    source_hash: ${hash}\n---\n\n<Accordion title="回复在哪里？">答复</Accordion>\n\n<Step title="Mise à jour">Étape</Step>`;
+  const preserve = (text) => preserveSourceComponentAnchors(source, text, "/docs", "/docs/test.md", "/docs/zh-CN/test.md");
+  const page = await browser.newPage();
+  try {
+    const { siteJs } = await import("./site-js.mjs");
+    const frozen = preserve(translation);
+    assert.equal(preserve(frozen), frozen);
+    const html = renderMdxish(frozen, createMarkdownRenderer());
+    await page.route("https://anchors.example/translation", route => route.fulfill({
+      contentType: "text/html; charset=utf-8", body: `<main class="main"><article class="doc">${html}</article></main><script>${siteJs()}</script>`,
+    }));
+    await page.goto("https://anchors.example/translation#where-is-my-reply");
+    await page.waitForSelector("details[open]");
+    assert.equal(await page.locator('details:has(#where-is-my-reply) summary').textContent(), "回复在哪里？");
+    assert.equal(await page.locator('[id="mise-%C3%A0-jour"] #update-policy').count(), 1);
+    await page.setContent(renderMdxish(frozen.replace("<Step ", "<Tab ").replace("</Step>", "</Tab>"), createMarkdownRenderer()));
+    assert.equal(await page.locator("#update-policy, #where-is-my-reply").count(), 0);
   } finally { await page.close(); }
 });
 

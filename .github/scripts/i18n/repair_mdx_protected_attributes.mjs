@@ -313,6 +313,10 @@ async function main() {
   const require = createRequire(path.join(moduleRoot, "package.json"));
   const { createProcessor } = await import(pathToFileURL(require.resolve("@mdx-js/mdx")).href);
   const { markdownProcessor, processorForPath } = createTranslationProcessors(createProcessor);
+  // Older pinned publisher snapshots predate translated section aliases.
+  const anchorModule = path.join(workspace, "scripts/docs-site/translated-component-anchors.mjs");
+  const preserveAnchors = fs.existsSync(anchorModule)
+    ? (await import(pathToFileURL(anchorModule).href)).preserveSourceComponentAnchors : undefined;
   const repaired = [];
 
   for (const line of fs.readFileSync(manifest, "utf8").split(/\r?\n/u).filter(Boolean)) {
@@ -325,19 +329,21 @@ async function main() {
     const translated = fs.readFileSync(translatedPath, "utf8");
     let result;
     try {
+      const source = fs.readFileSync(sourcePath, "utf8");
       result = repairProtectedAttributes(
         processorForPath(sourcePath),
         markdownProcessor,
-        fs.readFileSync(sourcePath, "utf8"),
+        source,
         translated,
       );
+      if (preserveAnchors) result.value = preserveAnchors(source, result.value, workspace, sourcePath, translatedPath);
     } catch (error) {
       if (process.env.OPENCLAW_DOCS_I18N_LOG_REJECTED_BODY === "1") {
         process.stderr.write(`docs-i18n: rejected protected-attribute body docs/${args.locale}/${relative} ${JSON.stringify(translated)}\n`);
       }
       throw new Error(`docs/${args.locale}/${relative}: ${error.message || error}`, { cause: error });
     }
-    if (result.changed) {
+    if (result.value !== translated) {
       fs.writeFileSync(translatedPath, result.value);
       repaired.push(path.relative(workspace, translatedPath));
     }
