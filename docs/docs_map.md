@@ -14038,6 +14038,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Serving context limits
   - H2: Explicit configuration
   - H2: Advanced configuration
+  - H3: Realtime Talk with vLLM-Omni
   - H3: Prioritize interactive requests
   - H2: Troubleshooting
   - H2: Related
