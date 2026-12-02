@@ -16352,6 +16352,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /specs/native-local-personal-identity
 - Headings:
   - H1: Native local personal identity proposal
+  - H2: Outcome
   - H2: User problem and intended outcome
   - H2: Existing ownership and related work
   - H2: Proposed journey
