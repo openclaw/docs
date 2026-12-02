@@ -3127,6 +3127,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H1: openclaw skills
   - H2: Commands
+  - H2: Check an agent's skill references
   - H2: Release trust
   - H2: Remove a ClawHub skill
   - H2: Personal skill library
