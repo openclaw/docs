@@ -15736,6 +15736,30 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Plugins and Integrations
   - H2: Security and Privacy
 
+## releases/2026.12.1.md
+
+- Route: /releases/2026.12.1
+- Headings:
+  - H1: OpenClaw v2026.12.1
+  - H2: Highlights
+  - H3: Faster multi-step tasks
+  - H3: Faster chats as you connect more apps
+  - H3: Ready-made agents with Templates
+  - H2: Installation and Onboarding
+  - H2: Web UI
+  - H2: Updates and Maintenance
+  - H2: Messaging
+  - H2: Memory
+  - H2: Skills
+  - H2: Native Apps
+  - H2: Models and Providers
+  - H2: Automations and Scheduling
+  - H2: Browser and Computer Use
+  - H2: Plugins and Integrations
+  - H2: Security and Privacy
+  - H2: Other QOL Improvements
+  - H2: Other Bug Fixes
+
 ## releases/2026.6.11.md
 
 - Route: /releases/2026.6.11
@@ -16134,6 +16158,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /releases
 - Headings:
   - H2: Releases
+  - H3: December 2026
   - H3: November 2026
   - H3: October 2026
   - H3: September 2026
