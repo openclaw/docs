@@ -12353,6 +12353,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-overview/infrastructure
 - Headings:
   - H2: Infrastructure
+  - H3: Gateway access-policy lifetime
   - H3: Bounded directory inventories
   - H3: Root-scoped file errors
   - H3: File-watch capacity errors
