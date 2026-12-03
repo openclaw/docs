@@ -12257,6 +12257,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Retroactively recorded shipped exports
   - H3: Reply silence parsing
   - H3: Tool argument redaction
+  - H3: Gateway tool call connection options
   - H3: Process-global API-provider publication
   - H3: Deactivate hook alias
   - H3: Skill Workshop proposal hooks
