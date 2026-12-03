@@ -4128,6 +4128,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Drafts
   - H2: Turn attribution
   - H2: Related
+  - H3: Restarted command output without requester custody
 
 ## concepts/oauth.md
 
