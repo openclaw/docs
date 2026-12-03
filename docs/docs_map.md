@@ -8033,6 +8033,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: What it does
   - H2: Auto-detection (default)
+  - H3: Audio transcription providers
   - H2: OpenAI transcription alongside ChatGPT/Codex OAuth
   - H2: Config examples
   - H3: Provider + CLI fallback (OpenAI + Whisper CLI)
@@ -8208,6 +8209,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Proxy support (audio/video provider calls)
   - H2: Capabilities
   - H2: Provider support matrix
+  - H3: Audio
+  - H3: Image
+  - H3: Video
+  - H3: Media types not declared
   - H2: Model selection guidance
   - H2: Attachment policy
   - H3: File-attachment extraction
@@ -17440,6 +17445,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Capabilities
   - H2: Local media files
   - H2: Provider capability matrix
+  - H3: Realtime transcription
+  - H3: Realtime voice
   - H2: Async vs synchronous
   - H2: Speech-to-text and Voice Call
   - H2: Provider mappings (how vendors split across surfaces)
