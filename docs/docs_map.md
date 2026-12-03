@@ -161,6 +161,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /automation/cron-jobs/troubleshooting
 - Headings:
   - H2: Troubleshooting
+  - H3: Editing an automation from chat
   - H3: Command ladder
 
 ## automation/cron-jobs/webhooks.md
