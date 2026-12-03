@@ -16621,6 +16621,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Grok Build in native chat
   - H2: Qoder CLI in native chat
   - H2: Google Antigravity in native chat
+  - H3: Registry runtime fallback
   - H2: Permissions for native chat runtimes
   - H2: Required config
   - H2: Repair existing bare-session histories
