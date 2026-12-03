@@ -13671,6 +13671,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Quick start
   - H3: Install and start oMLX
   - H3: Connect OpenClaw
+  - H2: Refresh a model's serving limit
   - H2: Memory embeddings
   - H2: Server URL and authentication
   - H2: Non-interactive onboarding
