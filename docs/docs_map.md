@@ -5477,6 +5477,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Plugin prompt-modification permission
   - H2: Retired A2UI widgets
+  - H2: Retired Access plugin
   - H2: Skill library tool split
   - H2: Skill Workshop plugin policy
   - H2: Group allowlist fallback
@@ -9986,7 +9987,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Uninstall plugins
   - H2: Choose a source
   - H2: Publish plugins
-  - H2: OpenClaw ID Access page
   - H2: Related
 
 ## plugins/manifest.md
@@ -11248,13 +11248,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Distribution
   - H2: Surface
   - H2: Related docs
-
-## plugins/reference/openclaw-id-access.md
-
-- Route: /plugins/reference/openclaw-id-access
-- Headings:
-  - H2: Distribution
-  - H2: Surface
 
 ## plugins/reference/opencode-go.md
 
