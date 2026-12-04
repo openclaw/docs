@@ -3016,6 +3016,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H1: openclaw qr
   - H2: Options
   - H2: Setup code contents
+  - H2: Gateway certificate
   - H2: Gateway URL resolution
   - H2: Auth resolution (no --remote)
   - H2: Auth resolution (--remote)
