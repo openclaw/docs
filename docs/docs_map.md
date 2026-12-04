@@ -9318,6 +9318,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Stop and cancellation
   - H2: Saved-account usage
   - H2: Native subagent status
+  - H2: Choosing subagent tools
   - H2: Requirements
   - H2: Quickstart
   - H2: Verify Codex runtime
@@ -12032,6 +12033,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Workspace access
   - H2: Agent workspace context
   - H2: Subagent progress references
+  - H2: Subagent depth policy
   - H2: Tool failure diagnostics
   - H2: ACP harness turns
   - H2: Session persistence
