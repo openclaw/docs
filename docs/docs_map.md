@@ -14347,6 +14347,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Package-publication recovery receipt
   - H2: Immutable installation preparation
   - H3: Immutable release-retention inventory
+  - H3: Session usage totals
   - H3: Usage-ranked tool index
   - H3: Pending-input endings
 
