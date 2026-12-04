@@ -64,6 +64,10 @@ export function createHomeGlimm(load) {
         canvas.addEventListener("webglcontextlost", task.finish, { once: true });
         const brand = getComputedStyle(document.body).getPropertyValue("--brand").trim();
         const light = document.documentElement.dataset.theme === "light";
+        const width = window.innerWidth;
+        const height = window.innerHeight;
+        const inset = Math.min(width, height) / 2;
+        const rtl = document.documentElement.dir === "rtl";
         // Keep the dark sweep coral, without the shader's white specular highlight.
         sweep = glimm.playSweep(shader, {
           palette: light ? glimm.accentPair(brand, "#ffd4c7") : glimm.accentPair("#a83e30", "#d46148"),
@@ -71,7 +75,9 @@ export function createHomeGlimm(load) {
           midpoint: .48, peakAlpha: light ? .45 : .22, bandTight: 16,
           brightness: light ? 1 : .55,
           waveAmount: .5, rippleAmount: .2, swellAmount: light ? .25 : 0,
-          direction: document.documentElement.dir === "rtl" ? "rtl" : "ltr",
+          // Equal pixel offsets from the centre retain the 45-degree sweep at every aspect ratio.
+          direction: "origin",
+          origin: [0.5 + (rtl ? inset : -inset) / width, 0.5 - inset / height],
           onMidpoint: swap,
         });
         sweep.done.then(task.finish, task.finish);
