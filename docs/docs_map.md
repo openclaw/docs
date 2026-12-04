@@ -4124,6 +4124,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: People cards
   - H2: Reactions
   - H2: Mentioning people
+  - H3: Invite someone new from a mention
   - H2: Mentions tab
   - H2: Agent-spawned sessions
   - H2: Identity-scoped convenience state
