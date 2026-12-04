@@ -5313,6 +5313,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: MCP and plugin tools inside sandbox tool policy
   - H2: tools.codeMode
   - H2: tools.allow / tools.deny
+  - H3: Turning off a built-in tool
   - H2: tools.gatewayPolicy
   - H3: Automation scope and command jobs
   - H2: tools.byProvider
