@@ -7804,6 +7804,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/updating
 - Headings:
   - H2: Linux system service run by another account
+  - H3: Operator-owned update timer
   - H3: Older installed updaters
   - H2: Local packaged-code overrides
   - H2: Update implementation contract
