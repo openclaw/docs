@@ -13471,6 +13471,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Context overflow
   - H3: Embedding model fails to load on a small host
   - H3: Model discovery failures
+  - H3: Server answers without an LM Studio model list
   - H3: LM Studio not detected
   - H3: Authentication errors (HTTP 401)
   - H2: Related
