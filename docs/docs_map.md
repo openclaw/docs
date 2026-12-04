@@ -11002,6 +11002,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Distribution
   - H2: Surface
 
+## plugins/reference/llmman.md
+
+- Route: /plugins/reference/llmman
+- Headings:
+  - H2: Distribution
+  - H2: Surface
+  - H2: Related docs
+
 ## plugins/reference/lmstudio.md
 
 - Route: /plugins/reference/lmstudio
