@@ -11810,6 +11810,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /plugins/sdk-agent-harness/attempt-runtime
 - Headings:
+  - H2: Native thinking intent
   - H2: Guarded active-run injection
   - H2: Tool-result middleware
   - H2: Reply attachments from a remote workspace
@@ -11852,6 +11853,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-agent-harness/registration
 - Headings:
   - H2: Register a harness
+  - H3: Native-aware attempt contract (V3)
   - H3: Hosted workspaces and executor lifecycle
   - H3: Isolated completion
   - H3: Delegated execution
