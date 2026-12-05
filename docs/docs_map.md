@@ -14320,6 +14320,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/database-schemas/integrity-and-recovery
 - Headings:
   - H2: Gateway database ownership
+  - H2: Chat history projection recovery
   - H2: Integrity checks
   - H3: Startup on multi-agent hosts
   - H2: btrfs and NOCOW
