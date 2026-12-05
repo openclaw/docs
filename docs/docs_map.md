@@ -1989,6 +1989,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /ci/watching-runs
 - Headings:
+  - H2: Spotting a possible main break
   - H2: Watching pull request CI
   - H3: Fix failed tests locally
   - H3: Recover an existing PR run first
