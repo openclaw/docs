@@ -10,13 +10,15 @@ with `@openclaw/libterminal`, and replay those bytes through libterminal's
 Ghostty WASM renderer. Use HTML only for documentation around the terminal.
 Never redraw a terminal specimen with HTML elements or browser controls.
 
-The current reference covers both OpenClaw terminal compositions:
+The captured reference documents these historical OpenClaw dependencies:
 
 - the retained agent TUI on `@earendil-works/pi-tui@0.81.1`
 - onboarding and command setup on `@clack/prompts@1.7.0`
 
-Re-audit OpenClaw, Pi, and Clack before treating version-specific behavior as
-current.
+OpenClaw `67a158d9c57` instead declares Pi TUI 1.4.0 and Clack Prompts 1.8.1.
+The existing captures do not prove those versions. Re-audit their component
+APIs and real PTY behavior, then regenerate fixtures from the selected commit
+before presenting version-specific behavior as current.
 
 ## Reuse first
 
