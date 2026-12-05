@@ -4437,6 +4437,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Available tools
   - H2: Creating an independent session
   - H2: Listing and reading sessions
+  - H3: Reading recorded shell commands
+  - H3: Reading file operations
+  - H3: Finding activity across sparse pages
   - H2: Managing session settings and groups
   - H2: Sessions versus conversations
   - H2: Sending cross-session messages
