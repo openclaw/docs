@@ -18203,6 +18203,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Desktop message input
   - H2: Mobile message input
   - H2: Context breakdown
+  - H2: Math rendering
   - H2: Image viewing
   - H2: Collaborator drafts
   - H2: Reactions
