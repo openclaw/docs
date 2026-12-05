@@ -12043,6 +12043,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Native MCP App adapters
   - H2: MCP subprocess runtime
   - H2: Workspace access
+  - H2: Agent tool execution availability
   - H2: Agent workspace context
   - H2: Subagent progress references
   - H2: Subagent depth policy
