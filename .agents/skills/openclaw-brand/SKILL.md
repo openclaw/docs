@@ -28,7 +28,8 @@ directly. The workflow below is for other brand work.
 - Let OpenClaw coral carry primary brand emphasis.
 - Use sea-glass green as a restrained secondary accent.
 - Use neutral ink and warm-paper surfaces as the foundation.
-- Prefer Switzer-compatible sans-serif stacks for interface and body copy.
+- Prefer Switzer-compatible sans-serif stacks for brand and editorial body copy.
+- Product UI typography is host-owned; preserve its theme and user-selected typefaces (Control UI uses Instrument Sans by default).
 - Reserve Sentient-compatible serif stacks for editorial accents and quotations.
 - Use system monospace for code unless the consumer already licenses another face.
 - Preserve logo proportions and colors. Do not rotate, distort, outline, or add effects.

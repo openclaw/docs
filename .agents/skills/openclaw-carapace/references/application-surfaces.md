@@ -11,11 +11,15 @@ control entry points:
 
 ```css
 @import "@openclaw/carapace/components.css";
-@import "@openclaw/carapace/themes/product.css";
 @import "@openclaw/carapace/candidate/controls.css";
 @import "@openclaw/carapace/candidate/feedback.css";
 @import "@openclaw/carapace/candidate/application.css";
 ```
+
+Use `themes/product.css` only for a consumer adopting that transitional theme.
+A host-owned theme instead maps its own values onto the semantic `--oc-*`
+roles; see [consumer-adapters.md](consumer-adapters.md). Do not replace an
+existing token bridge with the product theme as part of a component change.
 
 Compose the contract from these roles:
 
@@ -101,11 +105,12 @@ create application-specific replacements for controls already in Carapace.
   48px. Increase height only when content or platform accessibility requires
   it.
 - Limit motion to disclosure, utility-window entry, progress, and streaming
-  state. Keep transitions between 140ms and 220ms and disable them under
-  `prefers-reduced-motion`.
-- Use coral for primary action and selection, sea for connected identity and
-  secondary context, and status roles for outcomes. Do not recolor neutral
-  structure for decoration.
+  state. Use the semantic duration and easing roles (canonical fast/ui defaults
+  are 160ms/200ms), preserve documented host mappings, and disable nonessential
+  motion under `prefers-reduced-motion`.
+- Use the primary accent for primary actions, secondary accent for connected
+  identity and secondary context, and status roles for outcomes. Preserve the
+  host's selection surface; Control UI uses neutral selection, not coral.
 
 ## Consumer Boundary
 
@@ -113,7 +118,7 @@ The macOS app should map this anatomy onto native SwiftUI and AppKit structures.
 It keeps native materials, title bars, window sizing, sheets, toolbar behavior,
 keyboard commands, and platform accessibility semantics.
 
-The Control UI should compose the CSS classes inside its existing Lit views. It
+At OpenClaw `67a158d9c57`, Control UI composes adapted CSS inside Solid views. It
 keeps route state, WebSocket lifecycle, data loading, local persistence,
 responsive navigation behavior, and docked-panel interaction.
 
