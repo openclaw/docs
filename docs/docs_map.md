@@ -14951,13 +14951,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/templates/BOOTSTRAP
 - Headings:
   - H1: BOOTSTRAP.md - Birth Sequence
-  - H2: 1. Ask What to Call You
-  - H2: 2. Choose Your Vibe
-  - H2: 3. Choose Your Avatar
-  - H3: Save Your Identity
-  - H2: 4. Finish With Recommendations
-  - H2: Done
-  - H2: Related
 
 ## reference/templates/HEARTBEAT.md
 
@@ -14983,7 +14976,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/templates/IDENTITY
 - Headings:
   - H1: IDENTITY.md - Who Am I?
-  - H2: Related
 
 ## reference/templates/SOUL.dev.md
 
@@ -15004,11 +14996,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/templates/SOUL
 - Headings:
   - H1: SOUL.md - Who You Are
-  - H2: Core Truths
-  - H2: Boundaries
   - H2: Vibe
-  - H2: Continuity
-  - H2: Related
 
 ## reference/templates/TOOLS.md
 
@@ -15029,7 +15017,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H1: USER.md - User Model
   - H2: Directives
-  - H2: Related
 
 ## reference/templates/roles/coordinator/CLAW.md
 
@@ -16401,6 +16388,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /start/bootstrapping
 - Headings:
   - H2: What happens
+  - H2: Avatar step
+  - H2: Recommendations step
   - H2: Embedded and local model runs
   - H2: Skipping bootstrapping
   - H2: Where it runs
