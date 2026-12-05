@@ -4246,6 +4246,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/qa-e2e-automation/extending-the-stack
 - Headings:
   - H2: Repo-backed seeds
+  - H3: Gateway update outcomes
   - H3: Native tool discovery proof
   - H3: Runtime efficiency benchmark
   - H2: Provider mock lanes
