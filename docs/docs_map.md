@@ -17972,6 +17972,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: How a turn runs
   - H2: Modes
   - H2: Select which tools to defer
+  - H2: Plugin tools that stay loaded
   - H2: Why this exists
   - H2: MCP tool directory
   - H2: Structured controls
