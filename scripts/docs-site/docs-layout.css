@@ -397,6 +397,17 @@
   .docs-layout .doc .oc-param > header > code { flex-basis: 100%; }}
 .docs-layout .page-tools { font-family: var(--oc-font-body); }
 .docs-layout .page-tools :is(.page-actions-primary,.page-actions-more > summary,.page-action):focus-visible { outline-offset: -3px; }
+/* Copy page split button. Dark: a thinned paper fill, so the control sits
+   just below the header glow instead of reading as an opaque slab or a light
+   veil. Light: a solid paper fill and body-text ink, so it reads as an active
+   control. Only the chevron half draws the shared divider, so translucent
+   edges do not stack into a seam heavier than the outer border. */
+.docs-layout .page-actions { --page-actions-bg: color-mix(in srgb, var(--paper) 40%, transparent); --page-actions-bg-hover: var(--docs-nav-hover-bg); --page-actions-fg: var(--muted); }
+:root[data-theme="light"] .docs-layout .page-actions { --page-actions-bg: var(--paper); --page-actions-bg-hover: color-mix(in srgb, var(--ink) 6%, var(--paper)); --page-actions-fg: var(--text); }
+.docs-layout .page-tools :is(.page-actions-primary,.page-actions-more > summary) { background: var(--page-actions-bg); background-clip: padding-box; color: var(--page-actions-fg); }
+.docs-layout .page-tools .page-actions-chevron { color: inherit; }
+.docs-layout .page-tools :is(.page-actions-primary:hover,.page-actions-more > summary:hover,.page-actions-more[open] > summary) { background: var(--page-actions-bg-hover); color: var(--ink); }
+.docs-layout .page-tools .page-actions-primary.page-actions-primary { border-right-color: transparent; }
 .docs-layout .page-tools .page-actions-menu { inset-block-start: calc(100% + 6px); inline-size: 300px; min-inline-size: 0; max-inline-size: calc(100vw - 32px); gap: 2px; padding: 8px; }
 .docs-layout .page-tools .page-action { grid-template-columns: 20px minmax(0,1fr) 16px; gap: 12px; min-block-size: 58px; padding: 10px 12px; font-weight: 400; }
 .docs-layout .page-tools .page-action:is(:hover,:focus-visible) { background: color-mix(in srgb,var(--ink) 6%,var(--paper)); color: var(--ink); }
