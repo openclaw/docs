@@ -7878,6 +7878,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Switch between npm and git installs
   - H2: Source-checkout servers (reference script)
+  - H3: Git update fails at git-update-history
   - H2: Alternative: re-run the installer
   - H2: Homebrew formula installs
   - H2: System-package and image-based installs
