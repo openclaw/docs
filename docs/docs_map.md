@@ -12290,6 +12290,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Private testing barrel
   - H3: Credential prompt builder
   - H3: Agent-core compaction summarizer
+  - H3: Compaction providers
+  - H3: Anthropic server compaction plan
   - H2: Migration reference
 
 ## plugins/sdk-migration/sqlite-async.md
