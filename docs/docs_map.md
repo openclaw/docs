@@ -3616,22 +3616,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/compaction
 - Headings:
-  - H2: How it works
-  - H2: Auto-compaction
-  - H3: Warm request compaction
-  - H2: Manual compaction
+  - H2: When compaction runs
+  - H2: What the checkpoint holds
+  - H2: Recovering older detail
+  - H2: When the checkpoint fails
+  - H2: Degraded checkpoints
   - H2: Configuration
-  - H3: Using a different model
-  - H3: Summary size
-  - H3: Identifier preservation
-  - H3: Active transcript byte guard
-  - H3: History hydration byte limit
   - H3: Compaction notices
   - H3: Memory flush
-  - H2: Provider and engine behavior
-  - H3: Provider checkpoints
-  - H3: Successor transcripts
-  - H2: Pluggable compaction providers
   - H2: Compaction vs pruning
   - H2: Troubleshooting
   - H2: Related
@@ -3642,7 +3634,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Quick start
   - H2: How it works
-  - H3: Provider compaction ownership
   - H3: Subagent lifecycle (optional)
   - H3: System prompt addition
   - H2: The legacy engine
@@ -6967,10 +6958,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /help/testing-live/long-context-and-matrix
 - Headings:
-  - H2: Live: OpenAI long context
-  - H3: Long-context hard oracles
-  - H3: Bounded compaction replay
-  - H3: Recommended live recipes
+  - H2: Long-context hard oracles
+  - H2: Bounded compaction replay
+  - H2: Recommended live recipes
   - H2: Live: model matrix (what we cover)
   - H3: Aggregators / alternate gateways
 
@@ -12299,6 +12289,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Skill Workshop proposal hooks
   - H3: Private testing barrel
   - H3: Credential prompt builder
+  - H3: Agent-core compaction summarizer
   - H2: Migration reference
 
 ## plugins/sdk-migration/sqlite-async.md
@@ -14854,10 +14845,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Context windows vs tracked tokens
   - H2: Compaction: what it is
-  - H3: Summary input and tool pairing
-  - H2: When auto-compaction happens
+  - H3: Tool pairing
+  - H2: When compaction happens
   - H2: Compaction settings
-  - H2: Pluggable compaction providers
   - H2: User-visible surfaces
 
 ## reference/session-management-compaction/housekeeping.md
