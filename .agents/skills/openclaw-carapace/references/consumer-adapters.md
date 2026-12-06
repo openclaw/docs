@@ -13,7 +13,9 @@ For a controlled migration, import `tokens.css`, `themes.css`, and
 Theme switching remains application-owned. The canonical public-site selector is
 `html[data-theme="light"|"dark"]`.
 
-Product applications may additionally import the opt-in candidate layers:
+Product applications may additionally import the opt-in candidate layers.
+Include `themes/product.css` only when adopting its transitional theme; hosts
+with their own theme system should retain their semantic token bridge instead:
 
 ```css
 @import "@openclaw/carapace/themes/product.css";
@@ -27,7 +29,8 @@ data, persistence, and framework behavior local.
 
 ## Tailwind 4
 
-Import in this order:
+For the ClawHub transitional adapter, import in this order. Other consumers
+should omit adapters they do not use:
 
 ```css
 @import "@openclaw/carapace/tokens.css";
@@ -42,6 +45,25 @@ Import in this order:
 The Tailwind adapter exposes theme utilities. `components.css` provides
 framework-neutral classes; keep Radix, React, route, and product behavior in the
 consumer.
+
+## Host-owned themes and vendored CSS
+
+OpenClaw Control UI at `67a158d9c57` uses Solid and vendors adapted CSS rather
+than installing this package. `ui/src/styles/carapace-control-ui.css` records
+source commit `6c38d2a9b558104957d581033bce5a127632d60e` and maps `--oc-*`
+roles onto Control UI's colors, typography, geometry, and motion. It does not
+import `themes/product.css`. Inspect each vendored file's provenance header and
+local adaptations before replacing it or treating a difference as drift.
+
+Theme attributes are consumer-specific. In Control UI, `data-theme` identifies
+the family/mode (for example `tide-light`), `data-theme-mode` is resolved light
+or dark, and `data-theme-resolved` mirrors that resolved mode. It also sets
+`data-theme-id` and `data-theme-mascot`, but not `data-theme-family`. ClawHub's
+`data-theme-mode` can instead be `system`. Read the host's theme writer and
+selectors; do not interpret these attributes interchangeably or assume that
+`[data-theme="light"]` covers every light family. Control UI's bridge selects
+`[data-theme-resolved="light"]` as well. This documents the existing host
+contract; it does not widen the package's selectors.
 
 ## Native macOS
 
@@ -70,6 +92,7 @@ in a real browser.
 
 ## Versioning
 
-Install an immutable Git tag. Runtime CSS and skill guidance use the same tag.
-Dependabot or a scheduled update workflow may propose a newer tag, but migration
-and visual validation remain consumer responsibilities.
+Pin installed runtime CSS to an immutable Git tag. For vendored CSS, retain the
+source commit and local adaptations per file. Agent guidance follows this
+repository's default branch independently of the runtime pin. A dependency
+update or vendored refresh still needs consumer migration and visual validation.

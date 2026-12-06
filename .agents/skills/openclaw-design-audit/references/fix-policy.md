@@ -12,6 +12,11 @@ deterministic, and covered by an existing rule.
 - repair clipping or overflow without changing information architecture
 - update the pinned Carapace tag in a dedicated dependency change
 
+For vendored CSS, compare the recorded source SHA and local adaptations before
+proposing a refresh. Do not install a package or overwrite a host token bridge
+as a substitute for that comparison; submit a dedicated, reviewed vendoring
+change through the consumer's own delivery workflow.
+
 ## Requires Human Review
 
 - copy, hierarchy, navigation, or information-architecture changes
