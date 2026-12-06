@@ -18161,7 +18161,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/control-ui
 - Headings:
-  - H2: Feedback and bug reports
+  - H2: Feedback and support
   - H2: Answer an agent question
   - H2: Rewind and fork
   - H2: Command palette file attachments
