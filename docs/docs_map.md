@@ -8099,6 +8099,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H4: macOS
   - H4: Linux X11 through Crabbox
   - H3: Windows and Linux (experimental, direct SDK)
+  - H4: Windows MSIX desktop exception
+  - H4: Experimental SDK setup
   - H2: The computer.act node command
   - H2: Authorization
   - H2: Safety
