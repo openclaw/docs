@@ -16489,6 +16489,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Step 5: Bound what each person can do
   - H4: Coding as a guest
   - H3: Verify the quick setup
+  - H3: Test roles locally
   - H2: Production deployment
   - H3: Optimal setup
   - H3: 1. Install under one service account
