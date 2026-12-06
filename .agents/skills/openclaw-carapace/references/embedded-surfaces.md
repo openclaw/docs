@@ -73,10 +73,18 @@ stacks as the default for everything else.
 
 ## Host Integration
 
-Apply `.oc-embed-tokens` to a probe element, read the computed values, and
+When the host imports the embed contract, apply `.oc-embed-tokens` to a probe element, read the computed values, and
 publish them as `hostContext.styles.variables`. Keep the class off the document
 root when the consumer also imports the Tailwind adapter, which declares
 `--font-mono` and `--shadow-*` under the same names.
+
+Hosts may instead map their own tokens into the specification keys. Control UI
+does this in `ui/src/components/mcp-app-theme.ts`. Compare every mapping with
+the semantic table and `styles/candidate/embed.css`, resolving the host's token
+bridge first. Matching names alone do not prove parity: at OpenClaw
+`67a158d9c57`, primary/secondary text, inverse and disabled surfaces, and the
+medium radius differ from Carapace's canonical mapping. Record these as host
+adapter differences; do not redefine Carapace's meanings to match them.
 
 Republish on every theme change. Continue sending the specification
 `hostContext.theme` string; the token payload is additive.
@@ -129,22 +137,26 @@ every installed app recognizable as one system.
 
 The size contract is the most common source of embedded breakage.
 
-- The host clamps a reported height to a range and applies a default when the
+- In inline mode, the host clamps a reported height to a range and applies a default when the
   app reports nothing. OpenClaw clamps to 160–1200px and defaults to 600px.
   Design for the narrow end; do not assume the default.
 - The body slot supplies no padding. The app owns its own inset.
 - The specification treats a fixed `containerDimensions.height` as host-owned
   sizing, and a `maxHeight` or an omitted field as handing height to the app.
   Where a host honors that split, fill a host-owned height and scroll inside.
-- OpenClaw does not honor it. Both of its hosts send a fixed number and still
-  resize the frame from the reported height — the standalone host hardcodes
-  600 and auto-resizes anyway — so against OpenClaw the field says nothing
-  about who owns sizing.
-- When the split cannot be trusted, which includes OpenClaw today, let content
+- OpenClaw's inline mode does not honor that split: both hosts send a fixed
+  height and still resize from app reports. The standalone inline default is
+  600px, so that field alone does not identify who owns inline sizing.
+- When the inline split cannot be trusted, let content
   determine height and do not set `height: 100%` on `html` or `body` while
   `autoResize` is on. The app would measure a height the host just set from the
   app's own measurement, and against a host that reports a fixed height and
   still auto-resizes, that pins the app at the reported value forever.
+- Both OpenClaw hosts also support fullscreen mode. At `67a158d9c57`, the
+  standalone host sizes fullscreen to `innerHeight` (600px fallback) and ignores
+  app resize reports until it returns to inline mode. Read `displayMode` and
+  the supplied dimensions, use an internal scrolling region for a host-owned
+  fullscreen height, and handle mode changes separately from inline auto-resize.
 - When the app genuinely needs a scrolling region, give that region its own
   `max-height` and scroll it, rather than making the document fill the frame.
 - `containerDimensions` is optional, and each axis independently arrives as a
@@ -162,7 +174,8 @@ The size contract is the most common source of embedded breakage.
 
 The same app renders in a chat card, a fixed-height board cell, and a wide
 pane. Read these signals defensively: the Control UI republishes them on every
-resize, but the standalone host sends host context once and omits device
+resize. The standalone host sends initial context and updates `displayMode`
+when it changes, but omits device
 capabilities entirely, so absent is a normal case rather than an error.
 
 | Container | Width | Behavior |

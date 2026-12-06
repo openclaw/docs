@@ -11,8 +11,10 @@ unless a documented rule makes them violations.
 ## Workflow
 
 1. Read [rubric.md](references/rubric.md) and run every applicable category.
-2. Read the consumer's installed Carapace version and current commit SHA.
-3. Read the version-matched token contract and consumer adapters from the
+2. Read the consumer's current commit SHA and Carapace source: installed version
+   and resolved tag, or each vendored CSS file's source SHA and local adaptations.
+   Do not infer an installed package when a consumer vendors a token bridge.
+3. Read the source-matched token contract and consumer adapters from the
    installed product guidance skill: `openclaw-carapace` for new installs or
    the `openclaw-design-system` compatibility alias for an upgraded lock.
 4. Read the brand or marketing references when those categories apply.
@@ -22,6 +24,8 @@ unless a documented rule makes them violations.
 8. Emit the JSON and Markdown defined in [report-format.md](references/report-format.md).
 9. When asked to fix findings, apply only narrow changes allowed by [fix-policy.md](references/fix-policy.md).
 10. For scheduled ClawHub delivery, follow [github-pr-delivery.md](references/github-pr-delivery.md).
+    Other consumers use their own authorized review/delivery workflow; that
+    ClawHub procedure is not a general instruction to install or publish changes.
 
 ## Evidence
 
