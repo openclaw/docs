@@ -5936,6 +5936,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Managed private Tailscale Serve
   - H3: Private wildcard reverse proxy
   - H3: Direct and local listeners
+  - H2: Expand a portal and pin it to the rail
+  - H2: Permanent portals
   - H2: Declare development servers
   - H2: Application contract
   - H2: Availability and configuration
