@@ -16660,6 +16660,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/acp-agents-setup
 - Headings:
+  - H2: Set up a coding app
   - H2: acpx harness support (current)
   - H2: GitHub Copilot CLI in native chat
   - H2: Grok Build in native chat
