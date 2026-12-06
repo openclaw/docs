@@ -14326,6 +14326,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Gateway database ownership
   - H2: Chat history projection recovery
   - H2: Integrity checks
+  - H3: Version migrations keep full verification
   - H3: Startup on multi-agent hosts
   - H2: btrfs and NOCOW
   - H2: Planner statistics maintenance
