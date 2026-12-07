@@ -9764,6 +9764,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Tool call policy
   - H3: Device-aware policy
   - H3: Sender-aware policy in one file
+  - H3: Worker placement tools
   - H3: Tool call observation
   - H3: Tool attempts and automatic reviews
   - H3: Exec environment hook
