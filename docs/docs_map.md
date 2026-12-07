@@ -6686,6 +6686,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/troubleshooting/gateway-service-and-process
 - Headings:
   - H2: Gateway service not running
+  - H2: Older Gateway still running after an npm upgrade
   - H2: Unexpected Gateway exits
   - H2: macOS gateway silently stops responding, then resumes when you touch the dashboard
   - H2: macOS LAN commands fail with No route to host
