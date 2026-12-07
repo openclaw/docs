@@ -4937,6 +4937,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/cloud-workers/troubleshooting
 - Headings:
+  - H2: Slow launch or admission frames
+  - H2: Other symptoms
   - H2: Slow first reply
   - H2: Troubleshooting
 
