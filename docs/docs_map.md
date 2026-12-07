@@ -9863,6 +9863,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Shared memory reads
   - H2: Memory prompt
   - H2: Knowledge index
+  - H3: Fresh-chat evidence hints
   - H2: Automatic recall
   - H2: Recall gate
   - H3: Use an existing reranker
