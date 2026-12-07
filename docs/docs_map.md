@@ -5187,6 +5187,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/config-gateway
 - Headings:
   - H2: Gateway
+  - H3: HTTP authentication behind a proxy
   - H3: Disable file and image uploads
   - H3: OpenAI-compatible endpoints
   - H3: Multi-instance isolation
@@ -8482,6 +8483,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Chat text size
   - H2: Model sign-in
   - H2: Settings
+  - H2: HTTP Basic proxy login
   - H2: Cloudflare Access sign-in
   - H2: Share request admission
   - H2: Sessions
