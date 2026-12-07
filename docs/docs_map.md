@@ -14656,6 +14656,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Keep replayed tool results stable
   - H2: Warm compaction requests
   - H2: Idle keep-warm
+  - H3: Idle summary
   - H2: Primary knobs
   - H3: Worker turns
   - H3: cacheRetention
