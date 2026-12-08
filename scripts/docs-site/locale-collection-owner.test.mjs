@@ -102,7 +102,7 @@ for (const base of ["", "/manual"]) {
     assert.ok(swedish.includes(`class="nav-link active" href="${base}/sv/target"`));
     assert.ok(swedish.includes("Sök i dokumentationen"));
     assert.ok(swedish.includes("På den här sidan"));
-    assert.ok(swedish.includes("Följ OpenClaw på"));
+    assert.ok(swedish.includes("Gå med i Discord"));
     assert.ok(swedish.includes(`href="${base}/fallback">Engelsk reservsida</a>`));
     assert.ok(html("/sv").includes("AI som faktiskt får saker gjorda."));
     assert.ok(html("/").includes("Svenska"));

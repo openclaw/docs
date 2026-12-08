@@ -1443,7 +1443,7 @@ async function checkMobile() {
         visible: !card.hidden && !card.inert,
         aligned: Math.abs(rect.left - sidebar.left) < 1 && Math.abs(rect.right - sidebar.right) < 1,
         belowNavigation: Math.abs(rect.top - sidebar.bottom) < 1,
-        contained: links.length === 3 && links.every((link) => {
+        contained: links.length === 1 && links.every((link) => {
           const button = link.getBoundingClientRect();
           return button.left >= rect.left && button.right <= rect.right && button.top >= rect.top
             && button.bottom <= Math.min(rect.bottom, innerHeight) && link.scrollWidth <= link.clientWidth;

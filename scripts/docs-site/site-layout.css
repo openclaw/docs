@@ -73,7 +73,7 @@ body:not(.docs-home) .doc .oc-card-group:not(.oc-card-cols-1):not(.oc-card-cols-
 .community-invite { border-radius: 0; box-shadow: none; }
 .community-invite__header { height: 125px; }
 .community-invite__art { object-position: center; }
-.community-invite__links { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+.community-invite__links { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin-top: 12px; }
 .community-invite__cta { gap: 6px; min-height: 40px; margin-top: 0; padding: 3px 2px; font-size: var(--oc-font-size-xs); }
 @media (pointer: coarse) {
   .community-invite__cta { min-height: 44px; }

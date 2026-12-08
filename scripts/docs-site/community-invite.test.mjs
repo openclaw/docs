@@ -46,9 +46,7 @@ test("community artwork opts out of Pinterest without changing the invitation or
     assert.equal(dismiss.attribs["aria-label"], strings.communityDismissLabel);
     const links = DomUtils.findAll(node => node.name === "a", invite.children);
     assert.deepEqual(links.map(node => [DomUtils.textContent(node).trim(), node.attribs.href]), [
-      [strings.communityJoin, "https://www.reddit.com/r/openclaw/"],
       [strings.communityJoin, "https://openclaw.ai/discord?from=docs-community-invite"],
-      [strings.communityFollow, "https://x.com/openclaw"],
     ]);
     const anchors = all(node => node.name === "a");
     for (const [tag, rel] of [
@@ -62,8 +60,7 @@ test("community artwork opts out of Pinterest without changing the invitation or
     for (const link of anchors.filter(node => !node.attribs.href?.startsWith("https://openclaw.ai/discord?"))) {
       assert.ok(!link.attribs.rel?.split(/\s+/).includes("nofollow"), `${locale}/${slug}: non-invite rel unchanged`);
     }
-    assert.equal(links[0].attribs.rel, "noopener noreferrer");
-    assert.equal(links[2].attribs.rel, "noopener noreferrer");
+    assert.equal(links[0].attribs["aria-label"], strings.communityJoin);
     const optedOut = all(node => node.attribs && ("nopin" in node.attribs || "data-pin-nopin" in node.attribs));
     assert.deepEqual(optedOut, art, `${locale}/${slug}: only invitation images opt out`);
     assert.equal(all(node => node.name === "meta" && node.attribs.name === "pinterest").length, 0);

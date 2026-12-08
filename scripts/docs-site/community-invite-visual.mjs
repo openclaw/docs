@@ -24,9 +24,7 @@ const server = http.createServer((req, res) => {
 await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
 const base = `http://127.0.0.1:${server.address().port}`;
 const expectedLinks = [
-  ["Join", "https://www.reddit.com/r/openclaw/"],
-  ["Join", "https://openclaw.ai/discord?from=docs-community-invite"],
-  ["Follow", "https://x.com/openclaw"],
+  ["Join Discord", "https://openclaw.ai/discord?from=docs-community-invite"],
 ];
 let checked = 0;
 try {
@@ -91,7 +89,7 @@ try {
               };
             });
             assert.deepEqual(state.links, expectedLinks, label);
-            assert.deepEqual(state.accessibleNames, ["Join the OpenClaw community on Reddit", "Join the OpenClaw community on Discord", "Follow OpenClaw on X"], label);
+            assert.deepEqual(state.accessibleNames, ["Join Discord"], label);
             for (const property of ["safeLinks", "allLinksFit", "inViewport", "noOverflow", "sidebarClear", "fades", "marksAligned", "marksWhite", "targets"]) {
               const detail = property === "inViewport" ? ` ${JSON.stringify(state.box)}` : "";
               assert.equal(state[property], true, `${label}: ${property}${detail}`);
@@ -99,11 +97,9 @@ try {
             assert.deepEqual(state.art, [`/assets/community-invite-${theme}.webp`], label);
             assert.equal(state.marksBottom, "19px", label);
             assert.ok(mobile ? state.radius === 0 : state.radius > 0, `${label}: corner geometry`);
-            await invite.getByRole("link", { name: "Join the OpenClaw community on Reddit", exact: true }).focus();
+            await invite.getByRole("button", { name: "Dismiss and don't show again", exact: true }).focus();
             await page.keyboard.press(tabKey);
-            assert.equal(await page.evaluate(() => document.activeElement.getAttribute("aria-label")), "Join the OpenClaw community on Discord", `${label}: keyboard order`);
-            await page.keyboard.press(tabKey);
-            assert.equal(await page.evaluate(() => document.activeElement.getAttribute("aria-label")), "Follow OpenClaw on X", `${label}: keyboard order`);
+            assert.equal(await page.evaluate(() => document.activeElement.getAttribute("aria-label")), "Join Discord", `${label}: keyboard order`);
             if (viewport.width === 1440 || viewport.width === 390) {
               await page.locator(mobile ? ".sidebar [data-nav-close]" : ".site-header .brand").focus();
               await invite.screenshot({ path: path.join(artifacts, `${label}-card.png`) });
