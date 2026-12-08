@@ -13720,6 +13720,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Memory embeddings
   - H2: Server URL and authentication
   - H2: Non-interactive onboarding
+  - H3: Image input
   - H2: Troubleshooting
   - H2: Related
 
