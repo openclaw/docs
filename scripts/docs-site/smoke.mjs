@@ -478,13 +478,11 @@ if (communityArt.length !== 2
 }
 const communityLinks = DomUtils.findAll((node) => node.name === "a", communityInvite.children);
 const expectedCommunityLinks = [
-  ["Join", "https://www.reddit.com/r/openclaw/", "Join the OpenClaw community on Reddit"],
-  ["Join", "https://openclaw.ai/discord?from=docs-community-invite", "Join the OpenClaw community on Discord"],
-  ["Follow", "https://x.com/openclaw", "Follow OpenClaw on X"],
+  ["Join Discord", "https://openclaw.ai/discord?from=docs-community-invite", "Join Discord"],
 ];
 if (JSON.stringify(communityLinks.map((node) => [DomUtils.textContent(node).trim(), node.attribs.href, node.attribs["aria-label"]])) !== JSON.stringify(expectedCommunityLinks)
   || communityLinks.some((node) => node.attribs.target !== "_blank" || !node.attribs.rel?.split(" ").includes("noopener"))) {
-  throw new Error("community invitation must link to Reddit, Discord, and X in order with safe new tabs");
+  throw new Error("community invitation must link only to Discord in a safe new tab");
 }
 
 if (!/\.header-row\{max-width:1780px;margin:0 auto\}/.test(siteCss)
