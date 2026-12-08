@@ -2102,6 +2102,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: PostgreSQL stores
   - H2: Local companion checkpoints
   - H2: Notes
+  - H2: Secrets in full archives
   - H2: Offsite archives
   - H3: Offsite retention
   - H3: List and verify remote archives
