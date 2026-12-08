@@ -3676,6 +3676,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/decision-models
 - Headings:
   - H1: Decision models
+  - H2: Group participation
   - H2: Choose a provider and model
   - H2: Define a decision
   - H2: Agent evaluation tool
