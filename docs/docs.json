@@ -5669,10 +5669,10 @@
         "language": "zh-Hant",
         "tabs": [
           {
-            "tab": "Get started",
+            "tab": "快速入門",
             "groups": [
               {
-                "group": "Overview",
+                "group": "概覽",
                 "pages": [
                   "zh-TW/index",
                   "zh-TW/start/why-openclaw",
@@ -5689,7 +5689,7 @@
                 ]
               },
               {
-                "group": "First steps",
+                "group": "初次使用",
                 "pages": [
                   "zh-TW/start/getting-started",
                   "zh-TW/start/onboarding-overview",
@@ -5698,7 +5698,7 @@
                 ]
               },
               {
-                "group": "Setup guides and reference",
+                "group": "設定指南與參考",
                 "pages": [
                   "zh-TW/start/openclaw",
                   "zh-TW/start/multiplayer",
@@ -5709,17 +5709,17 @@
             ]
           },
           {
-            "tab": "Install",
+            "tab": "安裝",
             "groups": [
               {
-                "group": "Install overview",
+                "group": "安裝概覽",
                 "pages": [
                   "zh-TW/install/index",
                   "zh-TW/install/installer"
                 ]
               },
               {
-                "group": "Runtimes",
+                "group": "執行環境",
                 "pages": [
                   "zh-TW/install/node",
                   "zh-TW/install/node-compatibility",
@@ -5730,12 +5730,12 @@
                 ]
               },
               {
-                "group": "Maintenance",
+                "group": "維護",
                 "pages": [
                   "zh-TW/install/backups",
                   "zh-TW/install/updating",
                   {
-                    "group": "Updating",
+                    "group": "更新",
                     "pages": [
                       "zh-TW/install/updating/update-methods",
                       "zh-TW/install/updating/automatic-updates",
@@ -5744,7 +5744,7 @@
                   },
                   "zh-TW/install/update-troubleshooting",
                   {
-                    "group": "Migrating",
+                    "group": "移轉",
                     "pages": [
                       "zh-TW/install/migrating",
                       "zh-TW/install/migrating-claude",
@@ -5757,7 +5757,7 @@
                 ]
               },
               {
-                "group": "Containers",
+                "group": "容器",
                 "pages": [
                   "zh-TW/install/docker",
                   {
@@ -5773,11 +5773,11 @@
                 ]
               },
               {
-                "group": "Hosting",
+                "group": "託管",
                 "pages": [
                   "zh-TW/vps",
                   {
-                    "group": "App platforms",
+                    "group": "應用程式平台",
                     "pages": [
                       "zh-TW/install/boat",
                       "zh-TW/install/cloudflare",
@@ -5791,7 +5791,7 @@
                     ]
                   },
                   {
-                    "group": "Cloud servers",
+                    "group": "雲端伺服器",
                     "pages": [
                       "zh-TW/install/azure",
                       "zh-TW/install/digitalocean",
@@ -5802,7 +5802,7 @@
                     ]
                   },
                   {
-                    "group": "Self-hosted and local",
+                    "group": "自架與本機部署",
                     "pages": [
                       "zh-TW/install/ansible",
                       "zh-TW/install/docker-vm-runtime",
@@ -5815,7 +5815,7 @@
                 ]
               },
               {
-                "group": "Advanced setup",
+                "group": "進階設定",
                 "pages": [
                   "zh-TW/start/setup"
                 ]
@@ -5823,16 +5823,16 @@
             ]
           },
           {
-            "tab": "Channels",
+            "tab": "訊息管道",
             "groups": [
               {
-                "group": "Overview",
+                "group": "概覽",
                 "pages": [
                   "zh-TW/channels/index"
                 ]
               },
               {
-                "group": "Mainstream messaging",
+                "group": "主流通訊平台",
                 "pages": [
                   {
                     "group": "Discord",
@@ -5938,7 +5938,7 @@
                 ]
               },
               {
-                "group": "Developer and self-hosted",
+                "group": "開發者與自架平台",
                 "pages": [
                   "zh-TW/channels/a2a",
                   "zh-TW/channels/buzz",
@@ -5955,10 +5955,10 @@
                 ]
               },
               {
-                "group": "Regional platforms",
+                "group": "區域性平台",
                 "pages": [
                   {
-                    "group": "Feishu",
+                    "group": "飛書",
                     "pages": [
                       "zh-TW/channels/feishu",
                       "zh-TW/channels/feishu/setup",
@@ -5981,7 +5981,7 @@
                 ]
               },
               {
-                "group": "Configuration",
+                "group": "組態設定",
                 "pages": [
                   "zh-TW/channels/pairing",
                   "zh-TW/channels/access-groups",
@@ -5998,10 +5998,10 @@
             ]
           },
           {
-            "tab": "Agents",
+            "tab": "代理程式",
             "groups": [
               {
-                "group": "Agent runtime",
+                "group": "代理程式執行環境",
                 "pages": [
                   "zh-TW/concepts/agents-and-templates",
                   "zh-TW/concepts/architecture",
@@ -6015,7 +6015,7 @@
                 ]
               },
               {
-                "group": "Agent workspace",
+                "group": "代理程式工作區",
                 "pages": [
                   "zh-TW/concepts/agent-workspace",
                   "zh-TW/concepts/managed-worktrees",
@@ -6026,7 +6026,7 @@
                 ]
               },
               {
-                "group": "Sessions and memory",
+                "group": "工作階段與記憶",
                 "pages": [
                   "zh-TW/concepts/main-session",
                   "zh-TW/concepts/multi-user",
@@ -6038,7 +6038,7 @@
                   "zh-TW/concepts/session-state",
                   "zh-TW/concepts/session-tool",
                   {
-                    "group": "Memory",
+                    "group": "記憶",
                     "pages": [
                       "zh-TW/concepts/memory",
                       "zh-TW/concepts/memory-architecture",
@@ -6050,7 +6050,7 @@
                       "zh-TW/concepts/memory-search",
                       "zh-TW/concepts/active-memory",
                       {
-                        "group": "Active memory",
+                        "group": "主動記憶",
                         "pages": [
                           "zh-TW/concepts/active-memory/enabling",
                           "zh-TW/concepts/active-memory/how-it-works",
@@ -6070,7 +6070,7 @@
                 ]
               },
               {
-                "group": "Multi-agent",
+                "group": "多代理程式",
                 "pages": [
                   "zh-TW/concepts/multi-agent",
                   "zh-TW/concepts/agent-bindings",
@@ -6080,7 +6080,7 @@
                 ]
               },
               {
-                "group": "Messages and delivery",
+                "group": "訊息與傳遞",
                 "pages": [
                   "zh-TW/concepts/messages",
                   "zh-TW/concepts/streaming",
@@ -6094,16 +6094,16 @@
             ]
           },
           {
-            "tab": "Capabilities",
+            "tab": "功能",
             "groups": [
               {
-                "group": "Overview",
+                "group": "概覽",
                 "pages": [
                   "zh-TW/tools/index"
                 ]
               },
               {
-                "group": "Plugins",
+                "group": "外掛",
                 "pages": [
                   "zh-TW/tools/plugin",
                   "zh-TW/plugins/manage-plugins",
@@ -6112,7 +6112,7 @@
                 ]
               },
               {
-                "group": "Plugin guides",
+                "group": "外掛指南",
                 "pages": [
                   "zh-TW/plugins/agent-guidance",
                   "zh-TW/plugins/agentsapi",
@@ -6122,7 +6122,7 @@
                       "zh-TW/plugins/codex-computer-use",
                       "zh-TW/plugins/codex-harness",
                       {
-                        "group": "Codex harness",
+                        "group": "Codex 控制框架",
                         "pages": [
                           "zh-TW/plugins/codex-harness/placement",
                           "zh-TW/plugins/codex-harness/routing",
@@ -6143,7 +6143,7 @@
                   "zh-TW/plugins/copilot",
                   "zh-TW/plugins/muse",
                   {
-                    "group": "Meetings and calls",
+                    "group": "會議與通話",
                     "pages": [
                       "zh-TW/plugins/meeting-plugins",
                       "zh-TW/plugins/facetime",
@@ -6163,7 +6163,7 @@
                       "zh-TW/plugins/slack-huddles",
                       "zh-TW/plugins/voice-call",
                       {
-                        "group": "Voice call",
+                        "group": "語音通話",
                         "pages": [
                           "zh-TW/plugins/voice-call/configuration",
                           "zh-TW/plugins/voice-call/realtime-and-streaming",
@@ -6176,12 +6176,12 @@
                     ]
                   },
                   {
-                    "group": "Models and memory",
+                    "group": "模型與記憶",
                     "pages": [
                       "zh-TW/plugins/apple-fm",
                       "zh-TW/plugins/knowledge",
                       {
-                        "group": "Knowledge",
+                        "group": "知識",
                         "pages": [
                           "zh-TW/plugins/knowledge/stores-and-access",
                           "zh-TW/plugins/knowledge/memory-provider",
@@ -6206,14 +6206,14 @@
                     ]
                   },
                   {
-                    "group": "Secrets and vaults",
+                    "group": "機密資訊與保管庫",
                     "pages": [
                       "zh-TW/plugins/onepassword",
                       "zh-TW/plugins/vault"
                     ]
                   },
                   {
-                    "group": "Automation and integrations",
+                    "group": "自動化與整合",
                     "pages": [
                       "zh-TW/plugins/admin-http-rpc",
                       "zh-TW/plugins/beam",
@@ -6230,7 +6230,7 @@
                 ]
               },
               {
-                "group": "Building plugins",
+                "group": "開發外掛",
                 "pages": [
                   "zh-TW/plugins/building-plugins",
                   "zh-TW/plugins/runtime-compatibility",
@@ -6238,7 +6238,7 @@
                   "zh-TW/plugins/tool-plugins",
                   "zh-TW/plugins/sdk-channel-plugins",
                   {
-                    "group": "Channel plugins",
+                    "group": "訊息管道外掛",
                     "pages": [
                       "zh-TW/plugins/sdk-channel-plugins/message-adapter",
                       "zh-TW/plugins/sdk-channel-plugins/durable-ingress",
@@ -6251,7 +6251,7 @@
                   },
                   "zh-TW/plugins/sdk-provider-plugins",
                   {
-                    "group": "Provider plugins",
+                    "group": "供應商外掛",
                     "pages": [
                       "zh-TW/plugins/sdk-provider-plugins/model-catalogs",
                       "zh-TW/plugins/sdk-provider-plugins/hook-families",
@@ -6263,7 +6263,7 @@
                   "zh-TW/plugins/cli-backend-plugins",
                   "zh-TW/plugins/hooks",
                   {
-                    "group": "Plugin hooks",
+                    "group": "外掛掛鉤",
                     "pages": [
                       "zh-TW/plugins/hooks/reference",
                       "zh-TW/plugins/hooks/tool-policy",
@@ -6277,7 +6277,7 @@
                 ]
               },
               {
-                "group": "Skills",
+                "group": "技能",
                 "pages": [
                   "zh-TW/tools/skills",
                   "zh-TW/tools/custodian-skills",
@@ -6290,13 +6290,13 @@
                 ]
               },
               {
-                "group": "Automation",
+                "group": "自動化",
                 "pages": [
                   "zh-TW/automation/index",
                   "zh-TW/gateway/heartbeat",
                   "zh-TW/automation/cron-jobs",
                   {
-                    "group": "Automations",
+                    "group": "自動化工作",
                     "pages": [
                       "zh-TW/automation/cron-jobs/how-it-works",
                       "zh-TW/automation/cron-jobs/schedules",
@@ -6313,7 +6313,7 @@
                   "zh-TW/automation/standing-orders",
                   "zh-TW/automation/hooks",
                   {
-                    "group": "Hooks",
+                    "group": "掛鉤",
                     "pages": [
                       "zh-TW/automation/hooks/writing-hooks",
                       "zh-TW/automation/hooks/configuration",
@@ -6325,10 +6325,10 @@
                 ]
               },
               {
-                "group": "Tools",
+                "group": "工具",
                 "pages": [
                   {
-                    "group": "Running code and approvals",
+                    "group": "執行程式碼與核准",
                     "pages": [
                       "zh-TW/tools/apply-patch",
                       "zh-TW/tools/code-execution",
@@ -6342,7 +6342,7 @@
                     ]
                   },
                   {
-                    "group": "Media and documents",
+                    "group": "媒體與文件",
                     "pages": [
                       "zh-TW/tools/media-overview",
                       "zh-TW/tools/image-generation",
@@ -6350,7 +6350,7 @@
                       "zh-TW/tools/pdf",
                       "zh-TW/tools/tts",
                       {
-                        "group": "Text to speech",
+                        "group": "文字轉語音",
                         "pages": [
                           "zh-TW/tools/tts/quickstart",
                           "zh-TW/tools/tts/configuration",
@@ -6365,11 +6365,11 @@
                     ]
                   },
                   {
-                    "group": "Tool catalogs and workflows",
+                    "group": "工具目錄與工作流程",
                     "pages": [
                       "zh-TW/tools/code-mode",
                       {
-                        "group": "Code Mode",
+                        "group": "程式碼模式",
                         "pages": [
                           "zh-TW/tools/code-mode/quickstart",
                           "zh-TW/tools/code-mode/executors",
@@ -6391,7 +6391,7 @@
                     ]
                   },
                   {
-                    "group": "Context and reasoning",
+                    "group": "上下文與推理",
                     "pages": [
                       "zh-TW/tools/loop-detection",
                       "zh-TW/tools/thinking",
@@ -6400,7 +6400,7 @@
                     ]
                   },
                   {
-                    "group": "Chat and UI tools",
+                    "group": "聊天與介面工具",
                     "pages": [
                       "zh-TW/tools/ask-user",
                       "zh-TW/tools/btw",
@@ -6412,11 +6412,11 @@
                     ]
                   },
                   {
-                    "group": "Browsing and fetching pages",
+                    "group": "瀏覽與擷取網頁",
                     "pages": [
                       "zh-TW/tools/browser",
                       {
-                        "group": "Browser",
+                        "group": "瀏覽器",
                         "pages": [
                           "zh-TW/tools/browser/setup",
                           "zh-TW/tools/browser/profiles",
@@ -6440,7 +6440,7 @@
                     ]
                   },
                   {
-                    "group": "Web search",
+                    "group": "網路搜尋",
                     "pages": [
                       "zh-TW/tools/web",
                       "zh-TW/tools/deep-research",
@@ -6461,14 +6461,14 @@
                 ]
               },
               {
-                "group": "Agent coordination",
+                "group": "代理程式協作",
                 "pages": [
                   "zh-TW/tools/agent-send",
                   "zh-TW/tools/goal",
                   "zh-TW/tools/steer",
                   "zh-TW/tools/subagents",
                   {
-                    "group": "Sub-agents",
+                    "group": "子代理程式",
                     "pages": [
                       "zh-TW/tools/subagents/slash-command",
                       "zh-TW/tools/subagents/tool-reference",
@@ -6482,7 +6482,7 @@
                   "zh-TW/tools/swarm",
                   "zh-TW/tools/acp-agents",
                   {
-                    "group": "ACP agents",
+                    "group": "ACP 代理程式",
                     "pages": [
                       "zh-TW/tools/acp-agents/quickstart",
                       "zh-TW/tools/acp-agents/runbook",
@@ -6500,24 +6500,24 @@
             ]
           },
           {
-            "tab": "Models",
+            "tab": "模型",
             "groups": [
               {
-                "group": "Overview",
+                "group": "概覽",
                 "pages": [
                   "zh-TW/providers/index",
                   "zh-TW/providers/models"
                 ]
               },
               {
-                "group": "Concepts and configuration",
+                "group": "概念與組態設定",
                 "pages": [
                   "zh-TW/concepts/models",
                   "zh-TW/concepts/recommended-models",
                   "zh-TW/concepts/decision-models",
                   "zh-TW/concepts/model-providers",
                   {
-                    "group": "Model providers",
+                    "group": "模型供應商",
                     "pages": [
                       "zh-TW/concepts/model-providers/quick-rules",
                       "zh-TW/concepts/model-providers/control-ui-and-keys",
@@ -6529,10 +6529,10 @@
                 ]
               },
               {
-                "group": "Providers",
+                "group": "供應商",
                 "pages": [
                   {
-                    "group": "Chat and coding models",
+                    "group": "聊天與程式設計模型",
                     "pages": [
                       "zh-TW/providers/abliteration",
                       "zh-TW/providers/alibaba",
@@ -6600,7 +6600,7 @@
                     ]
                   },
                   {
-                    "group": "Decision models",
+                    "group": "決策模型",
                     "pages": [
                       "zh-TW/providers/celeris",
                       "zh-TW/providers/fastino",
@@ -6610,7 +6610,7 @@
                     ]
                   },
                   {
-                    "group": "Speech and audio",
+                    "group": "語音與音訊",
                     "pages": [
                       "zh-TW/providers/azure-speech",
                       "zh-TW/providers/deepgram",
@@ -6622,7 +6622,7 @@
                     ]
                   },
                   {
-                    "group": "Image, video, and music",
+                    "group": "影像、影片與音樂",
                     "pages": [
                       "zh-TW/providers/comfy",
                       "zh-TW/providers/fal",
@@ -6633,7 +6633,7 @@
                     ]
                   },
                   {
-                    "group": "Gateways and routers",
+                    "group": "閘道與路由器",
                     "pages": [
                       "zh-TW/providers/architect-inference",
                       "zh-TW/providers/bifrost",
@@ -6649,7 +6649,7 @@
                     ]
                   },
                   {
-                    "group": "Local runtimes",
+                    "group": "本機執行環境",
                     "pages": [
                       "zh-TW/providers/ds4",
                       "zh-TW/providers/llama",
@@ -6680,10 +6680,10 @@
             ]
           },
           {
-            "tab": "Platforms",
+            "tab": "平台",
             "groups": [
               {
-                "group": "Platforms overview",
+                "group": "平台概覽",
                 "pages": [
                   "zh-TW/platforms/index",
                   "zh-TW/platforms/macos",
@@ -6698,10 +6698,10 @@
                 ]
               },
               {
-                "group": "macOS companion app",
+                "group": "macOS 配套應用程式",
                 "pages": [
                   {
-                    "group": "Setup",
+                    "group": "設定",
                     "pages": [
                       "zh-TW/platforms/mac/dev-setup",
                       "zh-TW/platforms/mac/menu-bar",
@@ -6713,7 +6713,7 @@
                     ]
                   },
                   {
-                    "group": "Runtime",
+                    "group": "執行環境",
                     "pages": [
                       "zh-TW/platforms/mac/bundled-gateway",
                       "zh-TW/platforms/mac/health",
@@ -6722,7 +6722,7 @@
                     ]
                   },
                   {
-                    "group": "Features",
+                    "group": "功能",
                     "pages": [
                       "zh-TW/platforms/mac/voicewake",
                       "zh-TW/platforms/mac/voice-overlay",
@@ -6737,18 +6737,18 @@
             ]
           },
           {
-            "tab": "Gateway & Ops",
+            "tab": "閘道與維運",
             "groups": [
               {
-                "group": "Gateway",
+                "group": "閘道",
                 "pages": [
                   "zh-TW/gateway/index",
                   {
-                    "group": "Configuration",
+                    "group": "組態設定",
                     "pages": [
                       "zh-TW/gateway/configuration",
                       {
-                        "group": "Configuration",
+                        "group": "組態設定",
                         "pages": [
                           "zh-TW/gateway/configuration/common-tasks",
                           "zh-TW/gateway/configuration/hot-reload",
@@ -6759,7 +6759,7 @@
                       "zh-TW/gateway/configuration-reference",
                       "zh-TW/gateway/config-agents",
                       {
-                        "group": "Agents",
+                        "group": "代理程式",
                         "pages": [
                           "zh-TW/gateway/config-agents/workspace-and-bootstrap",
                           "zh-TW/gateway/config-agents/models",
@@ -6775,7 +6775,7 @@
                       "zh-TW/gateway/config-browser-ui-desktop",
                       "zh-TW/gateway/config-channels",
                       {
-                        "group": "Channels",
+                        "group": "訊息管道",
                         "pages": [
                           "zh-TW/gateway/config-channels/shared-policies",
                           "zh-TW/gateway/config-channels/personal-messaging",
@@ -6794,7 +6794,7 @@
                       "zh-TW/gateway/config-secrets-env",
                       "zh-TW/gateway/config-tools",
                       {
-                        "group": "Tools",
+                        "group": "工具",
                         "pages": [
                           "zh-TW/gateway/config-tools/tool-policy",
                           "zh-TW/gateway/config-tools/github-identity",
@@ -6808,13 +6808,13 @@
                     ]
                   },
                   {
-                    "group": "Authentication and secrets",
+                    "group": "驗證與機密資訊",
                     "pages": [
                       "zh-TW/gateway/authentication",
                       "zh-TW/auth-credential-semantics",
                       "zh-TW/gateway/secrets",
                       {
-                        "group": "Secrets management",
+                        "group": "機密資訊管理",
                         "pages": [
                           "zh-TW/gateway/secrets/runtime-model",
                           "zh-TW/gateway/secrets/secretref-contract",
@@ -6829,7 +6829,7 @@
                     ]
                   },
                   {
-                    "group": "Health and diagnostics",
+                    "group": "健康狀態與診斷",
                     "pages": [
                       "zh-TW/gateway/health",
                       "zh-TW/gateway/postgresql",
@@ -6865,7 +6865,7 @@
                       "zh-TW/gateway/diagnostics",
                       "zh-TW/gateway/troubleshooting",
                       {
-                        "group": "Troubleshooting",
+                        "group": "疑難排解",
                         "pages": [
                           "zh-TW/gateway/troubleshooting/updates-and-rollbacks",
                           "zh-TW/gateway/troubleshooting/skills-and-model-providers",
@@ -6878,7 +6878,7 @@
                     ]
                   },
                   {
-                    "group": "Scaling and operations",
+                    "group": "擴充與維運",
                     "pages": [
                       "zh-TW/gateway/postgresql",
                       "zh-TW/gateway/gateway-lock",
@@ -6887,7 +6887,7 @@
                       "zh-TW/gateway/cloud-sessions",
                       "zh-TW/gateway/cloud-workers",
                       {
-                        "group": "Cloud Workers",
+                        "group": "雲端 Worker",
                         "pages": [
                           "zh-TW/gateway/cloud-workers/warm-images",
                           "zh-TW/gateway/cloud-workers/environment-file",
@@ -6907,7 +6907,7 @@
                     ]
                   },
                   {
-                    "group": "Security and sandboxing",
+                    "group": "安全性與沙箱",
                     "pages": [
                       "zh-TW/gateway/security/index",
                       "zh-TW/gateway/security/trust-model",
@@ -6927,7 +6927,7 @@
                       "zh-TW/gateway/operator-scopes",
                       "zh-TW/gateway/sandboxing",
                       {
-                        "group": "Sandboxing",
+                        "group": "沙箱隔離",
                         "pages": [
                           "zh-TW/gateway/sandboxing/what-gets-sandboxed",
                           "zh-TW/gateway/sandboxing/modes-scope-and-backend",
@@ -6949,13 +6949,13 @@
                     ]
                   },
                   {
-                    "group": "Protocols and APIs",
+                    "group": "通訊協定與 API",
                     "pages": [
                       "zh-TW/gateway/clients",
                       "zh-TW/gateway/external-apps",
                       "zh-TW/gateway/protocol",
                       {
-                        "group": "Gateway protocol",
+                        "group": "閘道通訊協定",
                         "pages": [
                           "zh-TW/gateway/protocol/transport",
                           "zh-TW/gateway/protocol/handshake",
@@ -6979,7 +6979,7 @@
                     ]
                   },
                   {
-                    "group": "Models and local providers",
+                    "group": "模型與本機供應商",
                     "pages": [
                       "zh-TW/gateway/cli-backends",
                       "zh-TW/gateway/local-models",
@@ -6987,7 +6987,7 @@
                     ]
                   },
                   {
-                    "group": "Networking and discovery",
+                    "group": "網路與探索",
                     "pages": [
                       "zh-TW/network",
                       "zh-TW/gateway/pairing",
@@ -6998,7 +6998,7 @@
                 ]
               },
               {
-                "group": "Remote access",
+                "group": "遠端存取",
                 "pages": [
                   "zh-TW/gateway/remote",
                   "zh-TW/gateway/stable-https-url",
@@ -7007,7 +7007,7 @@
                 ]
               },
               {
-                "group": "Security",
+                "group": "安全性",
                 "pages": [
                   "zh-TW/security/network-proxy",
                   "zh-TW/security/formal-verification",
@@ -7025,7 +7025,7 @@
                 ]
               },
               {
-                "group": "Nodes and media",
+                "group": "節點與媒體",
                 "pages": [
                   "zh-TW/nodes/index",
                   "zh-TW/nodes/pairing-and-status",
@@ -7040,7 +7040,7 @@
                   "zh-TW/nodes/presence",
                   "zh-TW/nodes/troubleshooting",
                   {
-                    "group": "Media capabilities",
+                    "group": "媒體功能",
                     "pages": [
                       "zh-TW/nodes/media-understanding",
                       "zh-TW/nodes/media-playback",
@@ -7050,12 +7050,12 @@
                     ]
                   },
                   {
-                    "group": "Node features",
+                    "group": "節點功能",
                     "pages": [
                       "zh-TW/nodes/computer-use",
                       "zh-TW/nodes/talk",
                       {
-                        "group": "Talk mode",
+                        "group": "對話模式",
                         "pages": [
                           "zh-TW/nodes/talk/realtime-sessions",
                           "zh-TW/nodes/talk/session-ownership",
@@ -7070,12 +7070,12 @@
                 ]
               },
               {
-                "group": "Web interfaces",
+                "group": "網頁介面",
                 "pages": [
                   "zh-TW/web/index",
                   "zh-TW/web/control-ui",
                   {
-                    "group": "Control UI",
+                    "group": "控制介面",
                     "pages": [
                       "zh-TW/web/control-ui/connect-and-pair",
                       "zh-TW/web/control-ui/sessions-and-sidebar",
@@ -7102,19 +7102,19 @@
             ]
           },
           {
-            "tab": "Reference",
+            "tab": "參考資料",
             "groups": [
               {
-                "group": "CLI commands",
+                "group": "CLI 指令",
                 "pages": [
                   "zh-TW/cli/index",
                   {
-                    "group": "Running the service",
+                    "group": "執行服務",
                     "pages": [
                       "zh-TW/cli/daemon",
                       "zh-TW/cli/gateway",
                       {
-                        "group": "Gateway",
+                        "group": "閘道",
                         "pages": [
                           "zh-TW/cli/gateway/running",
                           "zh-TW/cli/gateway/restart-and-supervision",
@@ -7129,7 +7129,7 @@
                     ]
                   },
                   {
-                    "group": "Setup and maintenance",
+                    "group": "設定與維護",
                     "pages": [
                       "zh-TW/cli/backup",
                       "zh-TW/cli/migrate",
@@ -7141,7 +7141,7 @@
                       "zh-TW/cli/uninstall",
                       "zh-TW/cli/update",
                       {
-                        "group": "Update",
+                        "group": "更新",
                         "pages": [
                           "zh-TW/cli/update/status-and-history",
                           "zh-TW/cli/update/repair-and-recovery",
@@ -7151,7 +7151,7 @@
                     ]
                   },
                   {
-                    "group": "Diagnostics and security",
+                    "group": "診斷與安全性",
                     "pages": [
                       "zh-TW/cli/doctor",
                       {
@@ -7172,7 +7172,7 @@
                     ]
                   },
                   {
-                    "group": "Agents, models, and sessions",
+                    "group": "代理程式、模型與工作階段",
                     "pages": [
                       "zh-TW/cli/agent",
                       "zh-TW/cli/agents",
@@ -7187,7 +7187,7 @@
                     ]
                   },
                   {
-                    "group": "Events and audit records",
+                    "group": "事件與稽核紀錄",
                     "pages": [
                       "zh-TW/cli/audit",
                       "zh-TW/cli/hooks",
@@ -7196,7 +7196,7 @@
                     ]
                   },
                   {
-                    "group": "Channels and messaging",
+                    "group": "訊息管道與通訊",
                     "pages": [
                       "zh-TW/cli/channels",
                       "zh-TW/cli/directory",
@@ -7208,7 +7208,7 @@
                     ]
                   },
                   {
-                    "group": "Tools and execution",
+                    "group": "工具與執行",
                     "pages": [
                       "zh-TW/cli/approvals",
                       "zh-TW/cli/browser",
@@ -7223,7 +7223,7 @@
                     ]
                   },
                   {
-                    "group": "Configuration",
+                    "group": "組態設定",
                     "pages": [
                       "zh-TW/cli/config",
                       "zh-TW/cli/configure",
@@ -7231,11 +7231,11 @@
                     ]
                   },
                   {
-                    "group": "Plugins and skills",
+                    "group": "外掛與技能",
                     "pages": [
                       "zh-TW/cli/plugins",
                       {
-                        "group": "Plugins CLI",
+                        "group": "外掛 CLI",
                         "pages": [
                           "zh-TW/cli/plugins/authoring",
                           "zh-TW/cli/plugins/install",
@@ -7249,7 +7249,7 @@
                       "zh-TW/cli/path",
                       "zh-TW/cli/policy",
                       {
-                        "group": "Policy",
+                        "group": "原則",
                         "pages": [
                           "zh-TW/cli/policy/authoring",
                           "zh-TW/cli/policy/rules",
@@ -7264,7 +7264,7 @@
                     ]
                   },
                   {
-                    "group": "Interfaces",
+                    "group": "介面",
                     "pages": [
                       "zh-TW/cli/attach",
                       "zh-TW/cli/dashboard",
@@ -7273,7 +7273,7 @@
                     ]
                   },
                   {
-                    "group": "Utility",
+                    "group": "公用工具",
                     "pages": [
                       "zh-TW/cli/acp",
                       "zh-TW/cli/clawbot",
@@ -7298,17 +7298,17 @@
                 ]
               },
               {
-                "group": "RPC and API",
+                "group": "RPC 與 API",
                 "pages": [
                   "zh-TW/reference/rpc"
                 ]
               },
               {
-                "group": "Codex runtime reference",
+                "group": "Codex 執行環境參考",
                 "pages": [
                   "zh-TW/plugins/codex-harness-reference",
                   {
-                    "group": "Codex harness reference",
+                    "group": "Codex 控制框架參考",
                     "pages": [
                       "zh-TW/plugins/codex-harness-reference/supervision",
                       "zh-TW/plugins/codex-harness-reference/app-server-transport",
@@ -7323,7 +7323,7 @@
                   },
                   "zh-TW/plugins/codex-harness-runtime",
                   {
-                    "group": "Codex harness runtime",
+                    "group": "Codex 控制框架執行環境",
                     "pages": [
                       "zh-TW/plugins/codex-harness-runtime/recovery",
                       "zh-TW/plugins/codex-harness-runtime/threads",
@@ -7339,7 +7339,7 @@
                 ]
               },
               {
-                "group": "Plugin reference",
+                "group": "外掛參考",
                 "pages": [
                   "zh-TW/plugins/plugin-inventory",
                   "zh-TW/plugins/reference",
@@ -7347,11 +7347,11 @@
                 ]
               },
               {
-                "group": "Plugin SDK reference",
+                "group": "外掛 SDK 參考",
                 "pages": [
                   "zh-TW/plugins/sdk-overview",
                   {
-                    "group": "Plugin SDK overview",
+                    "group": "外掛 SDK 概覽",
                     "pages": [
                       "zh-TW/plugins/sdk-overview/imports",
                       "zh-TW/plugins/sdk-overview/capabilities",
@@ -7365,7 +7365,7 @@
                   },
                   "zh-TW/plugins/manifest",
                   {
-                    "group": "Plugin manifest",
+                    "group": "外掛資訊清單",
                     "pages": [
                       "zh-TW/plugins/manifest/models",
                       "zh-TW/plugins/manifest/providers",
@@ -7380,7 +7380,7 @@
                   "zh-TW/plugins/sdk-gateway-ingress",
                   "zh-TW/plugins/sdk-entrypoints",
                   {
-                    "group": "Plugin entry points",
+                    "group": "外掛進入點",
                     "pages": [
                       "zh-TW/plugins/sdk-entrypoints/tool-policy-and-sandbox",
                       "zh-TW/plugins/sdk-entrypoints/package-entries",
@@ -7394,7 +7394,7 @@
                   },
                   "zh-TW/plugins/sdk-runtime",
                   {
-                    "group": "Plugin runtime helpers",
+                    "group": "外掛執行環境輔助工具",
                     "pages": [
                       "zh-TW/plugins/sdk-runtime/config-and-utilities",
                       "zh-TW/plugins/sdk-runtime/agent",
@@ -7408,7 +7408,7 @@
                   },
                   "zh-TW/plugins/sdk-agent-harness",
                   {
-                    "group": "Agent harness plugins",
+                    "group": "代理程式控制框架外掛",
                     "pages": [
                       "zh-TW/plugins/sdk-agent-harness/core-ownership",
                       "zh-TW/plugins/sdk-agent-harness/registration",
@@ -7425,12 +7425,12 @@
                 ]
               },
               {
-                "group": "Plugin internals",
+                "group": "外掛內部機制",
                 "pages": [
                   "zh-TW/plugins/architecture",
                   "zh-TW/plugins/architecture-internals",
                   {
-                    "group": "Plugin architecture internals",
+                    "group": "外掛架構內部機制",
                     "pages": [
                       "zh-TW/plugins/architecture-internals/load-pipeline",
                       "zh-TW/plugins/architecture-internals/provider-hooks",
@@ -7444,7 +7444,7 @@
                   },
                   "zh-TW/plugins/sdk-migration",
                   {
-                    "group": "Plugin SDK migration",
+                    "group": "外掛 SDK 移轉",
                     "pages": [
                       "zh-TW/plugins/sdk-migration/how-to-migrate",
                       "zh-TW/plugins/sdk-migration/sqlite-async",
@@ -7465,7 +7465,7 @@
                 ]
               },
               {
-                "group": "Templates",
+                "group": "範本",
                 "pages": [
                   "zh-TW/reference/AGENTS.default",
                   "zh-TW/reference/templates/AGENTS",
@@ -7475,7 +7475,7 @@
                   "zh-TW/reference/templates/SOUL",
                   "zh-TW/reference/templates/USER",
                   {
-                    "group": "Dev agent templates",
+                    "group": "開發用代理程式範本",
                     "pages": [
                       "zh-TW/reference/templates/AGENTS.dev",
                       "zh-TW/reference/templates/IDENTITY.dev",
@@ -7484,7 +7484,7 @@
                     ]
                   },
                   {
-                    "group": "Retired workspace files",
+                    "group": "已停用的工作區檔案",
                     "pages": [
                       "zh-TW/reference/templates/HEARTBEAT",
                       "zh-TW/reference/templates/TOOLS"
@@ -7493,7 +7493,7 @@
                 ]
               },
               {
-                "group": "Technical reference",
+                "group": "技術參考",
                 "pages": [
                   "zh-TW/agent-runtime-architecture",
                   "zh-TW/openclaw-agent-runtime",
@@ -7504,7 +7504,7 @@
                   "zh-TW/reference/prompt-caching",
                   "zh-TW/reference/session-management-compaction",
                   {
-                    "group": "Session management deep dive",
+                    "group": "深入瞭解工作階段管理",
                     "pages": [
                       "zh-TW/reference/session-management-compaction/store",
                       "zh-TW/reference/session-management-compaction/maintenance",
@@ -7519,7 +7519,7 @@
                   "zh-TW/reference/database-engines",
                   "zh-TW/reference/database-schemas",
                   {
-                    "group": "Database schemas",
+                    "group": "資料庫結構描述",
                     "pages": [
                       "zh-TW/reference/database-schemas/layout",
                       "zh-TW/reference/database-schemas/versioning",
@@ -7538,19 +7538,19 @@
                 ]
               },
               {
-                "group": "Schemas and formatting",
+                "group": "結構描述與格式",
                 "pages": [
                   "zh-TW/concepts/typebox",
                   "zh-TW/concepts/markdown-formatting"
                 ]
               },
               {
-                "group": "Project and contributing",
+                "group": "專案與貢獻",
                 "pages": [
                   "zh-TW/reference/credits",
                   "zh-TW/reference/pull-request-review-flow",
                   {
-                    "group": "Maintainer scripts",
+                    "group": "維護者指令碼",
                     "pages": [
                       "zh-TW/reference/scripts/pr-preparation",
                       "zh-TW/reference/scripts/pr-tooling",
@@ -7566,10 +7566,10 @@
             ]
           },
           {
-            "tab": "Releases",
+            "tab": "版本發布",
             "groups": [
               {
-                "group": "Release notes",
+                "group": "版本資訊",
                 "pages": [
                   "zh-TW/releases/index",
                   "zh-TW/releases/2026.12.5",
@@ -7616,12 +7616,12 @@
                 ]
               },
               {
-                "group": "Release process",
+                "group": "發布流程",
                 "pages": [
                   "zh-TW/reference/RELEASING",
                   "zh-TW/reference/full-release-validation",
                   {
-                    "group": "Full release validation",
+                    "group": "完整版本驗證",
                     "pages": [
                       "zh-TW/reference/full-release-validation/dispatch",
                       "zh-TW/reference/full-release-validation/continuation",
@@ -7639,21 +7639,21 @@
             ]
           },
           {
-            "tab": "Contributing",
+            "tab": "參與貢獻",
             "groups": [
               {
-                "group": "Maturity",
+                "group": "成熟度",
                 "pages": [
                   "zh-TW/maturity/scorecard",
                   "zh-TW/maturity/taxonomy"
                 ]
               },
               {
-                "group": "Testing and CI",
+                "group": "測試與 CI",
                 "pages": [
                   "zh-TW/reference/test",
                   {
-                    "group": "Tests",
+                    "group": "測試",
                     "pages": [
                       "zh-TW/reference/test/local",
                       "zh-TW/reference/test/lanes",
@@ -7672,7 +7672,7 @@
                       "zh-TW/ci/checkout",
                       "zh-TW/ci/scope-and-routing",
                       {
-                        "group": "Scope and routing",
+                        "group": "範圍與路由",
                         "pages": [
                           "zh-TW/ci/scope-and-routing/selection",
                           "zh-TW/ci/scope-and-routing/node-test-lanes",
@@ -7684,7 +7684,7 @@
                       "zh-TW/ci/capacity",
                       "zh-TW/ci/release-validation",
                       {
-                        "group": "Release validation",
+                        "group": "版本驗證",
                         "pages": [
                           "zh-TW/ci/release-validation/full-release-validation",
                           "zh-TW/ci/release-validation/live-and-e2e-shards",
@@ -7700,7 +7700,7 @@
                   "zh-TW/help/scripts",
                   "zh-TW/concepts/qa-e2e-automation",
                   {
-                    "group": "QA stack",
+                    "group": "品質保證工具組",
                     "pages": [
                       "zh-TW/concepts/qa-e2e-automation/command-surface",
                       "zh-TW/concepts/qa-e2e-automation/operator-flow",
@@ -7715,7 +7715,7 @@
                   "zh-TW/concepts/personal-agent-benchmark-pack",
                   "zh-TW/help/testing",
                   {
-                    "group": "Testing guide",
+                    "group": "測試指南",
                     "pages": [
                       "zh-TW/help/testing/suites",
                       "zh-TW/help/testing/live-workflows",
@@ -7728,7 +7728,7 @@
                   "zh-TW/help/testing-updates-plugins",
                   "zh-TW/help/testing-live",
                   {
-                    "group": "Live testing guide",
+                    "group": "即時測試指南",
                     "pages": [
                       "zh-TW/help/testing-live/quick-smokes",
                       "zh-TW/help/testing-live/model-smoke",
@@ -7745,10 +7745,10 @@
             ]
           },
           {
-            "tab": "Help",
+            "tab": "說明",
             "groups": [
               {
-                "group": "Start here",
+                "group": "從這裡開始",
                 "pages": [
                   "zh-TW/help/index",
                   "zh-TW/help/support",
@@ -7757,11 +7757,11 @@
                 ]
               },
               {
-                "group": "FAQ",
+                "group": "常見問題",
                 "pages": [
                   "zh-TW/help/faq",
                   {
-                    "group": "FAQ topics",
+                    "group": "常見問題主題",
                     "pages": [
                       "zh-TW/help/faq/what-is-openclaw",
                       "zh-TW/help/faq/skills-and-automation",
@@ -7780,7 +7780,7 @@
                   },
                   "zh-TW/help/faq-first-run",
                   {
-                    "group": "First-run FAQ",
+                    "group": "首次執行常見問題",
                     "pages": [
                       "zh-TW/help/faq-first-run/quick-start",
                       "zh-TW/help/faq-first-run/providers-and-hosting"
@@ -7790,14 +7790,14 @@
                 ]
               },
               {
-                "group": "Diagnostics",
+                "group": "診斷",
                 "pages": [
                   "zh-TW/help/environment",
                   "zh-TW/diagnostics/flags"
                 ]
               },
               {
-                "group": "Community and meta",
+                "group": "社群與專案資訊",
                 "pages": [
                   "zh-TW/start/lore"
                 ]
