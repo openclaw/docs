@@ -7811,6 +7811,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /install/updating
 - Headings:
+  - H2: Check local inference scripts
+  - H2: Update OpenClaw
   - H2: Linux system service run by another account
   - H3: Operator-owned update timer
   - H3: Older installed updaters
@@ -15741,6 +15743,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /releases/2026.11.8
 - Headings:
   - H1: OpenClaw v2026.11.8
+  - H2: Action needed for local inference scripts
   - H2: Installation and Onboarding
   - H2: Web UI
   - H2: Updates and Maintenance
@@ -15771,6 +15774,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /releases/2026.12.1
 - Headings:
   - H1: OpenClaw v2026.12.1
+  - H2: Action needed for local inference scripts
   - H2: Highlights
   - H3: Faster multi-step tasks
   - H3: Faster chats as you connect more apps
