@@ -12605,6 +12605,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Gateway and node namespaces
   - H3: Request authority
   - H3: Session control
+  - H3: Owning a child follow-up completion
   - H3: Session resource methods
   - H3: Person access lifetimes
   - H3: Durable person access grants
