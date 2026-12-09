@@ -18338,6 +18338,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/control-ui/connect-and-pair
 - Headings:
+  - H2: Reconnect after the Gateway secret changes
   - H2: Device pairing (first connection)
   - H2: Pair a browser with a code
   - H2: Pair a mobile device
