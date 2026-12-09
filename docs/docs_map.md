@@ -7364,6 +7364,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/docker/compose-operations
 - Headings:
   - H2: ClawDock migration
+  - H2: CLI invocations against the Gateway
+  - H2: Stop grace period
   - H2: Image contents and security scanning
   - H2: Weekly image refreshes
   - H2: Running on a VPS?
