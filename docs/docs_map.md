@@ -2280,6 +2280,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Browser selection
   - H2: Gateway service and state compatibility
   - H2: Machine-readable output
+  - H3: Browser recovery
+  - H3: Desktop integrations
   - H2: Related
 
 ## cli/devices.md
