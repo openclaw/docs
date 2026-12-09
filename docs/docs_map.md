@@ -4728,6 +4728,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Control UI
   - H2: Child process bridging
   - H2: process tool
+  - H2: Preserving diagnostic output
   - H2: Examples
   - H2: Related
 
