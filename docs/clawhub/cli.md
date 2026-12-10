@@ -126,13 +126,21 @@ See [CLI login](/clawhub/auth#cli-login) for the approval steps and expiry guida
 
 ### `explore`
 
-- Lists newest skills via `/api/v1/skills?limit=...&sort=createdAt` (sorted by `createdAt` desc).
+- Lists public registry skills. Without an owner, the default order is newest first.
 - Flags:
   - `--limit <n>` (1-200, default: 25)
-  - `--sort newest|updated|rating|downloads|trending` (default: newest). Legacy install sort aliases still work for compatibility.
+  - `--owner <handle>` lists the skills on that publisher's public profile, even when you're logged in as the owner. Handles are case-insensitive and may start with `@`. An unknown publisher and one with no public skills both return an empty list.
+  - `--cursor <cursor>` continues a previous `--owner` page. Keep the same owner and follow the printed cursor (or `nextCursor` in JSON) until none remains.
+  - `--sort newest|updated|rating|downloads|installs|trending` changes the global list order. Owner pages have a fixed order; omit `--sort`. Legacy install sort aliases still work for the global list.
   - `--json` (machine-readable output)
 - Output: `<ownerHandle>/<slug>  v<version>  <age>  <summary>` (summary truncated to 50 chars).
-- Older custom registries selected with `--registry` may omit owner or latest-version fields. The CLI preserves their slug-only output and displays `v?` for an omitted version; explicit `latestVersion: null` is also accepted.
+- In unfiltered results, older custom registries selected with `--registry` may omit `ownerHandle` or `latestVersion` on individual skills. The CLI preserves their slug-only output and displays `v?` for an omitted or null version.
+- A registry that ignores `--owner` cannot confirm the requested owner, so the CLI fails rather than printing global results. Older CLIs can still use unfiltered `explore`, but do not recognize the new flags. `clawhub list` still lists locally installed skills.
+
+```sh
+clawhub explore --owner @openclaw --limit 10
+clawhub explore --owner @openclaw --limit 10 --cursor '<nextCursor>' --json
+```
 
 ### `inspect @owner/slug`
 
@@ -334,7 +342,7 @@ clawhub scan download @scope/demo --version 2.0.0 --kind plugin --output report.
 #### GitHub Actions
 
 ClawHub ships an official reusable workflow at
-[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/7456114ffff47954a3926c7ff7f83e8793870925/.github/workflows/skill-publish.yml)
+[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/add886be8da9f9a8183f83384564933d01338185/.github/workflows/skill-publish.yml)
 for skill repos and catalog repos.
 
 Typical catalog setup:
@@ -927,7 +935,7 @@ Notes:
 #### GitHub Actions
 
 ClawHub also ships an official reusable workflow at
-[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/7456114ffff47954a3926c7ff7f83e8793870925/.github/workflows/package-publish.yml)
+[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/add886be8da9f9a8183f83384564933d01338185/.github/workflows/package-publish.yml)
 for plugin repos.
 
 Typical caller setup:
