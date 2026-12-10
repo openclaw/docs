@@ -52,6 +52,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Eligibility rules
   - H3: Resolution rules
   - H2: Manual API keys
+  - H2: Which credential a request uses
   - H2: Setup replacements
   - H2: Agent copy portability
   - H2: Long-running custom transport requests
@@ -2739,6 +2740,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Fallbacks
   - H2: Personal model accounts
   - H2: Auth profiles
+  - H3: Replace an API key
   - H2: Related
 
 ## cli/node.md
