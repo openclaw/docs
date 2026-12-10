@@ -17476,6 +17476,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/gemini-search
 - Headings:
+  - H2: Use your Google AI Ultra plan
   - H2: Get an API key
   - H2: Config
   - H3: Request headers
