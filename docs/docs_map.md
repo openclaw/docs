@@ -13344,6 +13344,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Monthly plan allowance
   - H3: Short burst limits
   - H3: No eligible plan
+  - H3: Gemini permission removed
+  - H3: Google disabled OpenClaw's sign-in
+  - H3: Temporary request failures
   - H2: Sign out or disconnect
   - H2: Privacy
   - H2: Troubleshooting
