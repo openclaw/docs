@@ -18285,6 +18285,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: How it works
   - H2: Progress updates
   - H2: Config
+  - H2: JavaScript-rendered pages
   - H2: Firecrawl fallback
   - H2: Custom request headers
   - H2: Trusted env proxy
