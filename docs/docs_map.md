@@ -11682,6 +11682,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Distribution
   - H2: Surface
+  - H2: Configuration
 
 ## plugins/reference/vllm.md
 
@@ -12463,6 +12464,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Import an existing credential during sign-in
   - H2: Read a selected personal account
   - H2: Loopback OAuth callbacks
+  - H2: Report sign-in failures
   - H2: Declare physical credential ownership
   - H2: Handle model access after sign-in
   - H3: Keep hosted writes authorized
