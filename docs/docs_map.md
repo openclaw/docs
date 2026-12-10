@@ -14730,6 +14730,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /reference/pull-request-review-flow
 - Headings:
+  - H2: Simplification before publication
   - H2: Local review before a PR
   - H3: Set up a local reviewer
   - H3: Report the actual review
