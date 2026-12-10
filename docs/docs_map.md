@@ -504,6 +504,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Runtime model
   - H2: Message behavior
+  - H2: Receive OpenClaw notifications
 
 ## channels/discord/rich-messages.md
 
