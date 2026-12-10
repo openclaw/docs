@@ -8506,6 +8506,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Diagrams in chat
   - H2: Requirements
   - H2: Quick start (pair + connect)
+  - H3: Connect with an existing account
+  - H3: Connect with an administrator-issued setup code
   - H2: Health summaries
   - H2: Apple Watch voice and chat
   - H3: Talk to Claw with the iPhone
