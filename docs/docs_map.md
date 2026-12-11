@@ -18016,6 +18016,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Private parent completion
   - H3: Announce context
   - H3: Stats line
+  - H3: Commands left behind
   - H3: Why prefer `sessions_history`
 
 ## tools/subagents/nesting.md
