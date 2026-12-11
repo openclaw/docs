@@ -4238,6 +4238,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Command surface
   - H3: Compare a candidate with the last release
+  - H3: Compare Knowledge corrections across builds
   - H3: Profile-backed qa run
 
 ## concepts/qa-e2e-automation/extending-the-stack.md
