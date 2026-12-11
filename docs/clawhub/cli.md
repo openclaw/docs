@@ -342,7 +342,7 @@ clawhub scan download @scope/demo --version 2.0.0 --kind plugin --output report.
 #### GitHub Actions
 
 ClawHub ships an official reusable workflow at
-[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/009deffbd4c177f5788453f1385da9bfe4e2a1d7/.github/workflows/skill-publish.yml)
+[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/6edf607f1d549f64b91638dfa9711c11bd08fb71/.github/workflows/skill-publish.yml)
 for skill repos and catalog repos.
 
 Typical catalog setup:
@@ -935,7 +935,7 @@ Notes:
 #### GitHub Actions
 
 ClawHub also ships an official reusable workflow at
-[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/009deffbd4c177f5788453f1385da9bfe4e2a1d7/.github/workflows/package-publish.yml)
+[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/6edf607f1d549f64b91638dfa9711c11bd08fb71/.github/workflows/package-publish.yml)
 for plugin repos.
 
 Typical caller setup:
