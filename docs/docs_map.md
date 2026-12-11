@@ -14345,6 +14345,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/database-schemas/agent-schema-history
 - Headings:
   - H2: Agent schema history
+  - H3: Agent schema 48
   - H3: Agent schema 46
   - H3: Agent schema 45
   - H3: Session deletion indexes (same-version additive index, lead-approved 2026-10-31)
@@ -18187,6 +18188,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/trajectory
 - Headings:
   - H2: Quick start
+  - H2: Bulk archives
   - H2: Access
   - H2: What gets recorded
   - H2: Bundle files
