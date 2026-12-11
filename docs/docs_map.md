@@ -14927,6 +14927,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/session-management-compaction/maintenance
 - Headings:
   - H2: Store maintenance and disk controls
+  - H3: Trajectory retention
   - H3: Cold transcript storage
   - H3: Downgrading After The SQLite Flip
   - H2: Cron sessions and run logs
