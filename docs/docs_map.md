@@ -12505,6 +12505,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-provider-plugins/model-catalogs
 - Headings:
   - H2: Live model discovery
+  - H2: Reading the vendor's row for a hosted model
   - H2: Selecting catalog augmentation hooks
 
 ## plugins/sdk-provider-plugins/runtime-hooks.md
