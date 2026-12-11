@@ -11865,6 +11865,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Bound native session ownership
   - H3: Verified setup runtime artifacts
   - H3: Request-transport contract
+  - H3: Compact skill catalogs
   - H3: Per-turn temporal context
 
 ## plugins/sdk-agent-harness/native-inventories.md
