@@ -22,7 +22,7 @@ For a public website change, start with `openclaw-marketing-pages` and add
 `openclaw-brand` only when the task changes identity, imagery, typography,
 or voice. For a product application, start with `openclaw-carapace` when it is
 installed. Projects upgrading an existing lock may use
-`openclaw-design-system` as the `v0.1.x` compatibility alias.
+`openclaw-design-system` as the compatibility alias for the former package name.
 
 ## Shared Contract
 

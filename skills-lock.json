@@ -5,31 +5,31 @@
       "source": "openclaw/carapace",
       "sourceType": "github",
       "skillPath": "openclaw-brand/SKILL.md",
-      "computedHash": "b1128d51972a2279b90d02a647176b1a543a9cf12768c91fd4a999cca639f30c"
+      "computedHash": "8441e00c4769cef229a8ff7c265b5a9d0a23038af1d6c5b77143bd6d1c785bdc"
     },
     "openclaw-carapace": {
       "source": "openclaw/carapace",
       "sourceType": "github",
       "skillPath": "openclaw-carapace/SKILL.md",
-      "computedHash": "84d8602ecdf8e1ad39cd4c5ae8f1165da571619746ab705a471d6fdfe7f4ef3e"
+      "computedHash": "8a166ff9adff545f104ef4eaedbff1a9cca009c687d72bed6be57006430e22c4"
     },
     "openclaw-design": {
       "source": "openclaw/carapace",
       "sourceType": "github",
       "skillPath": "openclaw-design/SKILL.md",
-      "computedHash": "fc1001251371d848ae44d334ab6130601e6a510f6221d67835e8efd4a9a0a36b"
+      "computedHash": "54fa71758384c29b72850f71d6895e0ce72d5a0542a554f3cf290865dbfd0eb7"
     },
     "openclaw-design-audit": {
       "source": "openclaw/carapace",
       "sourceType": "github",
       "skillPath": "openclaw-design-audit/SKILL.md",
-      "computedHash": "aff7655c532d67205301590f76d8655a42f36d14fbd1960d4e4b9b8149291aa3"
+      "computedHash": "ca06339ee148367d0da17af2bf517862239d6bdbc6a9af4c404bf3b6878a4335"
     },
     "openclaw-design-system": {
       "source": "openclaw/carapace",
       "sourceType": "github",
       "skillPath": "openclaw-design-system/SKILL.md",
-      "computedHash": "e7ff42933430aaf28bd2ca7a9e861c62e4aadddc7604d777118b7fec3304b042"
+      "computedHash": "dc4918ee3c8e057c4e21d034793f18bd7255d17d7c2734cdb1f7012030d1b405"
     },
     "openclaw-marketing-pages": {
       "source": "openclaw/carapace",

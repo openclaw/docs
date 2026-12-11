@@ -1,9 +1,18 @@
 # Consumer Adapters
 
 This compatibility reference uses the legacy `@openclaw/design-system`
-specifier so consumers pinned to `v0.0.1` keep building. If the consumer
+specifier so consumers that still install the old package keep building. If the consumer
 manifest already installs `@openclaw/carapace`, use that package name for the
 same exported paths.
+
+For host-owned themes or vendored CSS, inspect provenance headers and local
+`--oc-*` mappings; do not introduce a package dependency or `themes/product.css`
+into a host that uses a token bridge. OpenClaw Control UI at `67a158d9c57` uses
+Solid and vendors adapted CSS. Its `data-theme` can name a family such as
+`tide-light`; `data-theme-mode` and `data-theme-resolved` carry the resolved mode,
+and it does not set `data-theme-family`. Its bridge therefore also selects
+`[data-theme-resolved="light"]`. This differs from ClawHub's attributes below;
+read the consumer's theme writer before interpreting a selector.
 
 ## Plain CSS And Astro
 
@@ -20,7 +29,8 @@ Theme switching remains application-owned. The canonical public-site selector is
 
 ## Tailwind 4
 
-Import in this order:
+For consumers using the ClawHub transitional adapter, import in this order.
+Omit theme and compatibility adapters the consumer does not use:
 
 ```css
 @import "@openclaw/design-system/tokens.css";
@@ -55,6 +65,6 @@ in a real browser.
 
 ## Versioning
 
-Install an immutable Git tag. Runtime CSS and skill guidance use the same tag.
-Dependabot or a scheduled update workflow may propose a newer tag, but migration
-and visual validation remain consumer responsibilities.
+Pin installed runtime CSS to an immutable Git tag, or record the source commit
+for vendored assets. Agent guidance follows the default branch independently.
+Migration and visual validation remain consumer responsibilities.

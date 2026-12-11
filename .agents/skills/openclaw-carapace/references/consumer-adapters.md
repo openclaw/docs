@@ -10,10 +10,13 @@ Use the complete contract when the global reset is desired:
 
 For a controlled migration, import `tokens.css`, `themes.css`, and
 `typography.css`, then `components.css`. Retain consumer-specific layout CSS.
-Theme switching remains application-owned. The canonical public-site selector is
-`html[data-theme="light"|"dark"]`.
+Theme switching remains application-owned. Existing public sites use `html[data-theme="light"|"dark"]`; new integrations
+should also expose `html[data-theme-resolved="light"|"dark"]`. This is an
+additive root-level mode signal, not a requirement to migrate existing sites.
 
-Product applications may additionally import the opt-in candidate layers:
+Product applications may additionally import the opt-in candidate layers.
+Include `themes/product.css` only when adopting its transitional theme; hosts
+with their own theme system should retain their semantic token bridge instead:
 
 ```css
 @import "@openclaw/carapace/themes/product.css";
@@ -27,7 +30,8 @@ data, persistence, and framework behavior local.
 
 ## Tailwind 4
 
-Import in this order:
+For the ClawHub transitional adapter, import in this order. Other consumers
+should omit adapters they do not use:
 
 ```css
 @import "@openclaw/carapace/tokens.css";
@@ -42,6 +46,48 @@ Import in this order:
 The Tailwind adapter exposes theme utilities. `components.css` provides
 framework-neutral classes; keep Radix, React, route, and product behavior in the
 consumer.
+
+## Host-owned themes and vendored CSS
+
+OpenClaw Control UI at `67a158d9c57` uses Solid and vendors adapted CSS rather
+than installing this package. `ui/src/styles/carapace-control-ui.css` records
+source commit `6c38d2a9b558104957d581033bce5a127632d60e` and maps `--oc-*`
+roles onto Control UI's colors, typography, geometry, and motion. It does not
+import `themes/product.css`. Inspect each vendored file's provenance header and
+local adaptations before replacing it or treating a difference as drift.
+
+Theme attributes are consumer-specific. In Control UI, `data-theme` identifies
+the family/mode (for example `tide-light`), `data-theme-mode` is resolved light
+or dark, and `data-theme-resolved` mirrors that resolved mode. It also sets
+`data-theme-id` and `data-theme-mascot`, but not `data-theme-family`. ClawHub's
+`data-theme-mode` can instead be `system`. Read the host's theme writer and
+selectors; do not interpret these attributes interchangeably or assume that
+`[data-theme="light"]` covers every light family. Control UI's bridge selects
+`[data-theme-resolved="light"]` as well. Shared component rules and the opt-in product adapter recognize root-level
+resolved mode. Palette rules in `themes.css` remain unchanged: hosts own their
+colors and should retain their bridge without importing the product adapter.
+A nested resolved-mode attribute on its own does not select the new root-only
+path; the legacy ClawHub family-scoped selector retains its existing scope.
+
+## Component ownership
+
+Overlays, menus, dialogs, sheets, tabs, icon buttons, radio fields, and Sensitive
+Input remain host-owned where their `oc-` names overlap the Lab. Neither the
+Lab nor a single consumer defines canonical anatomy. Do not copy or promote
+these styles into distributed CSS until two shipping consumers agree on the
+interface and behavior. See the [ownership table](../../docs/package-reference.md#consumer-owned-component-names)
+and `contracts/consumer-owned.json`. In particular, preserve each host's
+Sensitive Input composition and security behavior during a CSS migration.
+
+## Host token adaptations
+
+Keep Carapace's shared radius and motion defaults when starting a new surface.
+For an existing host, retain its geometry, corner-shape, selected-state tokens,
+and motion bridge unless deliberately migrating that product's design.
+Hover and persistent selection are different states; do not infer shared
+selection roles from a hover fallback. New shared roles require independent
+consumer evidence and theme coverage. The [token ownership contract](../../docs/package-reference.md#host-geometry-selection-and-motion)
+records the Control UI decisions and the unchanged Carapace defaults.
 
 ## Native macOS
 
@@ -70,6 +116,7 @@ in a real browser.
 
 ## Versioning
 
-Install an immutable Git tag. Runtime CSS and skill guidance use the same tag.
-Dependabot or a scheduled update workflow may propose a newer tag, but migration
-and visual validation remain consumer responsibilities.
+Pin installed runtime CSS to an immutable Git tag. For vendored CSS, retain the
+source commit and local adaptations per file. Agent guidance follows this
+repository's default branch independently of the runtime pin. A dependency
+update or vendored refresh still needs consumer migration and visual validation.
