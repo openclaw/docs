@@ -9987,6 +9987,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Set up only local embeddings
   - H3: Use your own llama-server build
   - H3: Use another managed GGUF
+  - H3: Faster replies with a helper model
   - H2: Managed local OCR and vision
   - H3: Choose the image task
   - H3: Privacy and limits
