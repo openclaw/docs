@@ -16893,6 +16893,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Health check agent configuration
   - H3: Agent process environment
   - H2: Permission configuration
+  - H3: Approving ACP permission requests
   - H3: permissionMode
   - H3: nonInteractivePermissions
   - H3: Configuration
