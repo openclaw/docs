@@ -56,9 +56,10 @@ Use semantic geometry roles in product UI:
 - `--oc-radius-inset`: nested interactive or decorative surfaces
 - `--oc-radius-round`: avatars, status dots, and genuinely circular indicators
 
-The first three roles are square in the canonical OpenClaw system. Raw
-`--oc-radius-*` scale values remain available for documented exceptions, but
-must not replace the semantic defaults.
+The canonical surface/control/inset defaults are 8px/8px/4px, respectively.
+Read the consumer's bridge before auditing resolved geometry: a host may map
+these roles to its own radius scale. Raw `--oc-radius-*` values remain available
+for documented exceptions; use the semantic role rather than hard-coding a size.
 
 ## Ownership
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Refresh Lucide and pinned CodeQL/Codex actions within the two-day cooldown; sync design guidance while retaining the installed Carapace runtime. Thanks @dependabot!
+
 - Refresh Lucide, Playwright, Glimm, and pinned Node setup actions within the two-day cooldown; preserve diagonal page transitions with Glimm's native direction API. Thanks @dependabot!
 
 - Abort stalled publish probes and R2 credential calls after 30 seconds, and keep the community invitation inside narrow WebKit viewports. Thanks @SebTardif! (#318)
