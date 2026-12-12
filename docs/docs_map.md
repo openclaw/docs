@@ -15843,6 +15843,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Other QOL Improvements
   - H2: Other Bug Fixes
 
+## releases/2026.12.10.md
+
+- Route: /releases/2026.12.10
+- Headings:
+  - H1: OpenClaw v2026.12.10
+  - H2: Models and Providers
+
 ## releases/2026.12.2.md
 
 - Route: /releases/2026.12.2
