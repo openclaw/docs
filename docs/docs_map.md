@@ -13913,6 +13913,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Authentication and headers
   - H2: Advanced configuration
   - H2: Related
+  - H2: Routing variants
 
 ## providers/particle.md
 
