@@ -13145,6 +13145,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /providers/clawrouter
 - Headings:
   - H2: Getting started
+  - H2: Chat speed
   - H2: Bedrock Converse
   - H2: Vercel native Messages
   - H2: Utility model
