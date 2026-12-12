@@ -14627,6 +14627,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/full-release-validation/evidence
 - Headings:
   - H2: Evidence to keep
+  - H2: Changelog-only reuse
   - H2: Stable-qualified beta to final
   - H2: Bounded publication recovery
   - H2: Release-tooling waivers
