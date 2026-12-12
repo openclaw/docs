@@ -13521,6 +13521,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Full config example
   - H2: Model discovery
+  - H3: Pull a model from the Control UI
   - H3: Smoke tests
   - H2: Hybrid inference
   - H3: Hosted-provider key
@@ -13695,6 +13696,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/ollama
 - Headings:
+  - H2: Pull a model from the Control UI
   - H2: Where each section moved
   - H2: Related
 
