@@ -5449,6 +5449,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Runtime capabilities
   - H2: CPU profile
   - H2: Full heap snapshot
+  - H3: Worker heap snapshot
   - H2: Sampling heap profile
   - H2: Useful options
   - H2: Disable diagnostics
