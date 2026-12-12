@@ -6,14 +6,15 @@ description: Compatibility alias for existing OpenClaw installations that now ap
 # Carapace Compatibility Alias
 
 This skill identifier remains available for existing `skills-lock.json`
-entries during the `v0.1.x` migration. New installations should use
+entries after the package rename. New installations should use
 `openclaw-carapace`.
 
 Use the shared package for foundations and framework-neutral visual primitives.
 Keep consumer-specific behavior, data, routes, and layout composition local.
-Before changing imports, inspect the consumer manifest: use
+Before changing imports, inspect the consumer manifest and vendored provenance: use
 `@openclaw/carapace` when it is installed, otherwise preserve the legacy
-`@openclaw/design-system` specifier until the dependency is migrated.
+`@openclaw/design-system` specifier until the dependency is migrated. A consumer
+that vendors adapted CSS keeps its local bridge rather than gaining a new import.
 
 ## Workflow
 
@@ -26,7 +27,7 @@ Before changing imports, inspect the consumer manifest: use
 
 ## Interface Rules
 
-- Import the complete CSS contract or its focused exported entry points.
+- Use the consumer's installed exports or documented vendored token bridge.
 - Compose shared classes from `components.css` before adding a one-off visual implementation.
 - Use local shared primitives before raw controls or one-off component implementations.
 - Keep one primary action per decision area.
@@ -34,7 +35,7 @@ Before changing imports, inspect the consumer manifest: use
 - Use status colors for status, warning, success, error, and informational meaning.
 - Keep cards, controls, and repeated fixed-format elements dimensionally stable.
 - Avoid nested decorative cards and page sections styled as floating cards.
-- Keep surfaces, controls, and insets square through their semantic radius tokens.
+- Use semantic radius tokens for surfaces, controls, and insets; canonical defaults are 8px, 8px, and 4px, with documented consumer mappings taking precedence.
 - Reserve round geometry for avatars, status dots, and other truly circular indicators.
 - Keep focus, hover, active, disabled, loading, and invalid states coherent.
 - Keep text within its container at supported viewport sizes.
