@@ -14898,6 +14898,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H4: models
   - H4: plugins
   - H4: skills
+  - H4: storage
   - H4: talk
   - H4: tools
   - H4: tts
