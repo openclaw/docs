@@ -6469,6 +6469,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Hardened baseline in 60 seconds
   - H3: Requester-scoped controls and prompt context
+  - H2: Business cases with separate IT administration
   - H2: Secure baseline (copy/paste)
   - H3: Separate numbers (WhatsApp, Signal, Telegram)
 
