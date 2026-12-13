@@ -8523,6 +8523,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Review command approvals
   - H2: Answer agent questions
   - H2: Optional direct Apple Watch node
+  - H2: Agent finished alerts
   - H2: Relay-backed push for official builds
   - H2: Background alive beacons
   - H2: Authentication and trust flow
