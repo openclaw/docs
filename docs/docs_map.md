@@ -574,6 +574,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Access control
   - H3: Direct messages
   - H3: Group chats
+  - H3: Group history context
   - H3: Mentions in bot-started threads
   - H2: Group configuration examples
   - H3: Allow all groups, no @mention required
