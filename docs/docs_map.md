@@ -2623,6 +2623,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: OpenClaw as an MCP client registry
   - H3: Saved MCP server definitions
+  - H4: add and configure options
   - H3: Codex tool approvals
   - H3: Common server recipes
   - H3: OpenCode Browse with Chrome
