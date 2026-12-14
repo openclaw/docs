@@ -14619,6 +14619,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/full-release-validation/continuation
 - Headings:
   - H2: Continue failed child jobs
+  - H2: Reuse publication artifacts on a fresh dispatch
   - H2: Pinned aggregate recovery
   - H3: Cancel an owned validation tree
   - H3: Automatic retries for declared flakes
