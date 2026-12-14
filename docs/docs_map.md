@@ -8856,6 +8856,26 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: macOS detail pages
   - H2: Related
 
+## platforms/mobile-privacy-disclosures.md
+
+- Route: /platforms/mobile-privacy-disclosures
+- Headings:
+  - H2: Android distribution
+  - H2: HealthKit summaries
+  - H2: Official iOS push relay
+  - H2: Reconcile each disclosure
+
+## platforms/mobile-store-release-readiness.md
+
+- Route: /platforms/mobile-store-release-readiness
+- Headings:
+  - H2: Identify the candidate
+  - H2: Inspect the signed artifacts
+  - H3: iOS
+  - H3: Android
+  - H2: Verify runtime behavior
+  - H2: Hand off console and disclosure evidence
+
 ## platforms/omarchy.md
 
 - Route: /platforms/omarchy
