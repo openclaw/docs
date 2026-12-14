@@ -14863,6 +14863,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Qualify the workspace before review
   - H2: Reuse the base and fetch only needed history
   - H2: Keep the admitted workflow across commands
+  - H3: Restore missing tracked files after interrupted cleanup
   - H3: Salvage an unknown file in an interrupted review checkout
   - H3: Continue a correction with repaired workflow code
   - H3: Upgrade an incoming READY review
