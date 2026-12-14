@@ -5043,6 +5043,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/config-agents/models
 - Headings:
   - H2: agents.defaults.model
+  - H2: agents.defaults.modelProfile
   - H2: agents.defaults.modelSelectionScope
 
 ## gateway/config-agents/runtime-and-cli-backends.md
