@@ -12546,6 +12546,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Resource profile
   - H2: Settled agent lifecycle events
+  - H2: Exec approval waits
   - H2: Reply session initialization conflicts
   - H2: Module loading and host identity
   - H2: What each page covers
