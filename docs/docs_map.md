@@ -3251,6 +3251,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H1: openclaw uninstall
   - H2: Options
   - H2: Examples
+  - H2: Partial state cleanup
   - H2: Notes
   - H2: Related
 
