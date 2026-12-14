@@ -4443,6 +4443,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Available tools
   - H2: Creating an independent session
+  - H3: Let one agent start sessions as you
   - H2: Listing and reading sessions
   - H3: Reading recorded shell commands
   - H3: Reading file operations
