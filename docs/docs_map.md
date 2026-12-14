@@ -4351,6 +4351,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Goals
   - H2: Defaults
   - H2: Behavior
+  - H3: Shared request retries
   - H3: Model providers
   - H3: Managed Git operations
   - H3: Discord
