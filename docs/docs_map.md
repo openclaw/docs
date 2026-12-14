@@ -7856,6 +7856,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Recover a completed receipt with an older updater
   - H3: Unfinished publication and rollback
   - H3: Updating from 2026.9.2 across a schema bump
+  - H3: Check for updates in Settings
   - H3: From chat
   - H2: Inspect FreeBSD service discovery
   - H2: Stale update history
