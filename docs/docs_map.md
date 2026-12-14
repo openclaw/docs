@@ -6095,6 +6095,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Node host stats
   - H3: Node background alive event
   - H2: Broadcast event scoping
+  - H3: Legacy node chat streams
   - H3: Optional live tool output
 
 ## gateway/protocol/rpc-bootstrap-and-events.md
