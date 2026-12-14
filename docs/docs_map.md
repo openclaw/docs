@@ -7797,6 +7797,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/uninstall
 - Headings:
   - H2: Easy path (CLI still installed)
+  - H2: Workspace-only removal
   - H2: Manual service removal (CLI not installed)
   - H3: macOS (launchd)
   - H3: Linux (systemd user unit)
