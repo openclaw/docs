@@ -6614,10 +6614,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: macOS app
   - H3: iOS and Android companion apps
   - H2: Troubleshooting
+  - H3: Serve startup reports non-interactive sudo failed
+  - H3: The phone cannot resolve the Serve hostname
   - H3: The URL times out from other devices
   - H3: The certificate is not issued or the first request is slow
   - H3: The serve command is unavailable
   - H3: Tailscale identity headers are not accepted
+  - H3: Android says Connected (operator offline) although the browser works
   - H2: Related
 
 ## gateway/tailscale.md
