@@ -15877,7 +15877,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /releases/2026.12.1
 - Headings:
   - H1: OpenClaw v2026.12.1
-  - H2: Action needed for local inference scripts
   - H2: Highlights
   - H3: Faster multi-step tasks
   - H3: Faster chats as you connect more apps
