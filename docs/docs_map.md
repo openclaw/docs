@@ -2071,6 +2071,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H1: openclaw approvals
   - H2: Common commands
   - H2: Pending approvals
+  - H3: Disable new permanent approvals
   - H2: Standing grants
   - H2: Replace approvals from a file
   - H2: "Never prompt" / YOLO example
@@ -17549,6 +17550,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Policy knobs
   - H3: tools.exec.mode
   - H3: exec.security
+  - H3: Permanent exec grants (allowAlways)
   - H3: exec.ask
   - H3: askFallback
   - H3: tools.exec.strictInlineEval
