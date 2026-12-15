@@ -14393,6 +14393,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /reference/database-schemas/agent-schema-history
 - Headings:
   - H2: Agent schema history
+  - H3: Cold cleanup marks (same-version additive table)
   - H3: Agent schema 48
   - H3: Agent schema 46
   - H3: Agent schema 45
