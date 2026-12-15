@@ -12928,6 +12928,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: GPT-Live
   - H3: Per-call briefs and errands
   - H3: Hangup detection
+  - H3: Telnyx noise suppression
   - H3: Tool policy
   - H3: Agent voice context
   - H3: Realtime provider examples
