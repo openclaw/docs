@@ -2601,6 +2601,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/mcp/apps
 - Headings:
   - H2: MCP Apps
+  - H2: Connect a plugin App
   - H2: Plugin extensions
   - H2: Tool approvals
   - H2: Behavior and security boundaries
