@@ -3197,6 +3197,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Create with an agent
   - H2: Add through the setup helper
   - H2: Author locally
+  - H3: Optional scripts in public Templates
+  - H3: Bundled skills
   - H3: Welcome description and conversation starters
   - H2: Inspect and Add
   - H3: Add from the Control UI
