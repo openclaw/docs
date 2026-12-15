@@ -12613,6 +12613,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Plugin command runtime helpers
   - H2: Auth-profile resolution
+  - H2: Session visibility
   - H2: Session transcript hydration
   - H2: Awaited transcript mutations
   - H2: Native assistant persistence
