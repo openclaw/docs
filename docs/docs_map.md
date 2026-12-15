@@ -92,6 +92,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /automation/cron-jobs/delivery
 - Headings:
+  - H2: Check a report
   - H2: Delivery and output
   - H3: Default destinations
   - H3: Owner delivery and direct messages
@@ -3628,6 +3629,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/compaction
 - Headings:
+  - H2: Automatic summaries
   - H2: When compaction runs
   - H2: What the checkpoint holds
   - H2: Recovering older detail
@@ -3970,6 +3972,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/messages
 - Headings:
+  - H2: Find a missing reply
+  - H2: How messages reach your agent
   - H2: Inbound dedupe
   - H2: Inbound debouncing
   - H2: Sessions and devices
@@ -15927,6 +15931,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /releases/2026.12.12
 - Headings:
   - H1: OpenClaw v2026.12.12
+  - H2: Highlights
+  - H3: More reliable agent collaboration
+  - H3: Pick up where you left off
+  - H3: More dependable messaging and automations
   - H2: Installation and Onboarding
   - H2: Web UI
   - H2: Updates and Maintenance
@@ -18133,6 +18141,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/subagents
 - Headings:
+  - H2: Delegate a task
+  - H2: How sub-agents run
   - H2: Where each section moved
   - H2: Related
 
