@@ -16946,6 +16946,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Qoder CLI in native chat
   - H2: Google Antigravity in native chat
   - H3: Registry runtime fallback
+  - H2: Agent sessions in native chat
   - H2: Permissions for native chat runtimes
   - H2: OpenClaw tools in native chat
   - H2: Required config
