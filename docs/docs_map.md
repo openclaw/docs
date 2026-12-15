@@ -16948,6 +16948,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: OpenClaw tools in native chat
   - H2: Required config
   - H2: Repair existing bare-session histories
+  - H2: Closed session records
   - H2: Plugin setup for acpx backend
   - H3: acpx runtime startup check
   - H3: Automatic adapter download
