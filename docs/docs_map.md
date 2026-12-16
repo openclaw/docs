@@ -10113,6 +10113,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Generation overlap
   - H2: Top-level field reference
   - H2: Recommended prompts
+  - H2: Recipes
   - H2: Catalog categories
   - H2: JSON Schema requirements
   - H2: Retained state checks
