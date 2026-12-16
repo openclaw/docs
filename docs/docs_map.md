@@ -9136,6 +9136,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Mirroring
   - H3: Enroll a v2 publication
   - H2: Share a screenshot
+  - H3: Include a PDF on the same link
   - H2: Troubleshooting
   - H2: Related
 
