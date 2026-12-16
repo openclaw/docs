@@ -6039,6 +6039,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Main-thread stall attribution
   - H3: Worker request queues
   - H3: Agent run registry
+  - H3: Agent cleanup settlement
   - H3: Turn object retention
   - H3: Memory and process churn
   - H4: Heap headroom and a sustained-pressure alert
