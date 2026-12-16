@@ -4006,12 +4006,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Session stickiness (cache-friendly)
   - H3: OpenAI Codex subscription plus API-key backup
   - H2: Cooldowns
-  - H3: Rate-limit fallback stickiness
+  - H3: Session fallback stickiness
   - H2: Auth failure skip cache
   - H2: Billing disables
   - H2: Model fallback
   - H3: Candidate chain rules
   - H3: Which errors advance fallback
+  - H3: Safety refusal failover
   - H3: Misalignment precautions
   - H3: Cooldown skip vs check behavior
   - H2: Session overrides and live model switching
