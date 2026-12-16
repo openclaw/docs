@@ -14583,6 +14583,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Preflight an explicit agent copy
   - H2: Files from before PR workspace adoption
   - H2: Scheduled run parent receipts
+  - H2: Fork conversation scope
 
 ## reference/database-schemas/versioning.md
 
