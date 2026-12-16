@@ -12762,6 +12762,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /plugins/sdk-testing
 - Headings:
+  - H2: Memory provider contracts
   - H2: Test utilities
   - H3: Available exports
   - H3: Types
