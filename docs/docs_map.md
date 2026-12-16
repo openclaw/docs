@@ -8914,7 +8914,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: First launch
   - H2: Windows node mode
   - H2: Local MCP mode
-  - H2: Backup: Tauri desktop app
+  - H2: Tauri desktop app: Windows downloads paused
   - H3: First launch and local Gateway
   - H3: Desktop app troubleshooting
   - H2: Native Windows CLI and Gateway
