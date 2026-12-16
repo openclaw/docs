@@ -18829,6 +18829,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Animated cards and platform support
   - H3: Behind a login proxy
   - H2: Public session transcripts
+  - H3: Public session card appearance
   - H3: Revocation and older links
   - H3: Login-proxy deployment
   - H3: Reader capacity
