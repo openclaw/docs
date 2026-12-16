@@ -14440,11 +14440,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Creator namespace migration
   - H3: Participant identity migration
 
-## reference/database-schemas/code-change-rules.md
-
-- Route: /reference/database-schemas/code-change-rules
-- Headings: none
-
 ## reference/database-schemas/integrity-and-recovery.md
 
 - Route: /reference/database-schemas/integrity-and-recovery
@@ -14557,38 +14552,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: State schema 11
   - H3: State schema 9
 
-## reference/database-schemas/storage-changes.md
-
-- Route: /reference/database-schemas/storage-changes
-- Headings:
-  - H2: Agent JSON predicate columns
-  - H2: Session writer validation
-  - H2: Preparing for another database backend
-  - H3: Shared-state PostgreSQL schema generation
-  - H3: Local workspace manifest storage
-  - H3: PostgreSQL index ordering migrations
-  - H3: PostgreSQL engine
-  - H3: Keep operations at the owning store
-  - H3: Memory chunk path index retirement
-  - H3: Preserve the data and concurrency contracts
-  - H3: Keep engine-specific capabilities owned
-  - H2: Trajectory payload compression
-  - H2: Trajectory retention covering index
-  - H2: Talk voice-session lookup indexes
-  - H2: Session usage overview projection
-  - H2: Background exec notification obligations
-  - H2: Plugin session notice delivery owner
-  - H2: Memory index batch revisions
-  - H2: Active transcript event facts
-  - H2: Session member access levels
-  - H2: Participate child constraints within agent schema 44
-  - H2: Review checkpoint for material changes
-  - H2: Preflight a target release
-  - H3: Preflight an explicit agent copy
-  - H2: Files from before PR workspace adoption
-  - H2: Scheduled run parent receipts
-  - H2: Fork conversation scope
-
 ## reference/database-schemas/versioning.md
 
 - Route: /reference/database-schemas/versioning
@@ -14599,59 +14562,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Profile-owned skill library
   - H2: Declared migration backup scopes
   - H2: Durable session creation receipts
-
-## reference/database-schemas/worker-access-inventory.md
-
-- Route: /reference/database-schemas/worker-access-inventory
-- Headings:
-  - H2: Scope and interpretation
-  - H2: Profile priority and current cutover status
-  - H2: Next four independent lanes
-  - H2: Call sites by tier and owner
-  - H3: Largest live T1 owners
-  - H3: T1
-  - H3: T1-compat
-  - H3: T2
-  - H3: T3
-  - H3: W
-
-## reference/database-schemas/worker-access.md
-
-- Route: /reference/database-schemas/worker-access
-- Headings:
-  - H2: Rules for code changes
-  - H2: Choose the execution owner
-  - H2: Check once on load; trust the owner
-  - H2: Final authority without SQL
-  - H2: Session actor and memory indexing
-  - H2: Transactions and query shape
-  - H2: Worker ownership and caches
-  - H2: Session and ancillary worker operations
-  - H2: Live T1 and deprecated compatibility
-  - H2: Session target discovery
-  - H2: Config CLI ownership
-  - H3: Non-session bookkeeping
-  - H2: SDK session writer migration
-  - H2: Committed facts and completeness
-  - H3: Managed raw handle settlement and write-set coverage
-  - H3: Sandbox, worktree, and publication receipts
-  - H3: Durable cross-store source fences
-  - H3: GitHub publication and personal connection authority
-  - H3: Session authority projections
-  - H3: Session phase actor
-  - H3: Conversation and plugin-state receipt coverage
-  - H3: Current reads and receipt invalidation
-  - H3: Approval, placement, and workspace receipts
-  - H2: Retained final-authority guards
-  - H2: Keep one store owner
-  - H3: Incognito actor memory backend
-  - H4: Synchronous incognito access
-  - H3: Existing worker flows
-  - H2: Carry facts, publish after commit
-  - H2: Migrate a caller
-  - H3: Shared-state query consolidation
-  - H3: Transcript accessor API cutovers
-  - H3: Anchor read watermark facts
 
 ## reference/device-models.md
 

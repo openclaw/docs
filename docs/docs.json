@@ -1369,6 +1369,22 @@
     {
       "source": "/reference/test/runner-internals",
       "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/test/runner-internals.md"
+    },
+    {
+      "source": "/reference/database-schemas/code-change-rules",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/database-schemas/code-change-rules.md"
+    },
+    {
+      "source": "/reference/database-schemas/storage-changes",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/database-schemas/storage-changes.md"
+    },
+    {
+      "source": "/reference/database-schemas/worker-access",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/database-schemas/worker-access.md"
+    },
+    {
+      "source": "/reference/database-schemas/worker-access-inventory",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/database-schemas/worker-access-inventory.md"
     }
   ],
   "navigation": {
@@ -3267,7 +3283,6 @@
                       "reference/database-schemas/layout",
                       "reference/database-schemas/versioning",
                       "reference/database-schemas/personal-data",
-                      "reference/database-schemas/storage-changes",
                       "reference/database-schemas/agent-schema-history",
                       "reference/database-schemas/state-schema-history",
                       "reference/database-schemas/integrity-and-recovery"
@@ -5406,7 +5421,6 @@
                       "zh-CN/reference/database-schemas/layout",
                       "zh-CN/reference/database-schemas/versioning",
                       "zh-CN/reference/database-schemas/personal-data",
-                      "zh-CN/reference/database-schemas/storage-changes",
                       "zh-CN/reference/database-schemas/agent-schema-history",
                       "zh-CN/reference/database-schemas/state-schema-history",
                       "zh-CN/reference/database-schemas/integrity-and-recovery"
@@ -7545,7 +7559,6 @@
                       "zh-TW/reference/database-schemas/layout",
                       "zh-TW/reference/database-schemas/versioning",
                       "zh-TW/reference/database-schemas/personal-data",
-                      "zh-TW/reference/database-schemas/storage-changes",
                       "zh-TW/reference/database-schemas/agent-schema-history",
                       "zh-TW/reference/database-schemas/state-schema-history",
                       "zh-TW/reference/database-schemas/integrity-and-recovery"
@@ -9684,7 +9697,6 @@
                       "ja-JP/reference/database-schemas/layout",
                       "ja-JP/reference/database-schemas/versioning",
                       "ja-JP/reference/database-schemas/personal-data",
-                      "ja-JP/reference/database-schemas/storage-changes",
                       "ja-JP/reference/database-schemas/agent-schema-history",
                       "ja-JP/reference/database-schemas/state-schema-history",
                       "ja-JP/reference/database-schemas/integrity-and-recovery"
@@ -11823,7 +11835,6 @@
                       "es/reference/database-schemas/layout",
                       "es/reference/database-schemas/versioning",
                       "es/reference/database-schemas/personal-data",
-                      "es/reference/database-schemas/storage-changes",
                       "es/reference/database-schemas/agent-schema-history",
                       "es/reference/database-schemas/state-schema-history",
                       "es/reference/database-schemas/integrity-and-recovery"
@@ -13962,7 +13973,6 @@
                       "pt-BR/reference/database-schemas/layout",
                       "pt-BR/reference/database-schemas/versioning",
                       "pt-BR/reference/database-schemas/personal-data",
-                      "pt-BR/reference/database-schemas/storage-changes",
                       "pt-BR/reference/database-schemas/agent-schema-history",
                       "pt-BR/reference/database-schemas/state-schema-history",
                       "pt-BR/reference/database-schemas/integrity-and-recovery"
@@ -16101,7 +16111,6 @@
                       "ko/reference/database-schemas/layout",
                       "ko/reference/database-schemas/versioning",
                       "ko/reference/database-schemas/personal-data",
-                      "ko/reference/database-schemas/storage-changes",
                       "ko/reference/database-schemas/agent-schema-history",
                       "ko/reference/database-schemas/state-schema-history",
                       "ko/reference/database-schemas/integrity-and-recovery"
@@ -18240,7 +18249,6 @@
                       "de/reference/database-schemas/layout",
                       "de/reference/database-schemas/versioning",
                       "de/reference/database-schemas/personal-data",
-                      "de/reference/database-schemas/storage-changes",
                       "de/reference/database-schemas/agent-schema-history",
                       "de/reference/database-schemas/state-schema-history",
                       "de/reference/database-schemas/integrity-and-recovery"
@@ -20379,7 +20387,6 @@
                       "fr/reference/database-schemas/layout",
                       "fr/reference/database-schemas/versioning",
                       "fr/reference/database-schemas/personal-data",
-                      "fr/reference/database-schemas/storage-changes",
                       "fr/reference/database-schemas/agent-schema-history",
                       "fr/reference/database-schemas/state-schema-history",
                       "fr/reference/database-schemas/integrity-and-recovery"
@@ -22518,7 +22525,6 @@
                       "hi/reference/database-schemas/layout",
                       "hi/reference/database-schemas/versioning",
                       "hi/reference/database-schemas/personal-data",
-                      "hi/reference/database-schemas/storage-changes",
                       "hi/reference/database-schemas/agent-schema-history",
                       "hi/reference/database-schemas/state-schema-history",
                       "hi/reference/database-schemas/integrity-and-recovery"
@@ -24657,7 +24663,6 @@
                       "ar/reference/database-schemas/layout",
                       "ar/reference/database-schemas/versioning",
                       "ar/reference/database-schemas/personal-data",
-                      "ar/reference/database-schemas/storage-changes",
                       "ar/reference/database-schemas/agent-schema-history",
                       "ar/reference/database-schemas/state-schema-history",
                       "ar/reference/database-schemas/integrity-and-recovery"
@@ -26796,7 +26801,6 @@
                       "it/reference/database-schemas/layout",
                       "it/reference/database-schemas/versioning",
                       "it/reference/database-schemas/personal-data",
-                      "it/reference/database-schemas/storage-changes",
                       "it/reference/database-schemas/agent-schema-history",
                       "it/reference/database-schemas/state-schema-history",
                       "it/reference/database-schemas/integrity-and-recovery"
@@ -28935,7 +28939,6 @@
                       "vi/reference/database-schemas/layout",
                       "vi/reference/database-schemas/versioning",
                       "vi/reference/database-schemas/personal-data",
-                      "vi/reference/database-schemas/storage-changes",
                       "vi/reference/database-schemas/agent-schema-history",
                       "vi/reference/database-schemas/state-schema-history",
                       "vi/reference/database-schemas/integrity-and-recovery"
@@ -31074,7 +31077,6 @@
                       "nl/reference/database-schemas/layout",
                       "nl/reference/database-schemas/versioning",
                       "nl/reference/database-schemas/personal-data",
-                      "nl/reference/database-schemas/storage-changes",
                       "nl/reference/database-schemas/agent-schema-history",
                       "nl/reference/database-schemas/state-schema-history",
                       "nl/reference/database-schemas/integrity-and-recovery"
@@ -33213,7 +33215,6 @@
                       "fa/reference/database-schemas/layout",
                       "fa/reference/database-schemas/versioning",
                       "fa/reference/database-schemas/personal-data",
-                      "fa/reference/database-schemas/storage-changes",
                       "fa/reference/database-schemas/agent-schema-history",
                       "fa/reference/database-schemas/state-schema-history",
                       "fa/reference/database-schemas/integrity-and-recovery"
@@ -35352,7 +35353,6 @@
                       "tr/reference/database-schemas/layout",
                       "tr/reference/database-schemas/versioning",
                       "tr/reference/database-schemas/personal-data",
-                      "tr/reference/database-schemas/storage-changes",
                       "tr/reference/database-schemas/agent-schema-history",
                       "tr/reference/database-schemas/state-schema-history",
                       "tr/reference/database-schemas/integrity-and-recovery"
@@ -37491,7 +37491,6 @@
                       "uk/reference/database-schemas/layout",
                       "uk/reference/database-schemas/versioning",
                       "uk/reference/database-schemas/personal-data",
-                      "uk/reference/database-schemas/storage-changes",
                       "uk/reference/database-schemas/agent-schema-history",
                       "uk/reference/database-schemas/state-schema-history",
                       "uk/reference/database-schemas/integrity-and-recovery"
@@ -39630,7 +39629,6 @@
                       "id/reference/database-schemas/layout",
                       "id/reference/database-schemas/versioning",
                       "id/reference/database-schemas/personal-data",
-                      "id/reference/database-schemas/storage-changes",
                       "id/reference/database-schemas/agent-schema-history",
                       "id/reference/database-schemas/state-schema-history",
                       "id/reference/database-schemas/integrity-and-recovery"
@@ -41769,7 +41767,6 @@
                       "pl/reference/database-schemas/layout",
                       "pl/reference/database-schemas/versioning",
                       "pl/reference/database-schemas/personal-data",
-                      "pl/reference/database-schemas/storage-changes",
                       "pl/reference/database-schemas/agent-schema-history",
                       "pl/reference/database-schemas/state-schema-history",
                       "pl/reference/database-schemas/integrity-and-recovery"
@@ -43908,7 +43905,6 @@
                       "th/reference/database-schemas/layout",
                       "th/reference/database-schemas/versioning",
                       "th/reference/database-schemas/personal-data",
-                      "th/reference/database-schemas/storage-changes",
                       "th/reference/database-schemas/agent-schema-history",
                       "th/reference/database-schemas/state-schema-history",
                       "th/reference/database-schemas/integrity-and-recovery"
@@ -46047,7 +46043,6 @@
                       "ru/reference/database-schemas/layout",
                       "ru/reference/database-schemas/versioning",
                       "ru/reference/database-schemas/personal-data",
-                      "ru/reference/database-schemas/storage-changes",
                       "ru/reference/database-schemas/agent-schema-history",
                       "ru/reference/database-schemas/state-schema-history",
                       "ru/reference/database-schemas/integrity-and-recovery"
@@ -48186,7 +48181,6 @@
                       "sv/reference/database-schemas/layout",
                       "sv/reference/database-schemas/versioning",
                       "sv/reference/database-schemas/personal-data",
-                      "sv/reference/database-schemas/storage-changes",
                       "sv/reference/database-schemas/agent-schema-history",
                       "sv/reference/database-schemas/state-schema-history",
                       "sv/reference/database-schemas/integrity-and-recovery"
