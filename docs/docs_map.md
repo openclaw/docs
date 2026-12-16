@@ -128,6 +128,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Managing jobs
   - H3: Conversational management
   - H3: CLI management
+  - H3: Automation reviews
   - H2: Configuration
 
 ## automation/cron-jobs/payloads.md
