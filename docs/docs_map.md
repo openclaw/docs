@@ -14302,7 +14302,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Session start (required)
   - H2: Soul (required)
   - H2: Shared spaces (recommended)
-  - H2: Memory system (recommended)
   - H2: Tools
   - H3: Local notes
   - H2: Backup tip (recommended)
@@ -15067,7 +15066,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Backup tip (recommended)
   - H2: Care defaults
   - H2: Existing solutions preflight
-  - H2: Daily memory (recommended)
   - H2: Automations (optional)
   - H2: Tools
   - H2: Customize
