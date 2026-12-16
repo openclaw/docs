@@ -5332,6 +5332,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: tools.agentToAgent
   - H3: Per-agent send-only access
+  - H3: Requests from a narrower session
   - H2: tools.sessions
   - H2: `tools.sessions_spawn`
   - H2: agents.defaults.subagents
