@@ -3297,6 +3297,7 @@
                     "pages": [
                       "reference/scripts/pr-preparation",
                       "reference/scripts/pr-tooling",
+                      "reference/scripts/pr-orphan-refs",
                       "reference/scripts/remote-gates",
                       "reference/scripts/github-transport",
                       "reference/scripts/prior-ci",
@@ -5435,6 +5436,7 @@
                     "pages": [
                       "zh-CN/reference/scripts/pr-preparation",
                       "zh-CN/reference/scripts/pr-tooling",
+                      "zh-CN/reference/scripts/pr-orphan-refs",
                       "zh-CN/reference/scripts/remote-gates",
                       "zh-CN/reference/scripts/github-transport",
                       "zh-CN/reference/scripts/prior-ci",
@@ -7573,6 +7575,7 @@
                     "pages": [
                       "zh-TW/reference/scripts/pr-preparation",
                       "zh-TW/reference/scripts/pr-tooling",
+                      "zh-TW/reference/scripts/pr-orphan-refs",
                       "zh-TW/reference/scripts/remote-gates",
                       "zh-TW/reference/scripts/github-transport",
                       "zh-TW/reference/scripts/prior-ci",
@@ -9711,6 +9714,7 @@
                     "pages": [
                       "ja-JP/reference/scripts/pr-preparation",
                       "ja-JP/reference/scripts/pr-tooling",
+                      "ja-JP/reference/scripts/pr-orphan-refs",
                       "ja-JP/reference/scripts/remote-gates",
                       "ja-JP/reference/scripts/github-transport",
                       "ja-JP/reference/scripts/prior-ci",
@@ -11849,6 +11853,7 @@
                     "pages": [
                       "es/reference/scripts/pr-preparation",
                       "es/reference/scripts/pr-tooling",
+                      "es/reference/scripts/pr-orphan-refs",
                       "es/reference/scripts/remote-gates",
                       "es/reference/scripts/github-transport",
                       "es/reference/scripts/prior-ci",
@@ -13987,6 +13992,7 @@
                     "pages": [
                       "pt-BR/reference/scripts/pr-preparation",
                       "pt-BR/reference/scripts/pr-tooling",
+                      "pt-BR/reference/scripts/pr-orphan-refs",
                       "pt-BR/reference/scripts/remote-gates",
                       "pt-BR/reference/scripts/github-transport",
                       "pt-BR/reference/scripts/prior-ci",
@@ -16125,6 +16131,7 @@
                     "pages": [
                       "ko/reference/scripts/pr-preparation",
                       "ko/reference/scripts/pr-tooling",
+                      "ko/reference/scripts/pr-orphan-refs",
                       "ko/reference/scripts/remote-gates",
                       "ko/reference/scripts/github-transport",
                       "ko/reference/scripts/prior-ci",
@@ -18263,6 +18270,7 @@
                     "pages": [
                       "de/reference/scripts/pr-preparation",
                       "de/reference/scripts/pr-tooling",
+                      "de/reference/scripts/pr-orphan-refs",
                       "de/reference/scripts/remote-gates",
                       "de/reference/scripts/github-transport",
                       "de/reference/scripts/prior-ci",
@@ -20401,6 +20409,7 @@
                     "pages": [
                       "fr/reference/scripts/pr-preparation",
                       "fr/reference/scripts/pr-tooling",
+                      "fr/reference/scripts/pr-orphan-refs",
                       "fr/reference/scripts/remote-gates",
                       "fr/reference/scripts/github-transport",
                       "fr/reference/scripts/prior-ci",
@@ -22539,6 +22548,7 @@
                     "pages": [
                       "hi/reference/scripts/pr-preparation",
                       "hi/reference/scripts/pr-tooling",
+                      "hi/reference/scripts/pr-orphan-refs",
                       "hi/reference/scripts/remote-gates",
                       "hi/reference/scripts/github-transport",
                       "hi/reference/scripts/prior-ci",
@@ -24677,6 +24687,7 @@
                     "pages": [
                       "ar/reference/scripts/pr-preparation",
                       "ar/reference/scripts/pr-tooling",
+                      "ar/reference/scripts/pr-orphan-refs",
                       "ar/reference/scripts/remote-gates",
                       "ar/reference/scripts/github-transport",
                       "ar/reference/scripts/prior-ci",
@@ -26815,6 +26826,7 @@
                     "pages": [
                       "it/reference/scripts/pr-preparation",
                       "it/reference/scripts/pr-tooling",
+                      "it/reference/scripts/pr-orphan-refs",
                       "it/reference/scripts/remote-gates",
                       "it/reference/scripts/github-transport",
                       "it/reference/scripts/prior-ci",
@@ -28953,6 +28965,7 @@
                     "pages": [
                       "vi/reference/scripts/pr-preparation",
                       "vi/reference/scripts/pr-tooling",
+                      "vi/reference/scripts/pr-orphan-refs",
                       "vi/reference/scripts/remote-gates",
                       "vi/reference/scripts/github-transport",
                       "vi/reference/scripts/prior-ci",
@@ -31091,6 +31104,7 @@
                     "pages": [
                       "nl/reference/scripts/pr-preparation",
                       "nl/reference/scripts/pr-tooling",
+                      "nl/reference/scripts/pr-orphan-refs",
                       "nl/reference/scripts/remote-gates",
                       "nl/reference/scripts/github-transport",
                       "nl/reference/scripts/prior-ci",
@@ -33229,6 +33243,7 @@
                     "pages": [
                       "fa/reference/scripts/pr-preparation",
                       "fa/reference/scripts/pr-tooling",
+                      "fa/reference/scripts/pr-orphan-refs",
                       "fa/reference/scripts/remote-gates",
                       "fa/reference/scripts/github-transport",
                       "fa/reference/scripts/prior-ci",
@@ -35367,6 +35382,7 @@
                     "pages": [
                       "tr/reference/scripts/pr-preparation",
                       "tr/reference/scripts/pr-tooling",
+                      "tr/reference/scripts/pr-orphan-refs",
                       "tr/reference/scripts/remote-gates",
                       "tr/reference/scripts/github-transport",
                       "tr/reference/scripts/prior-ci",
@@ -37505,6 +37521,7 @@
                     "pages": [
                       "uk/reference/scripts/pr-preparation",
                       "uk/reference/scripts/pr-tooling",
+                      "uk/reference/scripts/pr-orphan-refs",
                       "uk/reference/scripts/remote-gates",
                       "uk/reference/scripts/github-transport",
                       "uk/reference/scripts/prior-ci",
@@ -39643,6 +39660,7 @@
                     "pages": [
                       "id/reference/scripts/pr-preparation",
                       "id/reference/scripts/pr-tooling",
+                      "id/reference/scripts/pr-orphan-refs",
                       "id/reference/scripts/remote-gates",
                       "id/reference/scripts/github-transport",
                       "id/reference/scripts/prior-ci",
@@ -41781,6 +41799,7 @@
                     "pages": [
                       "pl/reference/scripts/pr-preparation",
                       "pl/reference/scripts/pr-tooling",
+                      "pl/reference/scripts/pr-orphan-refs",
                       "pl/reference/scripts/remote-gates",
                       "pl/reference/scripts/github-transport",
                       "pl/reference/scripts/prior-ci",
@@ -43919,6 +43938,7 @@
                     "pages": [
                       "th/reference/scripts/pr-preparation",
                       "th/reference/scripts/pr-tooling",
+                      "th/reference/scripts/pr-orphan-refs",
                       "th/reference/scripts/remote-gates",
                       "th/reference/scripts/github-transport",
                       "th/reference/scripts/prior-ci",
@@ -46057,6 +46077,7 @@
                     "pages": [
                       "ru/reference/scripts/pr-preparation",
                       "ru/reference/scripts/pr-tooling",
+                      "ru/reference/scripts/pr-orphan-refs",
                       "ru/reference/scripts/remote-gates",
                       "ru/reference/scripts/github-transport",
                       "ru/reference/scripts/prior-ci",
@@ -48195,6 +48216,7 @@
                     "pages": [
                       "sv/reference/scripts/pr-preparation",
                       "sv/reference/scripts/pr-tooling",
+                      "sv/reference/scripts/pr-orphan-refs",
                       "sv/reference/scripts/remote-gates",
                       "sv/reference/scripts/github-transport",
                       "sv/reference/scripts/prior-ci",

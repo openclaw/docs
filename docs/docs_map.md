@@ -14890,6 +14890,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Delayed completion
   - H2: Explicit resource retention
 
+## reference/scripts/pr-orphan-refs.md
+
+- Route: /reference/scripts/pr-orphan-refs
+- Headings:
+  - H1: Recover orphaned PR refs
+
 ## reference/scripts/pr-preparation.md
 
 - Route: /reference/scripts/pr-preparation
