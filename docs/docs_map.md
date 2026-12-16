@@ -10141,6 +10141,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/manifest/config-and-secrets
 - Headings:
   - H2: configContracts reference
+  - H3: argvPaths entries
   - H3: dangerousFlags entries
   - H3: secretInputs paths
   - H2: secretProviderIntegrations reference
