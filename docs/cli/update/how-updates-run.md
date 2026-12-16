@@ -124,7 +124,9 @@ A package install's managed service that still starts the old package is staged
 onto the release launcher without starting or restarting the Gateway. Linux reloads
 systemd's unit metadata without restarting the unit; macOS reloads the staged plist
 on the next OpenClaw restart or login; Windows runs the updated task script on its
-next start. If staging fails, update history records the service-definition refresh
+next start. On Linux, if the main user unit has a description or directives OpenClaw does
+not manage, staging changes only `ExecStart` and keeps every other setting; the update
+warning lists them, including any directive it does not recognize. If staging fails, update history records the service-definition refresh
 as owed. A package service that keeps the old package's `openclaw.mjs` (a system-level
 unit, or one that was not staged) starts the release launcher through the package's
 `.openclaw-launcher` marker. The Gateway, `openclaw gateway status` and Doctor treat it
@@ -1871,6 +1873,15 @@ attempt tries to remove only its own staging prefix; leftover cleanup does not
 reclaim these stages. If an interrupted update leaves one behind, confirm that
 no updater is still using it before removing that exact directory. This separation
 does not make simultaneous package swaps safe.
+
+When the updater builds a separate release, it runs an interrupted npm download
+once more. If npm stops with `ECONNRESET`, `EIDLETIMEOUT` or `read ETIMEDOUT`, the
+updater clears the partial install and runs the same npm command for the same
+version, within the original update deadline. npm reuses the downloads it already
+finished. Other npm failures, such as a missing package or a failed integrity check,
+are not repeated. This covers the OpenClaw package from the npm registry and the
+dependencies npm installs, not a package given by URL or dependencies installed by
+Bun. The current version keeps running throughout.
 
 ### Replacing the package directory
 
