@@ -1385,6 +1385,38 @@
     {
       "source": "/reference/database-schemas/worker-access-inventory",
       "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/database-schemas/worker-access-inventory.md"
+    },
+    {
+      "source": "/reference/scripts/github-transport",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/github-transport.md"
+    },
+    {
+      "source": "/reference/scripts/merge-admission",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/merge-admission.md"
+    },
+    {
+      "source": "/reference/scripts/merge-recovery",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/merge-recovery.md"
+    },
+    {
+      "source": "/reference/scripts/pr-preparation",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/pr-preparation.md"
+    },
+    {
+      "source": "/reference/scripts/pr-tooling",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/pr-tooling.md"
+    },
+    {
+      "source": "/reference/scripts/prior-ci",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/prior-ci.md"
+    },
+    {
+      "source": "/reference/scripts/remote-gates",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/remote-gates.md"
+    },
+    {
+      "source": "/reference/scripts/pr-orphan-refs",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/pr-orphan-refs.md"
     }
   ],
   "navigation": {
@@ -3309,16 +3341,7 @@
                   "reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "reference/scripts/pr-preparation",
-                      "reference/scripts/pr-tooling",
-                      "reference/scripts/pr-orphan-refs",
-                      "reference/scripts/remote-gates",
-                      "reference/scripts/github-transport",
-                      "reference/scripts/prior-ci",
-                      "reference/scripts/merge-admission",
-                      "reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -5447,16 +5470,7 @@
                   "zh-CN/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "zh-CN/reference/scripts/pr-preparation",
-                      "zh-CN/reference/scripts/pr-tooling",
-                      "zh-CN/reference/scripts/pr-orphan-refs",
-                      "zh-CN/reference/scripts/remote-gates",
-                      "zh-CN/reference/scripts/github-transport",
-                      "zh-CN/reference/scripts/prior-ci",
-                      "zh-CN/reference/scripts/merge-admission",
-                      "zh-CN/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -7584,17 +7598,8 @@
                   "zh-TW/reference/credits",
                   "zh-TW/reference/pull-request-review-flow",
                   {
-                    "group": "維護者指令碼",
-                    "pages": [
-                      "zh-TW/reference/scripts/pr-preparation",
-                      "zh-TW/reference/scripts/pr-tooling",
-                      "zh-TW/reference/scripts/pr-orphan-refs",
-                      "zh-TW/reference/scripts/remote-gates",
-                      "zh-TW/reference/scripts/github-transport",
-                      "zh-TW/reference/scripts/prior-ci",
-                      "zh-TW/reference/scripts/merge-admission",
-                      "zh-TW/reference/scripts/merge-recovery"
-                    ]
+                    "group": "Maintainer scripts",
+                    "pages": []
                   }
                 ]
               }
@@ -9723,16 +9728,7 @@
                   "ja-JP/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "ja-JP/reference/scripts/pr-preparation",
-                      "ja-JP/reference/scripts/pr-tooling",
-                      "ja-JP/reference/scripts/pr-orphan-refs",
-                      "ja-JP/reference/scripts/remote-gates",
-                      "ja-JP/reference/scripts/github-transport",
-                      "ja-JP/reference/scripts/prior-ci",
-                      "ja-JP/reference/scripts/merge-admission",
-                      "ja-JP/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -11861,16 +11857,7 @@
                   "es/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "es/reference/scripts/pr-preparation",
-                      "es/reference/scripts/pr-tooling",
-                      "es/reference/scripts/pr-orphan-refs",
-                      "es/reference/scripts/remote-gates",
-                      "es/reference/scripts/github-transport",
-                      "es/reference/scripts/prior-ci",
-                      "es/reference/scripts/merge-admission",
-                      "es/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -13999,16 +13986,7 @@
                   "pt-BR/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "pt-BR/reference/scripts/pr-preparation",
-                      "pt-BR/reference/scripts/pr-tooling",
-                      "pt-BR/reference/scripts/pr-orphan-refs",
-                      "pt-BR/reference/scripts/remote-gates",
-                      "pt-BR/reference/scripts/github-transport",
-                      "pt-BR/reference/scripts/prior-ci",
-                      "pt-BR/reference/scripts/merge-admission",
-                      "pt-BR/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -16137,16 +16115,7 @@
                   "ko/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "ko/reference/scripts/pr-preparation",
-                      "ko/reference/scripts/pr-tooling",
-                      "ko/reference/scripts/pr-orphan-refs",
-                      "ko/reference/scripts/remote-gates",
-                      "ko/reference/scripts/github-transport",
-                      "ko/reference/scripts/prior-ci",
-                      "ko/reference/scripts/merge-admission",
-                      "ko/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -18275,16 +18244,7 @@
                   "de/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "de/reference/scripts/pr-preparation",
-                      "de/reference/scripts/pr-tooling",
-                      "de/reference/scripts/pr-orphan-refs",
-                      "de/reference/scripts/remote-gates",
-                      "de/reference/scripts/github-transport",
-                      "de/reference/scripts/prior-ci",
-                      "de/reference/scripts/merge-admission",
-                      "de/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -20413,16 +20373,7 @@
                   "fr/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "fr/reference/scripts/pr-preparation",
-                      "fr/reference/scripts/pr-tooling",
-                      "fr/reference/scripts/pr-orphan-refs",
-                      "fr/reference/scripts/remote-gates",
-                      "fr/reference/scripts/github-transport",
-                      "fr/reference/scripts/prior-ci",
-                      "fr/reference/scripts/merge-admission",
-                      "fr/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -22551,16 +22502,7 @@
                   "hi/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "hi/reference/scripts/pr-preparation",
-                      "hi/reference/scripts/pr-tooling",
-                      "hi/reference/scripts/pr-orphan-refs",
-                      "hi/reference/scripts/remote-gates",
-                      "hi/reference/scripts/github-transport",
-                      "hi/reference/scripts/prior-ci",
-                      "hi/reference/scripts/merge-admission",
-                      "hi/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -24689,16 +24631,7 @@
                   "ar/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "ar/reference/scripts/pr-preparation",
-                      "ar/reference/scripts/pr-tooling",
-                      "ar/reference/scripts/pr-orphan-refs",
-                      "ar/reference/scripts/remote-gates",
-                      "ar/reference/scripts/github-transport",
-                      "ar/reference/scripts/prior-ci",
-                      "ar/reference/scripts/merge-admission",
-                      "ar/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -26827,16 +26760,7 @@
                   "it/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "it/reference/scripts/pr-preparation",
-                      "it/reference/scripts/pr-tooling",
-                      "it/reference/scripts/pr-orphan-refs",
-                      "it/reference/scripts/remote-gates",
-                      "it/reference/scripts/github-transport",
-                      "it/reference/scripts/prior-ci",
-                      "it/reference/scripts/merge-admission",
-                      "it/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -28965,16 +28889,7 @@
                   "vi/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "vi/reference/scripts/pr-preparation",
-                      "vi/reference/scripts/pr-tooling",
-                      "vi/reference/scripts/pr-orphan-refs",
-                      "vi/reference/scripts/remote-gates",
-                      "vi/reference/scripts/github-transport",
-                      "vi/reference/scripts/prior-ci",
-                      "vi/reference/scripts/merge-admission",
-                      "vi/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -31103,16 +31018,7 @@
                   "nl/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "nl/reference/scripts/pr-preparation",
-                      "nl/reference/scripts/pr-tooling",
-                      "nl/reference/scripts/pr-orphan-refs",
-                      "nl/reference/scripts/remote-gates",
-                      "nl/reference/scripts/github-transport",
-                      "nl/reference/scripts/prior-ci",
-                      "nl/reference/scripts/merge-admission",
-                      "nl/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -33241,16 +33147,7 @@
                   "fa/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "fa/reference/scripts/pr-preparation",
-                      "fa/reference/scripts/pr-tooling",
-                      "fa/reference/scripts/pr-orphan-refs",
-                      "fa/reference/scripts/remote-gates",
-                      "fa/reference/scripts/github-transport",
-                      "fa/reference/scripts/prior-ci",
-                      "fa/reference/scripts/merge-admission",
-                      "fa/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -35378,17 +35275,8 @@
                   "tr/reference/credits",
                   "tr/reference/pull-request-review-flow",
                   {
-                    "group": "Proje bakım betikleri",
-                    "pages": [
-                      "tr/reference/scripts/pr-preparation",
-                      "tr/reference/scripts/pr-tooling",
-                      "tr/reference/scripts/pr-orphan-refs",
-                      "tr/reference/scripts/remote-gates",
-                      "tr/reference/scripts/github-transport",
-                      "tr/reference/scripts/prior-ci",
-                      "tr/reference/scripts/merge-admission",
-                      "tr/reference/scripts/merge-recovery"
-                    ]
+                    "group": "Maintainer scripts",
+                    "pages": []
                   }
                 ]
               }
@@ -37517,16 +37405,7 @@
                   "uk/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "uk/reference/scripts/pr-preparation",
-                      "uk/reference/scripts/pr-tooling",
-                      "uk/reference/scripts/pr-orphan-refs",
-                      "uk/reference/scripts/remote-gates",
-                      "uk/reference/scripts/github-transport",
-                      "uk/reference/scripts/prior-ci",
-                      "uk/reference/scripts/merge-admission",
-                      "uk/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -39655,16 +39534,7 @@
                   "id/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "id/reference/scripts/pr-preparation",
-                      "id/reference/scripts/pr-tooling",
-                      "id/reference/scripts/pr-orphan-refs",
-                      "id/reference/scripts/remote-gates",
-                      "id/reference/scripts/github-transport",
-                      "id/reference/scripts/prior-ci",
-                      "id/reference/scripts/merge-admission",
-                      "id/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -41793,16 +41663,7 @@
                   "pl/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "pl/reference/scripts/pr-preparation",
-                      "pl/reference/scripts/pr-tooling",
-                      "pl/reference/scripts/pr-orphan-refs",
-                      "pl/reference/scripts/remote-gates",
-                      "pl/reference/scripts/github-transport",
-                      "pl/reference/scripts/prior-ci",
-                      "pl/reference/scripts/merge-admission",
-                      "pl/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -43931,16 +43792,7 @@
                   "th/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "th/reference/scripts/pr-preparation",
-                      "th/reference/scripts/pr-tooling",
-                      "th/reference/scripts/pr-orphan-refs",
-                      "th/reference/scripts/remote-gates",
-                      "th/reference/scripts/github-transport",
-                      "th/reference/scripts/prior-ci",
-                      "th/reference/scripts/merge-admission",
-                      "th/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -46069,16 +45921,7 @@
                   "ru/reference/pull-request-review-flow",
                   {
                     "group": "Maintainer scripts",
-                    "pages": [
-                      "ru/reference/scripts/pr-preparation",
-                      "ru/reference/scripts/pr-tooling",
-                      "ru/reference/scripts/pr-orphan-refs",
-                      "ru/reference/scripts/remote-gates",
-                      "ru/reference/scripts/github-transport",
-                      "ru/reference/scripts/prior-ci",
-                      "ru/reference/scripts/merge-admission",
-                      "ru/reference/scripts/merge-recovery"
-                    ]
+                    "pages": []
                   }
                 ]
               }
@@ -48206,17 +48049,8 @@
                   "sv/reference/credits",
                   "sv/reference/pull-request-review-flow",
                   {
-                    "group": "Underhållsskript",
-                    "pages": [
-                      "sv/reference/scripts/pr-preparation",
-                      "sv/reference/scripts/pr-tooling",
-                      "sv/reference/scripts/pr-orphan-refs",
-                      "sv/reference/scripts/remote-gates",
-                      "sv/reference/scripts/github-transport",
-                      "sv/reference/scripts/prior-ci",
-                      "sv/reference/scripts/merge-admission",
-                      "sv/reference/scripts/merge-recovery"
-                    ]
+                    "group": "Maintainer scripts",
+                    "pages": []
                   }
                 ]
               }
