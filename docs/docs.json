@@ -1417,6 +1417,82 @@
     {
       "source": "/reference/scripts/pr-orphan-refs",
       "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/scripts/pr-orphan-refs.md"
+    },
+    {
+      "source": "/help/testing",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing.md"
+    },
+    {
+      "source": "/help/testing-live",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live.md"
+    },
+    {
+      "source": "/help/testing-live/acp-and-codex",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live/acp-and-codex.md"
+    },
+    {
+      "source": "/help/testing-live/cli-backends",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live/cli-backends.md"
+    },
+    {
+      "source": "/help/testing-live/long-context-and-matrix",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live/long-context-and-matrix.md"
+    },
+    {
+      "source": "/help/testing-live/media-providers",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live/media-providers.md"
+    },
+    {
+      "source": "/help/testing-live/model-smoke",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live/model-smoke.md"
+    },
+    {
+      "source": "/help/testing-live/quick-smokes",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-live/quick-smokes.md"
+    },
+    {
+      "source": "/help/testing-updates-plugins",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing-updates-plugins.md"
+    },
+    {
+      "source": "/help/testing/boundary-scenarios",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/boundary-scenarios.md"
+    },
+    {
+      "source": "/help/testing/contracts",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/contracts.md"
+    },
+    {
+      "source": "/help/testing/control-ui-load",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/control-ui-load.md"
+    },
+    {
+      "source": "/help/testing/docker",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/docker.md"
+    },
+    {
+      "source": "/help/testing/fixtures",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/fixtures.md"
+    },
+    {
+      "source": "/help/testing/live-workflows",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/live-workflows.md"
+    },
+    {
+      "source": "/help/testing/qa-runners",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/qa-runners.md"
+    },
+    {
+      "source": "/help/testing/released-app-compatibility",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/released-app-compatibility.md"
+    },
+    {
+      "source": "/help/testing/suites",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/suites.md"
+    },
+    {
+      "source": "/help/testing/writing-tests",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/help/testing/writing-tests.md"
     }
   ],
   "navigation": {
@@ -3338,11 +3414,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "reference/credits",
-                  "reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -3491,31 +3563,6 @@
                     ]
                   },
                   "concepts/personal-agent-benchmark-pack",
-                  "help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "help/testing/suites",
-                      "help/testing/live-workflows",
-                      "help/testing/docker",
-                      "help/testing/qa-runners",
-                      "help/testing/contracts",
-                      "help/testing/writing-tests"
-                    ]
-                  },
-                  "help/testing-updates-plugins",
-                  "help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "help/testing-live/quick-smokes",
-                      "help/testing-live/model-smoke",
-                      "help/testing-live/cli-backends",
-                      "help/testing-live/acp-and-codex",
-                      "help/testing-live/long-context-and-matrix",
-                      "help/testing-live/media-providers"
-                    ]
-                  },
                   "concepts/mantis",
                   "concepts/mantis-slack-desktop-runbook"
                 ]
@@ -5467,11 +5514,7 @@
                 "group": "项目",
                 "pages": [
                   "zh-CN/reference/credits",
-                  "zh-CN/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "zh-CN/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -5620,31 +5663,6 @@
                     ]
                   },
                   "zh-CN/concepts/personal-agent-benchmark-pack",
-                  "zh-CN/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "zh-CN/help/testing/suites",
-                      "zh-CN/help/testing/live-workflows",
-                      "zh-CN/help/testing/docker",
-                      "zh-CN/help/testing/qa-runners",
-                      "zh-CN/help/testing/contracts",
-                      "zh-CN/help/testing/writing-tests"
-                    ]
-                  },
-                  "zh-CN/help/testing-updates-plugins",
-                  "zh-CN/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "zh-CN/help/testing-live/quick-smokes",
-                      "zh-CN/help/testing-live/model-smoke",
-                      "zh-CN/help/testing-live/cli-backends",
-                      "zh-CN/help/testing-live/acp-and-codex",
-                      "zh-CN/help/testing-live/long-context-and-matrix",
-                      "zh-CN/help/testing-live/media-providers"
-                    ]
-                  },
                   "zh-CN/concepts/mantis",
                   "zh-CN/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -7596,11 +7614,7 @@
                 "group": "專案與貢獻",
                 "pages": [
                   "zh-TW/reference/credits",
-                  "zh-TW/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "zh-TW/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -7749,31 +7763,6 @@
                     ]
                   },
                   "zh-TW/concepts/personal-agent-benchmark-pack",
-                  "zh-TW/help/testing",
-                  {
-                    "group": "測試指南",
-                    "pages": [
-                      "zh-TW/help/testing/suites",
-                      "zh-TW/help/testing/live-workflows",
-                      "zh-TW/help/testing/docker",
-                      "zh-TW/help/testing/qa-runners",
-                      "zh-TW/help/testing/contracts",
-                      "zh-TW/help/testing/writing-tests"
-                    ]
-                  },
-                  "zh-TW/help/testing-updates-plugins",
-                  "zh-TW/help/testing-live",
-                  {
-                    "group": "即時測試指南",
-                    "pages": [
-                      "zh-TW/help/testing-live/quick-smokes",
-                      "zh-TW/help/testing-live/model-smoke",
-                      "zh-TW/help/testing-live/cli-backends",
-                      "zh-TW/help/testing-live/acp-and-codex",
-                      "zh-TW/help/testing-live/long-context-and-matrix",
-                      "zh-TW/help/testing-live/media-providers"
-                    ]
-                  },
                   "zh-TW/concepts/mantis",
                   "zh-TW/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -9725,11 +9714,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "ja-JP/reference/credits",
-                  "ja-JP/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "ja-JP/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -9878,31 +9863,6 @@
                     ]
                   },
                   "ja-JP/concepts/personal-agent-benchmark-pack",
-                  "ja-JP/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "ja-JP/help/testing/suites",
-                      "ja-JP/help/testing/live-workflows",
-                      "ja-JP/help/testing/docker",
-                      "ja-JP/help/testing/qa-runners",
-                      "ja-JP/help/testing/contracts",
-                      "ja-JP/help/testing/writing-tests"
-                    ]
-                  },
-                  "ja-JP/help/testing-updates-plugins",
-                  "ja-JP/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "ja-JP/help/testing-live/quick-smokes",
-                      "ja-JP/help/testing-live/model-smoke",
-                      "ja-JP/help/testing-live/cli-backends",
-                      "ja-JP/help/testing-live/acp-and-codex",
-                      "ja-JP/help/testing-live/long-context-and-matrix",
-                      "ja-JP/help/testing-live/media-providers"
-                    ]
-                  },
                   "ja-JP/concepts/mantis",
                   "ja-JP/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -11854,11 +11814,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "es/reference/credits",
-                  "es/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "es/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -12007,31 +11963,6 @@
                     ]
                   },
                   "es/concepts/personal-agent-benchmark-pack",
-                  "es/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "es/help/testing/suites",
-                      "es/help/testing/live-workflows",
-                      "es/help/testing/docker",
-                      "es/help/testing/qa-runners",
-                      "es/help/testing/contracts",
-                      "es/help/testing/writing-tests"
-                    ]
-                  },
-                  "es/help/testing-updates-plugins",
-                  "es/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "es/help/testing-live/quick-smokes",
-                      "es/help/testing-live/model-smoke",
-                      "es/help/testing-live/cli-backends",
-                      "es/help/testing-live/acp-and-codex",
-                      "es/help/testing-live/long-context-and-matrix",
-                      "es/help/testing-live/media-providers"
-                    ]
-                  },
                   "es/concepts/mantis",
                   "es/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -13983,11 +13914,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "pt-BR/reference/credits",
-                  "pt-BR/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "pt-BR/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -14136,31 +14063,6 @@
                     ]
                   },
                   "pt-BR/concepts/personal-agent-benchmark-pack",
-                  "pt-BR/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "pt-BR/help/testing/suites",
-                      "pt-BR/help/testing/live-workflows",
-                      "pt-BR/help/testing/docker",
-                      "pt-BR/help/testing/qa-runners",
-                      "pt-BR/help/testing/contracts",
-                      "pt-BR/help/testing/writing-tests"
-                    ]
-                  },
-                  "pt-BR/help/testing-updates-plugins",
-                  "pt-BR/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "pt-BR/help/testing-live/quick-smokes",
-                      "pt-BR/help/testing-live/model-smoke",
-                      "pt-BR/help/testing-live/cli-backends",
-                      "pt-BR/help/testing-live/acp-and-codex",
-                      "pt-BR/help/testing-live/long-context-and-matrix",
-                      "pt-BR/help/testing-live/media-providers"
-                    ]
-                  },
                   "pt-BR/concepts/mantis",
                   "pt-BR/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -16112,11 +16014,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "ko/reference/credits",
-                  "ko/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "ko/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -16265,31 +16163,6 @@
                     ]
                   },
                   "ko/concepts/personal-agent-benchmark-pack",
-                  "ko/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "ko/help/testing/suites",
-                      "ko/help/testing/live-workflows",
-                      "ko/help/testing/docker",
-                      "ko/help/testing/qa-runners",
-                      "ko/help/testing/contracts",
-                      "ko/help/testing/writing-tests"
-                    ]
-                  },
-                  "ko/help/testing-updates-plugins",
-                  "ko/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "ko/help/testing-live/quick-smokes",
-                      "ko/help/testing-live/model-smoke",
-                      "ko/help/testing-live/cli-backends",
-                      "ko/help/testing-live/acp-and-codex",
-                      "ko/help/testing-live/long-context-and-matrix",
-                      "ko/help/testing-live/media-providers"
-                    ]
-                  },
                   "ko/concepts/mantis",
                   "ko/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -18241,11 +18114,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "de/reference/credits",
-                  "de/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "de/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -18394,31 +18263,6 @@
                     ]
                   },
                   "de/concepts/personal-agent-benchmark-pack",
-                  "de/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "de/help/testing/suites",
-                      "de/help/testing/live-workflows",
-                      "de/help/testing/docker",
-                      "de/help/testing/qa-runners",
-                      "de/help/testing/contracts",
-                      "de/help/testing/writing-tests"
-                    ]
-                  },
-                  "de/help/testing-updates-plugins",
-                  "de/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "de/help/testing-live/quick-smokes",
-                      "de/help/testing-live/model-smoke",
-                      "de/help/testing-live/cli-backends",
-                      "de/help/testing-live/acp-and-codex",
-                      "de/help/testing-live/long-context-and-matrix",
-                      "de/help/testing-live/media-providers"
-                    ]
-                  },
                   "de/concepts/mantis",
                   "de/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -20370,11 +20214,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "fr/reference/credits",
-                  "fr/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "fr/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -20523,31 +20363,6 @@
                     ]
                   },
                   "fr/concepts/personal-agent-benchmark-pack",
-                  "fr/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "fr/help/testing/suites",
-                      "fr/help/testing/live-workflows",
-                      "fr/help/testing/docker",
-                      "fr/help/testing/qa-runners",
-                      "fr/help/testing/contracts",
-                      "fr/help/testing/writing-tests"
-                    ]
-                  },
-                  "fr/help/testing-updates-plugins",
-                  "fr/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "fr/help/testing-live/quick-smokes",
-                      "fr/help/testing-live/model-smoke",
-                      "fr/help/testing-live/cli-backends",
-                      "fr/help/testing-live/acp-and-codex",
-                      "fr/help/testing-live/long-context-and-matrix",
-                      "fr/help/testing-live/media-providers"
-                    ]
-                  },
                   "fr/concepts/mantis",
                   "fr/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -22499,11 +22314,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "hi/reference/credits",
-                  "hi/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "hi/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -22652,31 +22463,6 @@
                     ]
                   },
                   "hi/concepts/personal-agent-benchmark-pack",
-                  "hi/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "hi/help/testing/suites",
-                      "hi/help/testing/live-workflows",
-                      "hi/help/testing/docker",
-                      "hi/help/testing/qa-runners",
-                      "hi/help/testing/contracts",
-                      "hi/help/testing/writing-tests"
-                    ]
-                  },
-                  "hi/help/testing-updates-plugins",
-                  "hi/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "hi/help/testing-live/quick-smokes",
-                      "hi/help/testing-live/model-smoke",
-                      "hi/help/testing-live/cli-backends",
-                      "hi/help/testing-live/acp-and-codex",
-                      "hi/help/testing-live/long-context-and-matrix",
-                      "hi/help/testing-live/media-providers"
-                    ]
-                  },
                   "hi/concepts/mantis",
                   "hi/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -24628,11 +24414,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "ar/reference/credits",
-                  "ar/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "ar/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -24781,31 +24563,6 @@
                     ]
                   },
                   "ar/concepts/personal-agent-benchmark-pack",
-                  "ar/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "ar/help/testing/suites",
-                      "ar/help/testing/live-workflows",
-                      "ar/help/testing/docker",
-                      "ar/help/testing/qa-runners",
-                      "ar/help/testing/contracts",
-                      "ar/help/testing/writing-tests"
-                    ]
-                  },
-                  "ar/help/testing-updates-plugins",
-                  "ar/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "ar/help/testing-live/quick-smokes",
-                      "ar/help/testing-live/model-smoke",
-                      "ar/help/testing-live/cli-backends",
-                      "ar/help/testing-live/acp-and-codex",
-                      "ar/help/testing-live/long-context-and-matrix",
-                      "ar/help/testing-live/media-providers"
-                    ]
-                  },
                   "ar/concepts/mantis",
                   "ar/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -26757,11 +26514,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "it/reference/credits",
-                  "it/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "it/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -26910,31 +26663,6 @@
                     ]
                   },
                   "it/concepts/personal-agent-benchmark-pack",
-                  "it/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "it/help/testing/suites",
-                      "it/help/testing/live-workflows",
-                      "it/help/testing/docker",
-                      "it/help/testing/qa-runners",
-                      "it/help/testing/contracts",
-                      "it/help/testing/writing-tests"
-                    ]
-                  },
-                  "it/help/testing-updates-plugins",
-                  "it/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "it/help/testing-live/quick-smokes",
-                      "it/help/testing-live/model-smoke",
-                      "it/help/testing-live/cli-backends",
-                      "it/help/testing-live/acp-and-codex",
-                      "it/help/testing-live/long-context-and-matrix",
-                      "it/help/testing-live/media-providers"
-                    ]
-                  },
                   "it/concepts/mantis",
                   "it/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -28886,11 +28614,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "vi/reference/credits",
-                  "vi/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "vi/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -29039,31 +28763,6 @@
                     ]
                   },
                   "vi/concepts/personal-agent-benchmark-pack",
-                  "vi/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "vi/help/testing/suites",
-                      "vi/help/testing/live-workflows",
-                      "vi/help/testing/docker",
-                      "vi/help/testing/qa-runners",
-                      "vi/help/testing/contracts",
-                      "vi/help/testing/writing-tests"
-                    ]
-                  },
-                  "vi/help/testing-updates-plugins",
-                  "vi/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "vi/help/testing-live/quick-smokes",
-                      "vi/help/testing-live/model-smoke",
-                      "vi/help/testing-live/cli-backends",
-                      "vi/help/testing-live/acp-and-codex",
-                      "vi/help/testing-live/long-context-and-matrix",
-                      "vi/help/testing-live/media-providers"
-                    ]
-                  },
                   "vi/concepts/mantis",
                   "vi/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -31015,11 +30714,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "nl/reference/credits",
-                  "nl/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "nl/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -31168,31 +30863,6 @@
                     ]
                   },
                   "nl/concepts/personal-agent-benchmark-pack",
-                  "nl/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "nl/help/testing/suites",
-                      "nl/help/testing/live-workflows",
-                      "nl/help/testing/docker",
-                      "nl/help/testing/qa-runners",
-                      "nl/help/testing/contracts",
-                      "nl/help/testing/writing-tests"
-                    ]
-                  },
-                  "nl/help/testing-updates-plugins",
-                  "nl/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "nl/help/testing-live/quick-smokes",
-                      "nl/help/testing-live/model-smoke",
-                      "nl/help/testing-live/cli-backends",
-                      "nl/help/testing-live/acp-and-codex",
-                      "nl/help/testing-live/long-context-and-matrix",
-                      "nl/help/testing-live/media-providers"
-                    ]
-                  },
                   "nl/concepts/mantis",
                   "nl/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -33144,11 +32814,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "fa/reference/credits",
-                  "fa/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "fa/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -33297,31 +32963,6 @@
                     ]
                   },
                   "fa/concepts/personal-agent-benchmark-pack",
-                  "fa/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "fa/help/testing/suites",
-                      "fa/help/testing/live-workflows",
-                      "fa/help/testing/docker",
-                      "fa/help/testing/qa-runners",
-                      "fa/help/testing/contracts",
-                      "fa/help/testing/writing-tests"
-                    ]
-                  },
-                  "fa/help/testing-updates-plugins",
-                  "fa/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "fa/help/testing-live/quick-smokes",
-                      "fa/help/testing-live/model-smoke",
-                      "fa/help/testing-live/cli-backends",
-                      "fa/help/testing-live/acp-and-codex",
-                      "fa/help/testing-live/long-context-and-matrix",
-                      "fa/help/testing-live/media-providers"
-                    ]
-                  },
                   "fa/concepts/mantis",
                   "fa/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -35273,11 +34914,7 @@
                 "group": "Proje ve katkıda bulunma",
                 "pages": [
                   "tr/reference/credits",
-                  "tr/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "tr/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -35426,31 +35063,6 @@
                     ]
                   },
                   "tr/concepts/personal-agent-benchmark-pack",
-                  "tr/help/testing",
-                  {
-                    "group": "Test kılavuzu",
-                    "pages": [
-                      "tr/help/testing/suites",
-                      "tr/help/testing/live-workflows",
-                      "tr/help/testing/docker",
-                      "tr/help/testing/qa-runners",
-                      "tr/help/testing/contracts",
-                      "tr/help/testing/writing-tests"
-                    ]
-                  },
-                  "tr/help/testing-updates-plugins",
-                  "tr/help/testing-live",
-                  {
-                    "group": "Canlı test kılavuzu",
-                    "pages": [
-                      "tr/help/testing-live/quick-smokes",
-                      "tr/help/testing-live/model-smoke",
-                      "tr/help/testing-live/cli-backends",
-                      "tr/help/testing-live/acp-and-codex",
-                      "tr/help/testing-live/long-context-and-matrix",
-                      "tr/help/testing-live/media-providers"
-                    ]
-                  },
                   "tr/concepts/mantis",
                   "tr/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -37402,11 +37014,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "uk/reference/credits",
-                  "uk/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "uk/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -37555,31 +37163,6 @@
                     ]
                   },
                   "uk/concepts/personal-agent-benchmark-pack",
-                  "uk/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "uk/help/testing/suites",
-                      "uk/help/testing/live-workflows",
-                      "uk/help/testing/docker",
-                      "uk/help/testing/qa-runners",
-                      "uk/help/testing/contracts",
-                      "uk/help/testing/writing-tests"
-                    ]
-                  },
-                  "uk/help/testing-updates-plugins",
-                  "uk/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "uk/help/testing-live/quick-smokes",
-                      "uk/help/testing-live/model-smoke",
-                      "uk/help/testing-live/cli-backends",
-                      "uk/help/testing-live/acp-and-codex",
-                      "uk/help/testing-live/long-context-and-matrix",
-                      "uk/help/testing-live/media-providers"
-                    ]
-                  },
                   "uk/concepts/mantis",
                   "uk/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -39531,11 +39114,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "id/reference/credits",
-                  "id/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "id/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -39684,31 +39263,6 @@
                     ]
                   },
                   "id/concepts/personal-agent-benchmark-pack",
-                  "id/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "id/help/testing/suites",
-                      "id/help/testing/live-workflows",
-                      "id/help/testing/docker",
-                      "id/help/testing/qa-runners",
-                      "id/help/testing/contracts",
-                      "id/help/testing/writing-tests"
-                    ]
-                  },
-                  "id/help/testing-updates-plugins",
-                  "id/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "id/help/testing-live/quick-smokes",
-                      "id/help/testing-live/model-smoke",
-                      "id/help/testing-live/cli-backends",
-                      "id/help/testing-live/acp-and-codex",
-                      "id/help/testing-live/long-context-and-matrix",
-                      "id/help/testing-live/media-providers"
-                    ]
-                  },
                   "id/concepts/mantis",
                   "id/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -41660,11 +41214,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "pl/reference/credits",
-                  "pl/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "pl/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -41813,31 +41363,6 @@
                     ]
                   },
                   "pl/concepts/personal-agent-benchmark-pack",
-                  "pl/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "pl/help/testing/suites",
-                      "pl/help/testing/live-workflows",
-                      "pl/help/testing/docker",
-                      "pl/help/testing/qa-runners",
-                      "pl/help/testing/contracts",
-                      "pl/help/testing/writing-tests"
-                    ]
-                  },
-                  "pl/help/testing-updates-plugins",
-                  "pl/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "pl/help/testing-live/quick-smokes",
-                      "pl/help/testing-live/model-smoke",
-                      "pl/help/testing-live/cli-backends",
-                      "pl/help/testing-live/acp-and-codex",
-                      "pl/help/testing-live/long-context-and-matrix",
-                      "pl/help/testing-live/media-providers"
-                    ]
-                  },
                   "pl/concepts/mantis",
                   "pl/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -43789,11 +43314,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "th/reference/credits",
-                  "th/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "th/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -43942,31 +43463,6 @@
                     ]
                   },
                   "th/concepts/personal-agent-benchmark-pack",
-                  "th/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "th/help/testing/suites",
-                      "th/help/testing/live-workflows",
-                      "th/help/testing/docker",
-                      "th/help/testing/qa-runners",
-                      "th/help/testing/contracts",
-                      "th/help/testing/writing-tests"
-                    ]
-                  },
-                  "th/help/testing-updates-plugins",
-                  "th/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "th/help/testing-live/quick-smokes",
-                      "th/help/testing-live/model-smoke",
-                      "th/help/testing-live/cli-backends",
-                      "th/help/testing-live/acp-and-codex",
-                      "th/help/testing-live/long-context-and-matrix",
-                      "th/help/testing-live/media-providers"
-                    ]
-                  },
                   "th/concepts/mantis",
                   "th/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -45918,11 +45414,7 @@
                 "group": "Project and contributing",
                 "pages": [
                   "ru/reference/credits",
-                  "ru/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "ru/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -46071,31 +45563,6 @@
                     ]
                   },
                   "ru/concepts/personal-agent-benchmark-pack",
-                  "ru/help/testing",
-                  {
-                    "group": "Testing guide",
-                    "pages": [
-                      "ru/help/testing/suites",
-                      "ru/help/testing/live-workflows",
-                      "ru/help/testing/docker",
-                      "ru/help/testing/qa-runners",
-                      "ru/help/testing/contracts",
-                      "ru/help/testing/writing-tests"
-                    ]
-                  },
-                  "ru/help/testing-updates-plugins",
-                  "ru/help/testing-live",
-                  {
-                    "group": "Live testing guide",
-                    "pages": [
-                      "ru/help/testing-live/quick-smokes",
-                      "ru/help/testing-live/model-smoke",
-                      "ru/help/testing-live/cli-backends",
-                      "ru/help/testing-live/acp-and-codex",
-                      "ru/help/testing-live/long-context-and-matrix",
-                      "ru/help/testing-live/media-providers"
-                    ]
-                  },
                   "ru/concepts/mantis",
                   "ru/concepts/mantis-slack-desktop-runbook"
                 ]
@@ -48047,11 +47514,7 @@
                 "group": "Projekt och bidrag",
                 "pages": [
                   "sv/reference/credits",
-                  "sv/reference/pull-request-review-flow",
-                  {
-                    "group": "Maintainer scripts",
-                    "pages": []
-                  }
+                  "sv/reference/pull-request-review-flow"
                 ]
               }
             ]
@@ -48200,31 +47663,6 @@
                     ]
                   },
                   "sv/concepts/personal-agent-benchmark-pack",
-                  "sv/help/testing",
-                  {
-                    "group": "Testguide",
-                    "pages": [
-                      "sv/help/testing/suites",
-                      "sv/help/testing/live-workflows",
-                      "sv/help/testing/docker",
-                      "sv/help/testing/qa-runners",
-                      "sv/help/testing/contracts",
-                      "sv/help/testing/writing-tests"
-                    ]
-                  },
-                  "sv/help/testing-updates-plugins",
-                  "sv/help/testing-live",
-                  {
-                    "group": "Guide för livetester",
-                    "pages": [
-                      "sv/help/testing-live/quick-smokes",
-                      "sv/help/testing-live/model-smoke",
-                      "sv/help/testing-live/cli-backends",
-                      "sv/help/testing-live/acp-and-codex",
-                      "sv/help/testing-live/long-context-and-matrix",
-                      "sv/help/testing-live/media-providers"
-                    ]
-                  },
                   "sv/concepts/mantis",
                   "sv/concepts/mantis-slack-desktop-runbook"
                 ]
