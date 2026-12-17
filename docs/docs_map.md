@@ -8567,21 +8567,18 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /platforms/mac/webchat
 - Headings:
   - H2: Conversation in the native window
-  - H2: Message times and models
-  - H2: Thread view options
-  - H2: Session catalogs
-  - H2: Online people
-  - H2: Pending questions and approvals
-  - H2: Sources
-  - H2: Diagrams
-  - H2: Session colors
+  - H3: Sidebar
+  - H3: Snooze
+  - H3: View options
+  - H3: Session catalogs
+  - H3: Online, approvals, and identity
+  - H3: Toolbar and composer
+  - H3: Attachments
+  - H3: Session colors
   - H2: Multiple Gateway windows
-  - H3: Gateway picker
   - H2: Quick Chat bar
   - H2: Launch and debugging
   - H2: How it is wired
-  - H2: Security surface
-  - H2: Known limitations
   - H2: Related
 
 ## platforms/mac/xpc.md
@@ -18098,16 +18095,19 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/control-ui/offline-and-reconnect
 - Headings:
-  - H2: Queued session changes
+  - H2: Connection status
+  - H3: Retry timing
+  - H3: Incompatible protocol after an update
   - H2: Busy initial connection
   - H2: Warm reload
-  - H3: Upgrading existing browser data
+  - H2: Queued session changes
+  - H2: Chat messages while offline
+  - H3: Saved input from older versions
+  - H2: Settings and panels during a disconnect
+  - H2: Gateway updates and suspended tabs
   - H2: Offline page reload
   - H2: Fresh visits during Gateway downtime
   - H3: Example: an existing Caddy proxy
-  - H2: Gateway updates and suspended tabs
-  - H2: Visualizations during a connection loss
-  - H2: Connection loss and reconnect
   - H2: Reloading a session link
 
 ## web/control-ui/panels.md
