@@ -18228,20 +18228,34 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/control-ui/settings
 - Headings:
+  - H2: Search settings
+  - H2: Saving changes
+  - H2: Models and accounts
+  - H3: Model pickers
+  - H3: Model rows
+  - H3: First-run Models
   - H2: Environment identity
   - H2: Appearance preferences
   - H2: Browser tab icon
   - H2: Community invitation
   - H2: Personal identity
+  - H3: Saved accounts
+  - H3: GitHub
+  - H3: Agent identity and files
   - H2: Gateway connection
   - H2: Language support
   - H2: Appearance themes
+  - H3: Background
+  - H3: Accent and typography
+  - H3: Rail shortcuts
   - H2: Opening links
   - H2: Session sources
   - H2: Manage plugins
+  - H3: Plugin credentials
   - H2: Updates
   - H2: Apps and extensions
   - H2: Settings
+  - H3: Native embed mode
   - H3: Side panel keyboard shortcuts
   - H3: This device (macOS and iOS apps)
   - H2: Templates
@@ -18250,6 +18264,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Import agent memory
   - H2: MCP page
   - H2: Activity tab
+  - H3: Run inspector
   - H2: Meetings page
 
 ## web/dashboard-architecture.md
