@@ -9988,6 +9988,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /plugins/knowledge/scribes
 - Headings:
+  - H2: Automatic weekly review
   - H2: The scribes
   - H3: Scribe progress
   - H3: The Granola plugin
