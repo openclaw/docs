@@ -49,26 +49,21 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Account status in Models
   - H2: Stable check reason codes
   - H2: Token credentials
-  - H3: Eligibility rules
-  - H3: Resolution rules
   - H2: Manual API keys
   - H2: Which credential a request uses
+  - H2: Explicit auth order filtering
   - H2: Setup replacements
   - H2: Agent copy portability
-  - H2: Long-running custom transport requests
-  - H2: Plugin SDK OAuth validation
-  - H2: Provider-boundary OAuth outcomes
-  - H3: Non-model and externally owned routes
-  - H3: Recovering an interrupted rotating refresh
+  - H2: OAuth refresh failures
   - H2: Personal model accounts
   - H2: Config-only auth routes
-  - H2: Explicit auth order filtering
   - H2: Model catalog discovery
   - H2: Check target resolution
   - H2: External CLI credential discovery
-  - H2: OAuth SecretRef Policy Guard
-  - H2: Legacy-Compatible Messaging
+  - H2: OAuth and SecretRefs
+  - H2: Legacy auth files
   - H2: Client identities and paired tokens
+  - H2: Plugin SDK
   - H2: Related
 
 ## automation/cron-jobs.md
