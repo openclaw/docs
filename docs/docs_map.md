@@ -17118,6 +17118,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Who can review session approvals
   - H2: Where it applies
   - H3: Trust model
+  - H3: Working directories in shell chains
   - H3: macOS split
   - H2: Inspecting the effective policy
   - H2: Settings and storage
