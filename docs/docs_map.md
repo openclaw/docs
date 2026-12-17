@@ -18210,6 +18210,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: New-session preferences and recents
   - H2: Systems workspace
   - H2: Sidebar navigation
+  - H3: Archive, snooze, and read state
   - H3: Session menu
   - H3: Share a session publicly
   - H3: Session placement
