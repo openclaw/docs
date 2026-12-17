@@ -8254,37 +8254,31 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /platforms/android
 - Headings:
   - H2: Support snapshot
-  - H2: Simultaneous Gateway sessions
-  - H2: Dictation and attachments
-  - H2: Wear OS companion
   - H2: Install outside Google Play
   - H2: App and Gateway compatibility
-  - H2: Mirror and control Android from a remote Mac
-  - H3: Before you begin
-  - H3: Enable ADB over TCP
-  - H3: Allow only the controller Mac
-  - H3: Connect and start mirroring
-  - H3: Troubleshooting
   - H2: Connection runbook
   - H3: Prerequisites
   - H3: 1. Start the Gateway
   - H3: 2. Verify discovery (optional)
-  - H4: Cross-network discovery via unicast DNS-SD
   - H3: 3. Connect from Android
-  - H3: Manage paired Gateways
-  - H3: Presence alive beacons
   - H3: 4. Approve pairing (CLI)
   - H3: 5. Verify the node is connected
-  - H3: 6. Chat + history
-  - H4: Reactions
-  - H4: Agent browser in chat
-  - H3: 7. Camera
-  - H3: 8. Voice + expanded Android command surface
-  - H3: 9. Workspace files (read-only)
+  - H2: Manage paired Gateways
+  - H2: Chat
+  - H3: Attachments and dictation
+  - H3: Reactions
+  - H3: Agent browser in chat
+  - H3: Sessions
+  - H2: Camera
+  - H2: Voice and device commands
+  - H2: Workspace files (read-only)
+  - H2: Settings
   - H2: Review command approvals
   - H2: Answer agent questions
+  - H2: Wear OS companion
   - H2: Assistant entrypoints
   - H2: Notification forwarding
+  - H2: Mirror and control Android from a remote Mac
   - H2: Related
 
 ## platforms/chromeos.md
@@ -8345,43 +8339,37 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /platforms/ios
 - Headings:
   - H2: What it does
-  - H2: Appearance
-  - H2: Chat text size
-  - H2: Model sign-in
-  - H2: Settings
-  - H2: HTTP Basic proxy login
-  - H2: Cloudflare Access sign-in
-  - H2: Share request admission
-  - H2: Sessions
-  - H2: Session colors
-  - H2: Reactions
-  - H2: Message times and models
-  - H2: Files in chat
-  - H2: Sources in chat
-  - H2: Diagrams in chat
   - H2: Requirements
   - H2: Quick start (pair + connect)
   - H3: Connect with an existing account
   - H3: Connect with an administrator-issued setup code
-  - H2: Health summaries
-  - H2: Apple Watch voice and chat
-  - H3: Talk to Claw with the iPhone
-  - H3: Standalone voice
-  - H2: Review command approvals
-  - H2: Answer agent questions
-  - H2: Optional direct Apple Watch node
-  - H2: Agent finished alerts
-  - H2: Relay-backed push for official builds
-  - H2: Background alive beacons
-  - H2: Authentication and trust flow
+  - H2: Multiple Gateways
   - H2: Discovery paths
   - H3: Bonjour (LAN)
   - H3: Tailnet (cross-network)
   - H3: Manual host/port
-  - H2: Multiple Gateways
-  - H2: Computer Use relationship
+  - H2: Proxies and Cloudflare Access
+  - H3: HTTP Basic proxy login
+  - H3: Cloudflare Access sign-in
+  - H2: Chat
+  - H3: Attachments
+  - H3: Reactions
+  - H2: Sessions
+  - H2: Settings
+  - H2: Share extension
   - H2: Voice wake + talk mode
   - H3: Start live voice with Siri or Shortcuts
+  - H2: Apple Watch voice and chat
+  - H3: Talk to Claw with the iPhone
+  - H3: Standalone voice
+  - H2: Optional direct Apple Watch node
+  - H2: Review command approvals
+  - H2: Answer agent questions
+  - H2: Agent finished alerts
+  - H2: Relay-backed push for official builds
+  - H2: Authentication and trust flow
+  - H2: Background alive beacons
+  - H2: Computer Use relationship
   - H2: Common errors
   - H2: Related docs
 
