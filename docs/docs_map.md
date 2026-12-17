@@ -99,6 +99,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Failure notifications
   - H4: Owner-conversation repair
   - H4: Retired models and disabled jobs
+  - H3: Scheduler notices in model context
   - H3: Output language
 
 ## automation/cron-jobs/gmail.md
