@@ -13678,6 +13678,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Built-in LLM catalog
   - H2: Audio transcription (Voxtral)
+  - H2: Control UI dictation
   - H2: Voice Call streaming STT
   - H2: Advanced configuration
   - H2: Related
