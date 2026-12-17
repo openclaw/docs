@@ -999,6 +999,14 @@
       "destination": "/install/updating"
     },
     {
+      "source": "/install/updating/rollback-and-recovery",
+      "destination": "/cli/update/repair-and-recovery"
+    },
+    {
+      "source": "/install/update-troubleshooting",
+      "destination": "/cli/update/repair-and-recovery"
+    },
+    {
       "source": "/voicewake",
       "destination": "/nodes/voicewake"
     },
@@ -1574,11 +1582,9 @@
                     "group": "Updating",
                     "pages": [
                       "install/updating/update-methods",
-                      "install/updating/automatic-updates",
-                      "install/updating/rollback-and-recovery"
+                      "install/updating/automatic-updates"
                     ]
                   },
-                  "install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -3711,11 +3717,9 @@
                     "group": "Updating",
                     "pages": [
                       "zh-CN/install/updating/update-methods",
-                      "zh-CN/install/updating/automatic-updates",
-                      "zh-CN/install/updating/rollback-and-recovery"
+                      "zh-CN/install/updating/automatic-updates"
                     ]
                   },
-                  "zh-CN/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -5814,11 +5818,9 @@
                     "group": "更新",
                     "pages": [
                       "zh-TW/install/updating/update-methods",
-                      "zh-TW/install/updating/automatic-updates",
-                      "zh-TW/install/updating/rollback-and-recovery"
+                      "zh-TW/install/updating/automatic-updates"
                     ]
                   },
-                  "zh-TW/install/update-troubleshooting",
                   {
                     "group": "移轉",
                     "pages": [
@@ -7917,11 +7919,9 @@
                     "group": "Updating",
                     "pages": [
                       "ja-JP/install/updating/update-methods",
-                      "ja-JP/install/updating/automatic-updates",
-                      "ja-JP/install/updating/rollback-and-recovery"
+                      "ja-JP/install/updating/automatic-updates"
                     ]
                   },
-                  "ja-JP/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -10020,11 +10020,9 @@
                     "group": "Updating",
                     "pages": [
                       "es/install/updating/update-methods",
-                      "es/install/updating/automatic-updates",
-                      "es/install/updating/rollback-and-recovery"
+                      "es/install/updating/automatic-updates"
                     ]
                   },
-                  "es/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -12123,11 +12121,9 @@
                     "group": "Updating",
                     "pages": [
                       "pt-BR/install/updating/update-methods",
-                      "pt-BR/install/updating/automatic-updates",
-                      "pt-BR/install/updating/rollback-and-recovery"
+                      "pt-BR/install/updating/automatic-updates"
                     ]
                   },
-                  "pt-BR/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -14226,11 +14222,9 @@
                     "group": "Updating",
                     "pages": [
                       "ko/install/updating/update-methods",
-                      "ko/install/updating/automatic-updates",
-                      "ko/install/updating/rollback-and-recovery"
+                      "ko/install/updating/automatic-updates"
                     ]
                   },
-                  "ko/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -16329,11 +16323,9 @@
                     "group": "Updating",
                     "pages": [
                       "de/install/updating/update-methods",
-                      "de/install/updating/automatic-updates",
-                      "de/install/updating/rollback-and-recovery"
+                      "de/install/updating/automatic-updates"
                     ]
                   },
-                  "de/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -18432,11 +18424,9 @@
                     "group": "Updating",
                     "pages": [
                       "fr/install/updating/update-methods",
-                      "fr/install/updating/automatic-updates",
-                      "fr/install/updating/rollback-and-recovery"
+                      "fr/install/updating/automatic-updates"
                     ]
                   },
-                  "fr/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -20535,11 +20525,9 @@
                     "group": "Updating",
                     "pages": [
                       "hi/install/updating/update-methods",
-                      "hi/install/updating/automatic-updates",
-                      "hi/install/updating/rollback-and-recovery"
+                      "hi/install/updating/automatic-updates"
                     ]
                   },
-                  "hi/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -22638,11 +22626,9 @@
                     "group": "Updating",
                     "pages": [
                       "ar/install/updating/update-methods",
-                      "ar/install/updating/automatic-updates",
-                      "ar/install/updating/rollback-and-recovery"
+                      "ar/install/updating/automatic-updates"
                     ]
                   },
-                  "ar/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -24741,11 +24727,9 @@
                     "group": "Updating",
                     "pages": [
                       "it/install/updating/update-methods",
-                      "it/install/updating/automatic-updates",
-                      "it/install/updating/rollback-and-recovery"
+                      "it/install/updating/automatic-updates"
                     ]
                   },
-                  "it/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -26844,11 +26828,9 @@
                     "group": "Updating",
                     "pages": [
                       "vi/install/updating/update-methods",
-                      "vi/install/updating/automatic-updates",
-                      "vi/install/updating/rollback-and-recovery"
+                      "vi/install/updating/automatic-updates"
                     ]
                   },
-                  "vi/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -28947,11 +28929,9 @@
                     "group": "Updating",
                     "pages": [
                       "nl/install/updating/update-methods",
-                      "nl/install/updating/automatic-updates",
-                      "nl/install/updating/rollback-and-recovery"
+                      "nl/install/updating/automatic-updates"
                     ]
                   },
-                  "nl/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -31050,11 +31030,9 @@
                     "group": "Updating",
                     "pages": [
                       "fa/install/updating/update-methods",
-                      "fa/install/updating/automatic-updates",
-                      "fa/install/updating/rollback-and-recovery"
+                      "fa/install/updating/automatic-updates"
                     ]
                   },
-                  "fa/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -33153,11 +33131,9 @@
                     "group": "Güncelleme",
                     "pages": [
                       "tr/install/updating/update-methods",
-                      "tr/install/updating/automatic-updates",
-                      "tr/install/updating/rollback-and-recovery"
+                      "tr/install/updating/automatic-updates"
                     ]
                   },
-                  "tr/install/update-troubleshooting",
                   {
                     "group": "Geçiş",
                     "pages": [
@@ -35256,11 +35232,9 @@
                     "group": "Updating",
                     "pages": [
                       "uk/install/updating/update-methods",
-                      "uk/install/updating/automatic-updates",
-                      "uk/install/updating/rollback-and-recovery"
+                      "uk/install/updating/automatic-updates"
                     ]
                   },
-                  "uk/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -37359,11 +37333,9 @@
                     "group": "Updating",
                     "pages": [
                       "id/install/updating/update-methods",
-                      "id/install/updating/automatic-updates",
-                      "id/install/updating/rollback-and-recovery"
+                      "id/install/updating/automatic-updates"
                     ]
                   },
-                  "id/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -39462,11 +39434,9 @@
                     "group": "Updating",
                     "pages": [
                       "pl/install/updating/update-methods",
-                      "pl/install/updating/automatic-updates",
-                      "pl/install/updating/rollback-and-recovery"
+                      "pl/install/updating/automatic-updates"
                     ]
                   },
-                  "pl/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -41565,11 +41535,9 @@
                     "group": "Updating",
                     "pages": [
                       "th/install/updating/update-methods",
-                      "th/install/updating/automatic-updates",
-                      "th/install/updating/rollback-and-recovery"
+                      "th/install/updating/automatic-updates"
                     ]
                   },
-                  "th/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -43668,11 +43636,9 @@
                     "group": "Updating",
                     "pages": [
                       "ru/install/updating/update-methods",
-                      "ru/install/updating/automatic-updates",
-                      "ru/install/updating/rollback-and-recovery"
+                      "ru/install/updating/automatic-updates"
                     ]
                   },
-                  "ru/install/update-troubleshooting",
                   {
                     "group": "Migrating",
                     "pages": [
@@ -45771,11 +45737,9 @@
                     "group": "Uppdatering",
                     "pages": [
                       "sv/install/updating/update-methods",
-                      "sv/install/updating/automatic-updates",
-                      "sv/install/updating/rollback-and-recovery"
+                      "sv/install/updating/automatic-updates"
                     ]
                   },
-                  "sv/install/update-troubleshooting",
                   {
                     "group": "Migrering",
                     "pages": [

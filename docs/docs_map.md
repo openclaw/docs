@@ -3327,21 +3327,55 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /cli/update/repair-and-recovery
 - Headings:
+  - H2: Before you upgrade
+  - H3: Before updating: create a verified backup
   - H2: Recover a failed update
-  - H3: Original state captures
-  - H4: Inspect migration preservation
+  - H3: Recover in the Control UI
+  - H3: CLI fallback
+  - H3: If you are stuck
+  - H3: Recover an older Linux user service
+  - H4: Restore the service after a failed reinstall
+  - H3: Unattended repair on your own inference
   - H3: Interrupted during an update
+  - H2: Rollback
+  - H3: Protected release rollback
+  - H3: Automatic schema-neutral rollback
+  - H3: Full-state recovery requires a backup
+  - H3: Downgrade
+  - H2: Reason codes
+  - H2: Known failures
+  - H3: Doctor cannot enter maintenance during finalization
+  - H3: Node and global install permissions
+  - H3: System-scope systemd services
+  - H3: Debug logging blocks the update handoff
+  - H3: Extended-stable 2026.9.33 to development builds
+  - H3: Candidate migration rehearsal timeouts
+  - H3: Published 2026.9.4 on large agent fleets
+  - H3: Headless nodes waiting on 2026.9.6
+  - H3: Candidate Doctor stack overflow
+  - H3: Docker image-layer package updates
+  - H3: Snapshot and parse failures from older updaters
+  - H3: Plugin repair warnings
   - H3: Agent schema markers disagree
   - H3: Interrupted state restore
-  - H3: Retained updater runtime
-  - H2: Candidate Doctor stack overflow
-  - H2: Docker image-layer package updates
-  - H2: update repair
-  - H3: Recorded data risk
+  - H3: Retained legacy session history
   - H3: Skipped legacy audit recovery
+  - H3: Retained updater runtime
+  - H2: Original state captures
+  - H3: Inspect migration preservation
+  - H2: update repair
+  - H3: What repair does
+  - H3: Package recovery cases
+  - H3: Recorded data risk
+  - H3: Output, exit codes, and deadlines
+  - H3: Plugins during repair
   - H2: update cleanup
+  - H3: Automatic cleanup
   - H3: What automatic cleanup deletes
+  - H3: Capture and snapshot reasons
   - H3: Explicitly retire an unmanifested original
+  - H2: Support diagnostics
+  - H2: Related
 
 ## cli/update/status-and-history.md
 
@@ -7624,32 +7658,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Remove the CLI
   - H2: Related
 
-## install/update-troubleshooting.md
-
-- Route: /install/update-troubleshooting
-- Headings:
-  - H2: Recover in the Control UI
-  - H2: Doctor cannot enter maintenance during finalization
-  - H2: Node and global install permissions
-  - H3: System-scope systemd services
-  - H2: Debug logging blocks the update handoff
-  - H2: Extended-stable 2026.9.33 to development builds
-  - H2: Candidate migration rehearsal timeouts
-  - H2: Published 2026.9.4 on large agent fleets
-  - H2: Headless nodes waiting on 2026.9.6
-  - H2: Plugin repair warnings
-  - H3: Missing temporary plugin captures
-  - H3: Database snapshots under continuous writes
-  - H3: Snapshot parse errors from 2026.9.5 and 2026.9.6
-  - H3: Windows candidate snapshot fails with mkdir ENOENT
-  - H3: Snapshot cleanup could not be confirmed
-  - H3: Large model-catalog temporary directories
-  - H2: Reason codes
-  - H2: Retained legacy session history
-  - H2: CLI fallback
-  - H2: Rollback boundary
-  - H2: Support diagnostics
-
 ## install/updating.md
 
 - Route: /install/updating
@@ -7720,21 +7728,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Older Linux user services for named profiles
   - H3: Recover an older Linux user service
   - H4: Restore the service after a failed reinstall
-
-## install/updating/rollback-and-recovery.md
-
-- Route: /install/updating/rollback-and-recovery
-- Headings:
-  - H2: Before you upgrade
-  - H2: Protected release rollback
-  - H2: Downgrade
-  - H3: Full-state recovery requires a backup
-  - H3: Automatic schema-neutral rollback
-  - H3: Before updating: create a verified backup
-  - H2: If you are stuck
-  - H3: Recover an older Linux user service
-  - H4: Restore the service after a failed reinstall
-  - H3: Unattended repair on your own inference
 
 ## install/updating/update-methods.md
 
