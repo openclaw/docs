@@ -2051,10 +2051,12 @@
                       "plugins/beam",
                       "plugins/cloudflare",
                       "plugins/geolocation",
+                      "plugins/github",
                       "plugins/logbook",
                       "plugins/mcp-relay",
                       "plugins/oc-path",
                       "plugins/session-share",
+                      "plugins/team-reports",
                       "plugins/workboard",
                       "plugins/zalouser"
                     ]
@@ -4185,10 +4187,12 @@
                       "zh-CN/plugins/beam",
                       "zh-CN/plugins/cloudflare",
                       "zh-CN/plugins/geolocation",
+                      "zh-CN/plugins/github",
                       "zh-CN/plugins/logbook",
                       "zh-CN/plugins/mcp-relay",
                       "zh-CN/plugins/oc-path",
                       "zh-CN/plugins/session-share",
+                      "zh-CN/plugins/team-reports",
                       "zh-CN/plugins/workboard",
                       "zh-CN/plugins/zalouser"
                     ]
@@ -6285,10 +6289,12 @@
                       "zh-TW/plugins/beam",
                       "zh-TW/plugins/cloudflare",
                       "zh-TW/plugins/geolocation",
+                      "zh-TW/plugins/github",
                       "zh-TW/plugins/logbook",
                       "zh-TW/plugins/mcp-relay",
                       "zh-TW/plugins/oc-path",
                       "zh-TW/plugins/session-share",
+                      "zh-TW/plugins/team-reports",
                       "zh-TW/plugins/workboard",
                       "zh-TW/plugins/zalouser"
                     ]
@@ -8385,10 +8391,12 @@
                       "ja-JP/plugins/beam",
                       "ja-JP/plugins/cloudflare",
                       "ja-JP/plugins/geolocation",
+                      "ja-JP/plugins/github",
                       "ja-JP/plugins/logbook",
                       "ja-JP/plugins/mcp-relay",
                       "ja-JP/plugins/oc-path",
                       "ja-JP/plugins/session-share",
+                      "ja-JP/plugins/team-reports",
                       "ja-JP/plugins/workboard",
                       "ja-JP/plugins/zalouser"
                     ]
@@ -10485,10 +10493,12 @@
                       "es/plugins/beam",
                       "es/plugins/cloudflare",
                       "es/plugins/geolocation",
+                      "es/plugins/github",
                       "es/plugins/logbook",
                       "es/plugins/mcp-relay",
                       "es/plugins/oc-path",
                       "es/plugins/session-share",
+                      "es/plugins/team-reports",
                       "es/plugins/workboard",
                       "es/plugins/zalouser"
                     ]
@@ -12585,10 +12595,12 @@
                       "pt-BR/plugins/beam",
                       "pt-BR/plugins/cloudflare",
                       "pt-BR/plugins/geolocation",
+                      "pt-BR/plugins/github",
                       "pt-BR/plugins/logbook",
                       "pt-BR/plugins/mcp-relay",
                       "pt-BR/plugins/oc-path",
                       "pt-BR/plugins/session-share",
+                      "pt-BR/plugins/team-reports",
                       "pt-BR/plugins/workboard",
                       "pt-BR/plugins/zalouser"
                     ]
@@ -14685,10 +14697,12 @@
                       "ko/plugins/beam",
                       "ko/plugins/cloudflare",
                       "ko/plugins/geolocation",
+                      "ko/plugins/github",
                       "ko/plugins/logbook",
                       "ko/plugins/mcp-relay",
                       "ko/plugins/oc-path",
                       "ko/plugins/session-share",
+                      "ko/plugins/team-reports",
                       "ko/plugins/workboard",
                       "ko/plugins/zalouser"
                     ]
@@ -16785,10 +16799,12 @@
                       "de/plugins/beam",
                       "de/plugins/cloudflare",
                       "de/plugins/geolocation",
+                      "de/plugins/github",
                       "de/plugins/logbook",
                       "de/plugins/mcp-relay",
                       "de/plugins/oc-path",
                       "de/plugins/session-share",
+                      "de/plugins/team-reports",
                       "de/plugins/workboard",
                       "de/plugins/zalouser"
                     ]
@@ -18885,10 +18901,12 @@
                       "fr/plugins/beam",
                       "fr/plugins/cloudflare",
                       "fr/plugins/geolocation",
+                      "fr/plugins/github",
                       "fr/plugins/logbook",
                       "fr/plugins/mcp-relay",
                       "fr/plugins/oc-path",
                       "fr/plugins/session-share",
+                      "fr/plugins/team-reports",
                       "fr/plugins/workboard",
                       "fr/plugins/zalouser"
                     ]
@@ -20985,10 +21003,12 @@
                       "hi/plugins/beam",
                       "hi/plugins/cloudflare",
                       "hi/plugins/geolocation",
+                      "hi/plugins/github",
                       "hi/plugins/logbook",
                       "hi/plugins/mcp-relay",
                       "hi/plugins/oc-path",
                       "hi/plugins/session-share",
+                      "hi/plugins/team-reports",
                       "hi/plugins/workboard",
                       "hi/plugins/zalouser"
                     ]
@@ -23085,10 +23105,12 @@
                       "ar/plugins/beam",
                       "ar/plugins/cloudflare",
                       "ar/plugins/geolocation",
+                      "ar/plugins/github",
                       "ar/plugins/logbook",
                       "ar/plugins/mcp-relay",
                       "ar/plugins/oc-path",
                       "ar/plugins/session-share",
+                      "ar/plugins/team-reports",
                       "ar/plugins/workboard",
                       "ar/plugins/zalouser"
                     ]
@@ -25185,10 +25207,12 @@
                       "it/plugins/beam",
                       "it/plugins/cloudflare",
                       "it/plugins/geolocation",
+                      "it/plugins/github",
                       "it/plugins/logbook",
                       "it/plugins/mcp-relay",
                       "it/plugins/oc-path",
                       "it/plugins/session-share",
+                      "it/plugins/team-reports",
                       "it/plugins/workboard",
                       "it/plugins/zalouser"
                     ]
@@ -27285,10 +27309,12 @@
                       "vi/plugins/beam",
                       "vi/plugins/cloudflare",
                       "vi/plugins/geolocation",
+                      "vi/plugins/github",
                       "vi/plugins/logbook",
                       "vi/plugins/mcp-relay",
                       "vi/plugins/oc-path",
                       "vi/plugins/session-share",
+                      "vi/plugins/team-reports",
                       "vi/plugins/workboard",
                       "vi/plugins/zalouser"
                     ]
@@ -29385,10 +29411,12 @@
                       "nl/plugins/beam",
                       "nl/plugins/cloudflare",
                       "nl/plugins/geolocation",
+                      "nl/plugins/github",
                       "nl/plugins/logbook",
                       "nl/plugins/mcp-relay",
                       "nl/plugins/oc-path",
                       "nl/plugins/session-share",
+                      "nl/plugins/team-reports",
                       "nl/plugins/workboard",
                       "nl/plugins/zalouser"
                     ]
@@ -31485,10 +31513,12 @@
                       "fa/plugins/beam",
                       "fa/plugins/cloudflare",
                       "fa/plugins/geolocation",
+                      "fa/plugins/github",
                       "fa/plugins/logbook",
                       "fa/plugins/mcp-relay",
                       "fa/plugins/oc-path",
                       "fa/plugins/session-share",
+                      "fa/plugins/team-reports",
                       "fa/plugins/workboard",
                       "fa/plugins/zalouser"
                     ]
@@ -33585,10 +33615,12 @@
                       "tr/plugins/beam",
                       "tr/plugins/cloudflare",
                       "tr/plugins/geolocation",
+                      "tr/plugins/github",
                       "tr/plugins/logbook",
                       "tr/plugins/mcp-relay",
                       "tr/plugins/oc-path",
                       "tr/plugins/session-share",
+                      "tr/plugins/team-reports",
                       "tr/plugins/workboard",
                       "tr/plugins/zalouser"
                     ]
@@ -35685,10 +35717,12 @@
                       "uk/plugins/beam",
                       "uk/plugins/cloudflare",
                       "uk/plugins/geolocation",
+                      "uk/plugins/github",
                       "uk/plugins/logbook",
                       "uk/plugins/mcp-relay",
                       "uk/plugins/oc-path",
                       "uk/plugins/session-share",
+                      "uk/plugins/team-reports",
                       "uk/plugins/workboard",
                       "uk/plugins/zalouser"
                     ]
@@ -37785,10 +37819,12 @@
                       "id/plugins/beam",
                       "id/plugins/cloudflare",
                       "id/plugins/geolocation",
+                      "id/plugins/github",
                       "id/plugins/logbook",
                       "id/plugins/mcp-relay",
                       "id/plugins/oc-path",
                       "id/plugins/session-share",
+                      "id/plugins/team-reports",
                       "id/plugins/workboard",
                       "id/plugins/zalouser"
                     ]
@@ -39885,10 +39921,12 @@
                       "pl/plugins/beam",
                       "pl/plugins/cloudflare",
                       "pl/plugins/geolocation",
+                      "pl/plugins/github",
                       "pl/plugins/logbook",
                       "pl/plugins/mcp-relay",
                       "pl/plugins/oc-path",
                       "pl/plugins/session-share",
+                      "pl/plugins/team-reports",
                       "pl/plugins/workboard",
                       "pl/plugins/zalouser"
                     ]
@@ -41985,10 +42023,12 @@
                       "th/plugins/beam",
                       "th/plugins/cloudflare",
                       "th/plugins/geolocation",
+                      "th/plugins/github",
                       "th/plugins/logbook",
                       "th/plugins/mcp-relay",
                       "th/plugins/oc-path",
                       "th/plugins/session-share",
+                      "th/plugins/team-reports",
                       "th/plugins/workboard",
                       "th/plugins/zalouser"
                     ]
@@ -44085,10 +44125,12 @@
                       "ru/plugins/beam",
                       "ru/plugins/cloudflare",
                       "ru/plugins/geolocation",
+                      "ru/plugins/github",
                       "ru/plugins/logbook",
                       "ru/plugins/mcp-relay",
                       "ru/plugins/oc-path",
                       "ru/plugins/session-share",
+                      "ru/plugins/team-reports",
                       "ru/plugins/workboard",
                       "ru/plugins/zalouser"
                     ]
@@ -46185,10 +46227,12 @@
                       "sv/plugins/beam",
                       "sv/plugins/cloudflare",
                       "sv/plugins/geolocation",
+                      "sv/plugins/github",
                       "sv/plugins/logbook",
                       "sv/plugins/mcp-relay",
                       "sv/plugins/oc-path",
                       "sv/plugins/session-share",
+                      "sv/plugins/team-reports",
                       "sv/plugins/workboard",
                       "sv/plugins/zalouser"
                     ]
