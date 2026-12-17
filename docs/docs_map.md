@@ -12868,13 +12868,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/abliteration
 - Headings:
-  - H2: Setup
   - H2: Models
   - H2: Thinking levels
-  - H2: Prompt caching
-  - H2: Images and tools
-  - H2: Troubleshooting
-  - H2: Related
+  - H2: Caching, images, and tools
 
 ## providers/alibaba.md
 
@@ -12915,22 +12911,16 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/arcee
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Non-interactive setup
-  - H2: Direct Arcee catalog
-  - H2: OpenRouter catalog
-  - H2: Supported features
-  - H2: Related
+  - H2: Models
 
 ## providers/architect-inference.md
 
 - Route: /providers/architect-inference
 - Headings:
-  - H2: Quick start
+  - H2: Setup
   - H2: Models
-  - H2: Request headers and spending
-  - H2: Errors and fallback models
+  - H2: Headers and spending
+  - H2: Errors and fallbacks
 
 ## providers/azure-speech.md
 
@@ -12945,14 +12935,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/baseten
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Default model
-  - H2: Bundled fallback catalog
+  - H2: Models
+  - H2: Reasoning
   - H2: Decision models
   - H2: Prompt caching
-  - H2: Manual config
-  - H2: Related
 
 ## providers/bedrock-mantle.md
 
@@ -12980,7 +12966,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /providers/bifrost
 - Headings:
   - H2: Setup
-  - H2: Endpoint and model IDs
+  - H2: Model IDs
   - H2: Authentication
 
 ## providers/celeris.md
@@ -13003,13 +12989,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/chutes
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Discovery behavior
-  - H2: Default aliases
-  - H2: Built-in starter catalog
-  - H2: Config example
-  - H2: Related
+  - H2: OAuth
+  - H2: Discovery and pricing
+  - H2: Models
 
 ## providers/claude-max-api-proxy.md
 
@@ -13064,10 +13046,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/cohere
 - Headings:
-  - H2: Built-in catalog
-  - H2: Get started
-  - H2: Environment-only setup
-  - H2: Related
+  - H2: Models
 
 ## providers/comfy.md
 
@@ -13098,31 +13077,19 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/deepinfra
 - Headings:
-  - H2: Install plugin
-  - H2: Get an API key
-  - H2: CLI setup
-  - H2: Config snippet
-  - H2: Supported surfaces
-  - H2: Available models
+  - H2: Surfaces
+  - H2: Models
   - H2: Thinking
   - H2: Prompt caching
   - H2: Price estimates
-  - H2: Notes
-  - H2: Related
 
 ## providers/deepseek.md
 
 - Route: /providers/deepseek
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Built-in catalog
+  - H2: Models
   - H2: Thinking and tools
-  - H2: Live testing
-  - H2: Config example
-  - H2: Related
   - H2: Web search
-  - H3: Queries and results
 
 ## providers/ds4.md
 
