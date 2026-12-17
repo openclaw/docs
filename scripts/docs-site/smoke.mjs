@@ -318,13 +318,35 @@ const siteJs = fs.readFileSync(path.join(site, "assets/docs-site.js"), "utf8");
 const siteCss = fs.readFileSync(path.join(site, "assets/docs-site.css"), "utf8");
 const maturityScorecard = fs.readFileSync(path.join(site, "maturity/scorecard/index.html"), "utf8");
 const maturityTaxonomy = fs.readFileSync(path.join(site, "maturity/taxonomy/index.html"), "utf8");
-if (!maturityScorecard.includes('class="maturity-summary-grid"')
-  || !maturityScorecard.includes('class="maturity-surface-table"')
-  || !maturityTaxonomy.includes('class="maturity-level-list"')
-  || !DomUtils.findAll((node) => node.name === "summary", parseDocument(maturityTaxonomy).children).some((node) => DomUtils.textContent(node).trim() === "CLI - M4 Stable - 7 areas")
-  || !/<div class="maturity-category-docs">\s*<p><a href="\/install">Index<\/a>/.test(maturityTaxonomy)
+// Check the rendered reader contract, not the old dashboard classes or changing scores.
+function maturityArticle(html) {
+  const main = DomUtils.findOne(node => node.name === "main", parseDocument(html).children);
+  if (!main) throw new Error("maturity docs: missing article");
+  return main.children;
+}
+function maturityRows(article, headers) {
+  const table = DomUtils.findOne(node => node.name === "table" &&
+    DomUtils.findAll(cell => cell.name === "th", node.children)
+      .map(cell => DomUtils.textContent(cell).trim()).join("|") === headers, article);
+  const rows = DomUtils.findAll(node => node.name === "tr", table?.children ?? [])
+    .map(row => DomUtils.getChildren(row).filter(cell => cell.name === "td"))
+    .filter(cells => cells.length === headers.split("|").length && cells.every(cell => DomUtils.textContent(cell).trim()));
+  if (!rows.length) {
+    throw new Error(`maturity docs: missing populated table ${headers}`);
+  }
+  return rows;
+}
+const scorecardArticle = maturityArticle(maturityScorecard);
+const taxonomyArticle = maturityArticle(maturityTaxonomy);
+const measures = maturityRows(scorecardArticle, "Measure|Score");
+const surfaces = maturityRows(scorecardArticle, "Surface|Level|Coverage|Quality|Completeness|LTS");
+const levels = maturityRows(taxonomyArticle, "Level|Meaning|Promotion bar");
+if (!measures.some(([label]) => DomUtils.textContent(label).startsWith("Maturity score"))
+  || !surfaces.some(([cell]) => DomUtils.findOne(node => node.name === "a" && node.attribs.href === "/maturity/taxonomy#cli" && DomUtils.textContent(node) === "CLI", cell.children))
+  || !levels.some(([cell]) => DomUtils.textContent(cell).trim() === "M4 Stable")
+  || !DomUtils.findOne(node => node.attribs.id === "cli", taxonomyArticle)
+  || !DomUtils.findOne(node => node.name === "a" && node.attribs.href === "/install" && DomUtils.textContent(node) === "CLI Setup", taxonomyArticle)
   || maturityTaxonomy.includes("<pre><code>&lt;/div&gt;")
-  || /<div class="maturity-category-docs">[^<]*\[Index\]\(\/install\/index\)/.test(maturityTaxonomy)
   || /<(?:a|div|span)[^>]*\/>/.test(maturityScorecard)
   || /<(?:a|div|span)[^>]*\/>/.test(maturityTaxonomy)
   || /<(?:div|span|a)[^>]+className="maturity-/.test(maturityScorecard)
