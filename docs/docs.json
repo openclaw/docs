@@ -3,6 +3,10 @@
   "description": "Self-hosted gateway that connects Discord, Google Chat, iMessage, Matrix, Microsoft Teams, Signal, Slack, Telegram, WhatsApp, Zalo, and more to AI coding agents. Run one Gateway process on your own machine and message your AI assistant from anywhere.",
   "redirects": [
     {
+      "source": "/concepts/dreaming",
+      "destination": "/concepts/memory#existing-dreaming-data"
+    },
+    {
       "source": "/start/teams",
       "destination": "/start/multiplayer"
     },
@@ -1894,8 +1898,7 @@
                           "concepts/active-memory/recommended-setup",
                           "concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "concepts/dreaming"
+                      }
                     ]
                   },
                   "concepts/compaction"
@@ -4032,8 +4035,7 @@
                           "zh-CN/concepts/active-memory/recommended-setup",
                           "zh-CN/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "zh-CN/concepts/dreaming"
+                      }
                     ]
                   },
                   "zh-CN/concepts/compaction"
@@ -6136,8 +6138,7 @@
                           "zh-TW/concepts/active-memory/recommended-setup",
                           "zh-TW/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "zh-TW/concepts/dreaming"
+                      }
                     ]
                   },
                   "zh-TW/concepts/compaction"
@@ -8240,8 +8241,7 @@
                           "ja-JP/concepts/active-memory/recommended-setup",
                           "ja-JP/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "ja-JP/concepts/dreaming"
+                      }
                     ]
                   },
                   "ja-JP/concepts/compaction"
@@ -10344,8 +10344,7 @@
                           "es/concepts/active-memory/recommended-setup",
                           "es/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "es/concepts/dreaming"
+                      }
                     ]
                   },
                   "es/concepts/compaction"
@@ -12448,8 +12447,7 @@
                           "pt-BR/concepts/active-memory/recommended-setup",
                           "pt-BR/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "pt-BR/concepts/dreaming"
+                      }
                     ]
                   },
                   "pt-BR/concepts/compaction"
@@ -14552,8 +14550,7 @@
                           "ko/concepts/active-memory/recommended-setup",
                           "ko/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "ko/concepts/dreaming"
+                      }
                     ]
                   },
                   "ko/concepts/compaction"
@@ -16656,8 +16653,7 @@
                           "de/concepts/active-memory/recommended-setup",
                           "de/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "de/concepts/dreaming"
+                      }
                     ]
                   },
                   "de/concepts/compaction"
@@ -18760,8 +18756,7 @@
                           "fr/concepts/active-memory/recommended-setup",
                           "fr/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "fr/concepts/dreaming"
+                      }
                     ]
                   },
                   "fr/concepts/compaction"
@@ -20864,8 +20859,7 @@
                           "hi/concepts/active-memory/recommended-setup",
                           "hi/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "hi/concepts/dreaming"
+                      }
                     ]
                   },
                   "hi/concepts/compaction"
@@ -22968,8 +22962,7 @@
                           "ar/concepts/active-memory/recommended-setup",
                           "ar/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "ar/concepts/dreaming"
+                      }
                     ]
                   },
                   "ar/concepts/compaction"
@@ -25072,8 +25065,7 @@
                           "it/concepts/active-memory/recommended-setup",
                           "it/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "it/concepts/dreaming"
+                      }
                     ]
                   },
                   "it/concepts/compaction"
@@ -27176,8 +27168,7 @@
                           "vi/concepts/active-memory/recommended-setup",
                           "vi/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "vi/concepts/dreaming"
+                      }
                     ]
                   },
                   "vi/concepts/compaction"
@@ -29280,8 +29271,7 @@
                           "nl/concepts/active-memory/recommended-setup",
                           "nl/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "nl/concepts/dreaming"
+                      }
                     ]
                   },
                   "nl/concepts/compaction"
@@ -31384,8 +31374,7 @@
                           "fa/concepts/active-memory/recommended-setup",
                           "fa/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "fa/concepts/dreaming"
+                      }
                     ]
                   },
                   "fa/concepts/compaction"
@@ -33488,8 +33477,7 @@
                           "tr/concepts/active-memory/recommended-setup",
                           "tr/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "tr/concepts/dreaming"
+                      }
                     ]
                   },
                   "tr/concepts/compaction"
@@ -35592,8 +35580,7 @@
                           "uk/concepts/active-memory/recommended-setup",
                           "uk/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "uk/concepts/dreaming"
+                      }
                     ]
                   },
                   "uk/concepts/compaction"
@@ -37696,8 +37683,7 @@
                           "id/concepts/active-memory/recommended-setup",
                           "id/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "id/concepts/dreaming"
+                      }
                     ]
                   },
                   "id/concepts/compaction"
@@ -39800,8 +39786,7 @@
                           "pl/concepts/active-memory/recommended-setup",
                           "pl/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "pl/concepts/dreaming"
+                      }
                     ]
                   },
                   "pl/concepts/compaction"
@@ -41904,8 +41889,7 @@
                           "th/concepts/active-memory/recommended-setup",
                           "th/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "th/concepts/dreaming"
+                      }
                     ]
                   },
                   "th/concepts/compaction"
@@ -44008,8 +43992,7 @@
                           "ru/concepts/active-memory/recommended-setup",
                           "ru/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "ru/concepts/dreaming"
+                      }
                     ]
                   },
                   "ru/concepts/compaction"
@@ -46112,8 +46095,7 @@
                           "sv/concepts/active-memory/recommended-setup",
                           "sv/concepts/active-memory/troubleshooting"
                         ]
-                      },
-                      "sv/concepts/dreaming"
+                      }
                     ]
                   },
                   "sv/concepts/compaction"

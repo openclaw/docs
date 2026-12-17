@@ -2445,6 +2445,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Pending plugin migrations
   - H2: Plugin migration recovery coverage
   - H3: Older updater recovery copies
+  - H2: Retired Dreaming data
 
 ## cli/file-transfer.md
 
@@ -2693,12 +2694,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: If deletion fails
   - H3: Artifacts removed
   - H3: Readmission and retained data
-  - H2: memory promote
-  - H2: memory promote-explain
-  - H2: memory rem-harness
-  - H2: memory rem-backfill
   - H2: memory session-backfill
-  - H2: Dreaming
   - H2: SecretRef gateway dependency
   - H2: Related
 
@@ -3746,25 +3742,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Scaling pattern
   - H2: Related
 
-## concepts/dreaming.md
-
-- Route: /concepts/dreaming
-- Headings:
-  - H2: What dreaming writes
-  - H2: Phase model
-  - H2: Session transcript ingestion
-  - H2: Consolidation safety
-  - H2: Dream Diary
-  - H2: Deep ranking signals
-  - H2: Scheduling
-  - H2: Quick start
-  - H2: Slash command
-  - H2: CLI workflow
-  - H2: Key defaults
-  - H2: Dreams UI
-  - H2: LanceDB and dreaming
-  - H2: Related
-
 ## concepts/experimental-features.md
 
 - Route: /concepts/experimental-features
@@ -3893,7 +3870,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Provenance: every memory knows where it came from
   - H2: Trust boundaries and limits
   - H2: The write path
-  - H2: Dreaming: consolidation with gates
   - H2: Recall: two lanes
   - H3: Lane 1: always on, zero model calls
   - H3: Lane 2: escalation
@@ -3901,7 +3877,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: The user model
   - H2: Standing intents: prospective memory
   - H2: The security model
-  - H2: A day in the life
   - H2: Configuration map
   - H2: Related
 
@@ -3982,8 +3957,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Memory engines
   - H2: Knowledge wiki layer
   - H2: Automatic memory flush
-  - H2: Dreaming
-  - H2: Grounded backfill and live promotion
+  - H2: Import past sessions
+  - H2: Existing Dreaming data
   - H2: CLI
   - H2: Further reading
   - H2: Related
@@ -5607,7 +5582,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/doctor/workspace-and-dreams
 - Headings:
   - H2: Checks 18-20
-  - H2: Dreams UI backfill and reset
 
 ## gateway/embedding.md
 
@@ -12284,7 +12258,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Memory audience
   - H3: Compatibility and host integration
   - H3: Memory backends
-  - H3: Dreaming remains separate
   - H2: Memory host event diagnostics
   - H2: Bundled Memory Core workers
 
@@ -14402,9 +14375,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Index storage
   - H2: Citations
   - H2: Memory admission policy
-  - H2: Dreaming
-  - H3: User settings
-  - H3: Example
   - H2: Related
 
 ## reference/openclaw-ai.md
