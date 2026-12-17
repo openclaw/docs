@@ -18066,43 +18066,64 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /web/control-ui/chat
 - Headings:
   - H2: Goals, questions, and recovery
-  - H2: Inline command trail
-  - H2: Slash-command feedback
-  - H2: Command approvals
-  - H2: Desktop message input
-  - H2: Mobile message input
-  - H2: Context breakdown
-  - H2: Math rendering
-  - H2: Image viewing
-  - H2: Collaborator drafts
-  - H2: Reactions
-  - H2: Session rail and side chat
-  - H2: Session links in messages
-  - H2: Suggested tasks
-  - H2: Mobile composer
-  - H2: Composer predictions
-  - H2: Composer capability menu
-  - H2: Video preparation compatibility
-  - H3: Output and input boundaries
-  - H3: Evidence baseline
-  - H3: Qualification outcomes
-  - H3: Proposed successful-conversion minimum
-  - H3: Evidence record and runbook
-  - H3: Outstanding compatibility decisions
-  - H2: Emoji shortcodes
-  - H2: JSON in chat
-  - H2: Chat behavior
-  - H3: ClawHub recommendation cards
-  - H3: Source previews and copying code
+  - H3: Conversations stopped for review
+  - H2: Composer
+  - H3: Send shortcuts
+  - H3: Slash commands
+  - H3: Attachments and media
+  - H4: Compress to fit
+  - H4: Video preparation compatibility
+  - H3: Comments on selected text
+  - H3: Emoji shortcodes
+  - H3: Composer predictions
+  - H3: Composer capability menu
+  - H3: Model picker
+  - H3: Context breakdown
+  - H3: Voice dictation
+  - H3: Talk mode
+  - H2: Transcript
+  - H3: History and loading
+  - H3: Tool activity
+  - H4: Inline command trail
+  - H3: Subagents and handoffs
+  - H3: Failures and recovery
+  - H3: Chat transcript layout
+  - H4: Chat message width
+  - H3: Collaborator drafts
+  - H3: Reactions
+  - H2: Rendering
+  - H3: Math rendering
+  - H3: JSON in chat
   - H3: Markdown tables
   - H3: Mermaid diagrams
+  - H3: Code, links, and sources
+  - H3: Session links in messages
+  - H3: Image viewing
+  - H3: Video and audio
+  - H3: Attachments and file previews
+  - H2: ClawHub recommendation cards
+  - H2: Side chat
+  - H3: Session headline
+  - H2: Sessions
+  - H3: Titles
+  - H3: Sidebar
+  - H3: Search
+  - H3: Rewind, fork, and versions
+  - H3: New session
+  - H3: Split view
+  - H2: Panels and Details
+  - H3: Session details
+  - H3: Files
+  - H3: Review
+  - H3: Pull requests and CI monitoring
+  - H3: Subagents and Processes
   - H2: Hosted embeds
   - H3: YouTube videos
-  - H2: Session Details
-  - H2: Chat transcript layout
+  - H2: Stop and abort
+  - H3: Follow-ups while the agent is working
+  - H2: Delivery and Gateway API
   - H2: Run transcripts
-  - H2: Conversations stopped for review
-  - H2: Chat message width
+  - H2: Desktop windows
 
 ## web/control-ui/connect-and-pair.md
 
