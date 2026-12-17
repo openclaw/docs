@@ -8330,7 +8330,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Quick Chat
   - H2: CLI and SSH alternative
   - H2: Node capabilities
-  - H2: Retired Linux Canvas
   - H2: Install
   - H2: Gateway service (systemd)
   - H2: Memory pressure and OOM kills
