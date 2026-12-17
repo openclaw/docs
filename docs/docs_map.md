@@ -9254,6 +9254,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: App-server policy
   - H3: Native approval audit evidence
   - H2: Auth order
+  - H3: Short isolated completions
   - H2: Scheduled app authority
   - H2: Environment isolation
   - H2: Local testing env overrides
