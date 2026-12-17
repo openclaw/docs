@@ -1256,6 +1256,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: API key
   - H2: Adding a friend
   - H2: Sending and receiving
+  - H3: Envelope versions
   - H2: Guards and owner review
   - H2: Troubleshooting
 
