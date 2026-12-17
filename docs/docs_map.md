@@ -17818,6 +17818,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Tool parameters
   - H3: Task names and targeting
   - H2: Tool: `sessions_yield`
+  - H3: Waiting for an external message
+  - H3: Pending children from earlier turns
+  - H3: Prompt context
   - H2: Tool: subagents
 
 ## tools/swarm.md
@@ -17895,26 +17898,23 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/tool-search
 - Headings:
+  - H2: What the model sees
   - H2: How a turn runs
   - H2: Modes
   - H2: Select which tools to defer
   - H2: Plugin tools that stay loaded
-  - H2: Why this exists
   - H2: MCP tool directory
   - H2: Structured controls
   - H3: Search
+  - H3: Batch search
   - H3: Describe
   - H3: Call
   - H3: Deferred tools
-  - H3: Batch search
-  - H3: Directory mode
   - H2: Execution policy
   - H2: Config
   - H2: Upgrading
   - H2: Session activity
   - H2: E2E validation
-  - H3: Real-model comparison
-  - H2: Failure behavior
   - H2: Related
 
 ## tools/trajectory.md
