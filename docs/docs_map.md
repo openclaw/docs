@@ -13724,9 +13724,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: GPT-6.2 Astra and Sol
   - H2: Quick choice
-  - H3: Retired subscription model references
   - H2: Models your API key lists
-  - H2: Daybreak alias retirement
+  - H2: Daybreak
   - H3: Chat Access control
   - H3: Responses access program and speed
   - H2: GPT-6 Astra
@@ -13862,7 +13861,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Install plugin
   - H2: Getting started
-  - H2: Retired Qwen Portal authentication
   - H2: Plan types and endpoints
   - H2: Built-in catalog
   - H3: Token Plan catalog
