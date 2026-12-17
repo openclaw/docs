@@ -13059,12 +13059,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/fireworks
 - Headings:
-  - H2: Getting started
-  - H2: Non-interactive setup
   - H2: Built-in catalog
+  - H2: Custom model ids
+  - H2: Kimi thinking is forced off
   - H2: Prompt caching
-  - H2: Custom Fireworks model ids
-  - H2: Related
 
 ## providers/fish-audio.md
 
@@ -13180,11 +13178,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/huggingface
 - Headings:
-  - H2: Getting started
-  - H3: Non-interactive setup
-  - H2: Model IDs
-  - H2: Advanced configuration
-  - H2: Related
+  - H2: Models
+  - H2: Policy suffixes
 
 ## providers/index.md
 
@@ -13219,12 +13214,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/kilocode
 - Headings:
-  - H2: Install plugin
-  - H2: Setup
-  - H2: Default model and catalog
-  - H2: Config example
-  - H2: Behavior notes
-  - H2: Related
+  - H2: Models
+  - H2: Request behavior
 
 ## providers/levanto.md
 
@@ -13314,14 +13305,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/longcat
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H3: Non-interactive setup
-  - H2: Reasoning behavior
+  - H2: Reasoning
   - H2: Pricing
   - H2: Self-hosted LongCat-2.0
   - H2: Troubleshooting
-  - H2: Related
 
 ## providers/meta.md
 
@@ -13358,13 +13345,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/mistral
 - Headings:
-  - H2: Getting started
   - H2: Built-in LLM catalog
   - H2: Audio transcription (Voxtral)
   - H2: Control UI dictation
   - H2: Voice Call streaming STT
   - H2: Advanced configuration
-  - H2: Related
 
 ## providers/models.md
 
@@ -13410,27 +13395,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/novita
 - Headings:
-  - H2: Setup
-  - H2: Defaults
   - H2: Model catalog
   - H2: Video generation
-  - H2: When to choose Novita
-  - H2: Troubleshooting
-  - H2: Related
 
 ## providers/nvidia.md
 
 - Route: /providers/nvidia
 - Headings:
-  - H2: Getting started
-  - H2: Config example
-  - H2: Live model catalog
-  - H2: Nemotron 3.5 Lightning
-  - H2: Nemotron 3 Ultra
-  - H2: Nemotron 3.5 Super VL
-  - H2: Bundled fallback catalog
-  - H2: Advanced configuration
-  - H2: Related
+  - H2: Models
+  - H2: Live catalog
+  - H2: Nemotron 3 Ultra reasoning
+  - H2: Slow custom models
 
 ## providers/ollama-cloud.md
 
@@ -13722,12 +13697,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/qianfan
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Memory embeddings
   - H2: Built-in catalog
-  - H2: Config example
-  - H2: Related
+  - H2: Memory embeddings
+  - H2: Troubleshooting
 
 ## providers/qwen.md
 
