@@ -1191,6 +1191,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /channels/pairing
 - Headings:
   - H2: 1) DM pairing (inbound chat access)
+  - H3: DM policies
   - H3: Approve from the Control UI
   - H3: Approve from the CLI
   - H3: Set up an owner without DM pairing
