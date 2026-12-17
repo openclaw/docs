@@ -7862,6 +7862,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Check local inference scripts
   - H2: Update OpenClaw
+  - H2: Older Linux user services for named profiles
   - H2: Linux system service run by another account
   - H3: Operator-owned update timer
   - H3: Older installed updaters
@@ -7918,6 +7919,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Recorded contract notes
   - H3: Migration integrity checks
 
+## install/updating/legacy-linux-profiles.md
+
+- Route: /install/updating/legacy-linux-profiles
+- Headings:
+  - H2: Older Linux user services for named profiles
+  - H3: Recover an older Linux user service
+  - H4: Restore the service after a failed reinstall
+
 ## install/updating/rollback-and-recovery.md
 
 - Route: /install/updating/rollback-and-recovery
@@ -7929,6 +7938,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Automatic schema-neutral rollback
   - H3: Before updating: create a verified backup
   - H2: If you are stuck
+  - H3: Recover an older Linux user service
+  - H4: Restore the service after a failed reinstall
   - H3: Unattended repair on your own inference
 
 ## install/updating/update-methods.md
