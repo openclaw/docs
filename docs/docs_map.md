@@ -89,10 +89,16 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Check a report
   - H2: Delivery and output
+  - H3: Webhook results
+  - H3: Chat results
+  - H3: Targets and accounts
+  - H3: Automations editor
+  - H3: Message tool sends
   - H3: Default destinations
   - H3: Owner delivery and direct messages
   - H3: Failure notifications
   - H4: Owner-conversation repair
+  - H4: Retired models and disabled jobs
   - H3: Output language
 
 ## automation/cron-jobs/gmail.md
@@ -123,6 +129,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Managing jobs
   - H3: Conversational management
   - H3: CLI management
+  - H3: Run timing and one-shots
+  - H3: Run history
   - H3: Automation reviews
   - H2: Configuration
 
@@ -132,7 +140,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Payloads
   - H3: Agent-turn options
+  - H4: Tool policy
+  - H4: Channel reads and Discord writes
+  - H4: Operator continuations and linked jobs
+  - H4: Channel requesters and account-bound jobs
   - H3: Inference account continuity
+  - H4: Local endpoint preflight
   - H3: Job scratch and quiet results
   - H3: Command payloads
   - H3: Script payloads
@@ -148,11 +161,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Heartbeat task migration
   - H3: Monitoring policies
   - H3: Stream sources
+  - H4: Stream approval
   - H4: Sandboxed streams
   - H3: Dynamic cadence (pacing)
   - H3: /loop chat shortcut
   - H3: Day-of-month and day-of-week use OR logic
   - H2: Event triggers (condition watchers)
+  - H3: Trigger contract
 
 ## automation/cron-jobs/troubleshooting.md
 
