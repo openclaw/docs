@@ -575,6 +575,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Access control
   - H3: Direct messages
+  - H3: Owner requests after a restart
   - H3: Group chats
   - H3: Group history context
   - H3: Mentions in bot-started threads
