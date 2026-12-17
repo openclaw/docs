@@ -2374,7 +2374,8 @@
                 "group": "Overview",
                 "pages": [
                   "providers/index",
-                  "providers/models"
+                  "providers/models",
+                  "providers/openai-compatible"
                 ]
               },
               {
@@ -4476,7 +4477,8 @@
                 "group": "概览",
                 "pages": [
                   "zh-CN/providers/index",
-                  "zh-CN/providers/models"
+                  "zh-CN/providers/models",
+                  "zh-CN/providers/openai-compatible"
                 ]
               },
               {
@@ -6578,7 +6580,8 @@
                 "group": "概覽",
                 "pages": [
                   "zh-TW/providers/index",
-                  "zh-TW/providers/models"
+                  "zh-TW/providers/models",
+                  "zh-TW/providers/openai-compatible"
                 ]
               },
               {
@@ -8680,7 +8683,8 @@
                 "group": "Overview",
                 "pages": [
                   "ja-JP/providers/index",
-                  "ja-JP/providers/models"
+                  "ja-JP/providers/models",
+                  "ja-JP/providers/openai-compatible"
                 ]
               },
               {
@@ -10782,7 +10786,8 @@
                 "group": "Overview",
                 "pages": [
                   "es/providers/index",
-                  "es/providers/models"
+                  "es/providers/models",
+                  "es/providers/openai-compatible"
                 ]
               },
               {
@@ -12884,7 +12889,8 @@
                 "group": "Overview",
                 "pages": [
                   "pt-BR/providers/index",
-                  "pt-BR/providers/models"
+                  "pt-BR/providers/models",
+                  "pt-BR/providers/openai-compatible"
                 ]
               },
               {
@@ -14986,7 +14992,8 @@
                 "group": "Overview",
                 "pages": [
                   "ko/providers/index",
-                  "ko/providers/models"
+                  "ko/providers/models",
+                  "ko/providers/openai-compatible"
                 ]
               },
               {
@@ -17088,7 +17095,8 @@
                 "group": "Overview",
                 "pages": [
                   "de/providers/index",
-                  "de/providers/models"
+                  "de/providers/models",
+                  "de/providers/openai-compatible"
                 ]
               },
               {
@@ -19190,7 +19198,8 @@
                 "group": "Overview",
                 "pages": [
                   "fr/providers/index",
-                  "fr/providers/models"
+                  "fr/providers/models",
+                  "fr/providers/openai-compatible"
                 ]
               },
               {
@@ -21292,7 +21301,8 @@
                 "group": "Overview",
                 "pages": [
                   "hi/providers/index",
-                  "hi/providers/models"
+                  "hi/providers/models",
+                  "hi/providers/openai-compatible"
                 ]
               },
               {
@@ -23394,7 +23404,8 @@
                 "group": "Overview",
                 "pages": [
                   "ar/providers/index",
-                  "ar/providers/models"
+                  "ar/providers/models",
+                  "ar/providers/openai-compatible"
                 ]
               },
               {
@@ -25496,7 +25507,8 @@
                 "group": "Overview",
                 "pages": [
                   "it/providers/index",
-                  "it/providers/models"
+                  "it/providers/models",
+                  "it/providers/openai-compatible"
                 ]
               },
               {
@@ -27598,7 +27610,8 @@
                 "group": "Overview",
                 "pages": [
                   "vi/providers/index",
-                  "vi/providers/models"
+                  "vi/providers/models",
+                  "vi/providers/openai-compatible"
                 ]
               },
               {
@@ -29700,7 +29713,8 @@
                 "group": "Overview",
                 "pages": [
                   "nl/providers/index",
-                  "nl/providers/models"
+                  "nl/providers/models",
+                  "nl/providers/openai-compatible"
                 ]
               },
               {
@@ -31802,7 +31816,8 @@
                 "group": "Overview",
                 "pages": [
                   "fa/providers/index",
-                  "fa/providers/models"
+                  "fa/providers/models",
+                  "fa/providers/openai-compatible"
                 ]
               },
               {
@@ -33904,7 +33919,8 @@
                 "group": "Genel bakış",
                 "pages": [
                   "tr/providers/index",
-                  "tr/providers/models"
+                  "tr/providers/models",
+                  "tr/providers/openai-compatible"
                 ]
               },
               {
@@ -36006,7 +36022,8 @@
                 "group": "Overview",
                 "pages": [
                   "uk/providers/index",
-                  "uk/providers/models"
+                  "uk/providers/models",
+                  "uk/providers/openai-compatible"
                 ]
               },
               {
@@ -38108,7 +38125,8 @@
                 "group": "Overview",
                 "pages": [
                   "id/providers/index",
-                  "id/providers/models"
+                  "id/providers/models",
+                  "id/providers/openai-compatible"
                 ]
               },
               {
@@ -40210,7 +40228,8 @@
                 "group": "Overview",
                 "pages": [
                   "pl/providers/index",
-                  "pl/providers/models"
+                  "pl/providers/models",
+                  "pl/providers/openai-compatible"
                 ]
               },
               {
@@ -42312,7 +42331,8 @@
                 "group": "Overview",
                 "pages": [
                   "th/providers/index",
-                  "th/providers/models"
+                  "th/providers/models",
+                  "th/providers/openai-compatible"
                 ]
               },
               {
@@ -44414,7 +44434,8 @@
                 "group": "Overview",
                 "pages": [
                   "ru/providers/index",
-                  "ru/providers/models"
+                  "ru/providers/models",
+                  "ru/providers/openai-compatible"
                 ]
               },
               {
@@ -46516,7 +46537,8 @@
                 "group": "Översikt",
                 "pages": [
                   "sv/providers/index",
-                  "sv/providers/models"
+                  "sv/providers/models",
+                  "sv/providers/openai-compatible"
                 ]
               },
               {

@@ -12996,14 +12996,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/cerebras
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Non-interactive setup
   - H2: Discovery and pricing
-  - H2: Built-in catalog
   - H2: Prompt caching
-  - H2: Manual config
-  - H2: Related
 
 ## providers/chutes.md
 
@@ -13178,11 +13172,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/featherless
 - Headings:
-  - H2: Setup
-  - H2: Default model
-  - H2: Other Featherless models
-  - H2: Troubleshooting
-  - H2: Related
+  - H2: Models
 
 ## providers/fireworks.md
 
@@ -13226,11 +13216,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/gmi
 - Headings:
-  - H2: Setup
-  - H2: When to choose GMI
   - H2: Models
-  - H2: Troubleshooting
-  - H2: Related
 
 ## providers/google-ai-ultra-plan.md
 
@@ -13305,13 +13291,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/groq
 - Headings:
-  - H2: Install plugin
-  - H2: Getting started
-  - H3: Config file example
-  - H2: Built-in catalog
-  - H2: Reasoning models
+  - H2: Models
+  - H2: Reasoning
   - H2: Audio transcription
-  - H2: Related
 
 ## providers/huggingface.md
 
@@ -13661,6 +13643,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Server URL and authentication
   - H2: Non-interactive onboarding
   - H3: Image input
+  - H2: Troubleshooting
+  - H2: Related
+
+## providers/openai-compatible.md
+
+- Route: /providers/openai-compatible
+- Headings:
+  - H2: Install the plugin
+  - H2: Authenticate
+  - H2: Select a model
+  - H2: Override the base URL or model metadata
   - H2: Troubleshooting
   - H2: Related
 
