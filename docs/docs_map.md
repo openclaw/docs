@@ -1837,7 +1837,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Security review checks
   - H3: Enable enforcement after deployment
   - H2: Job ordering and failure reporting
-  - H2: Control UI size budgets
+  - H2: Control UI assets
   - H2: Related
 
 ## ci/release-validation.md
@@ -1883,7 +1883,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Package Acceptance
   - H3: Jobs
-  - H3: Installed package tree budget
+  - H3: Installed package tree
   - H3: Candidate sources
   - H3: Suite profiles
   - H3: Legacy compatibility windows
