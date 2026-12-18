@@ -1133,7 +1133,7 @@ async function scrollToTocItem(page, index) {
 async function checkTocRailScrolling() {
   const page = await browser.newPage({ viewport: { width: 1440, height: 900 }, reducedMotion: "reduce" });
   try {
-    await page.addInitScript(() => localStorage.setItem("openclaw.docs.community-invite.v2", JSON.stringify({ dismissedAtMs: 1 })));
+    await page.addInitScript(() => localStorage.setItem("openclaw.docs.community-invite.v3", JSON.stringify({ dismissedAtMs: 1 })));
     await page.goto(`${base}/channels/discord`, { waitUntil: "networkidle" });
     await page.evaluate(() => document.fonts.ready);
     // Force a long outline without depending on how upstream content is split into pages.
