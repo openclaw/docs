@@ -13655,7 +13655,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/particle
 - Headings:
-  - H2: Setup
   - H2: Particle-1
   - H2: Reasoning and caching
   - H2: Supported API surface
@@ -13726,12 +13725,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/requesty
 - Headings:
-  - H2: Setup
-  - H2: Non-interactive example
+  - H2: Browser sign-in
   - H2: Default model and catalog
-  - H2: Config example
   - H2: Behavior notes
-  - H2: Related
+  - H2: Troubleshooting
 
 ## providers/rerank.md
 
@@ -13776,12 +13773,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/stepfun
 - Headings:
-  - H2: Install plugin
-  - H2: Region and endpoint overview
+  - H2: Endpoints and auth choices
   - H2: Built-in catalog
-  - H2: Getting started
-  - H2: Advanced configuration
-  - H2: Related
 
 ## providers/synthetic.md
 
@@ -13796,54 +13789,33 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/telnyx
 - Headings:
-  - H2: Requirements
-  - H2: Install plugin
-  - H2: Getting started
-  - H2: Default model
-  - H2: Live model discovery
-  - H2: Bundled fallback catalog
-  - H2: Manual config
-  - H2: Related
+  - H2: Install
+  - H2: Models
 
 ## providers/tencent.md
 
 - Route: /providers/tencent
 - Headings:
-  - H2: Quick start
-  - H2: Non-interactive setup
   - H2: Built-in catalog
   - H2: Existing TokenHub configurations
-  - H2: Advanced configuration
-  - H2: Related
 
 ## providers/together.md
 
 - Route: /providers/together
 - Headings:
-  - H2: Getting started
-  - H3: Non-interactive example
   - H2: Built-in catalog
-  - H2: Video generation
   - H2: Prompt caching
-  - H2: Related
+  - H2: Video generation
 
 ## providers/venice.md
 
 - Route: /providers/venice
 - Headings:
   - H2: Privacy modes
-  - H2: Getting started
   - H2: Model selection
-  - H2: Built-in catalog (16 visible models)
-  - H2: Model discovery
-  - H2: DeepSeek V4 replay behavior
-  - H2: Streaming and tool support
-  - H2: Prompt caching
+  - H2: Capabilities
   - H2: Pricing
-  - H2: Usage examples
   - H2: Troubleshooting
-  - H2: Advanced configuration
-  - H2: Related
 
 ## providers/vercel-ai-gateway.md
 
@@ -13874,12 +13846,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/volcengine
 - Headings:
-  - H2: Getting started
-  - H2: Providers and endpoints
   - H2: Built-in catalog
   - H2: Text-to-speech
-  - H2: Advanced configuration
-  - H2: Related
 
 ## providers/vydra.md
 
@@ -13907,13 +13875,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/xiaomi
 - Headings:
-  - H2: Getting started
   - H2: Pay-as-you-go catalog
-  - H2: Token Plan catalog
+  - H2: Token Plan
   - H2: Reasoning models
   - H2: Text-to-speech
-  - H2: Config example
-  - H2: Related
 
 ## providers/zai.md
 
