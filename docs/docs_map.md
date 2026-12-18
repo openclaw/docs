@@ -12903,6 +12903,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Video generation
   - H2: Music generation
   - H2: Text-to-speech
+  - H2: Speech-to-text
   - H2: Realtime voice
   - H3: Gemini 4 Live: optional proactive video
   - H3: Gemini 4 Live Translate: audio interpreter
