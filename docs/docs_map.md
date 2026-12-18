@@ -4766,6 +4766,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/background-process
 - Headings:
   - H2: exec tool
+  - H3: Running and yielding
+  - H3: Services and leftover processes
+  - H3: Output retention
+  - H3: Completion wakes
   - H3: Env overrides
   - H3: Config (preferred over env overrides)
   - H3: Lost background commands
@@ -4773,7 +4777,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Durable processes
   - H2: Worker environments
   - H2: Control UI
-  - H2: Child process bridging
+  - H2: Process cleanup
   - H2: process tool
   - H2: Preserving diagnostic output
   - H2: Examples
@@ -6267,22 +6271,29 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/restart-recovery
 - Headings:
+  - H2: What survives a restart
+  - H3: Crash recovery
+  - H3: Startup order and logging
+  - H3: Resume scope
+  - H3: Upgrade from legacy recovery
   - H2: Unexpected exits
   - H2: A wedged main thread
-  - H2: What survives a restart
   - H2: Graceful shutdown
+  - H3: Shutdown logs and exit status
   - H3: Maintenance custody observations
   - H3: Systemd stop deadlines
   - H3: Launchd stop deadlines
   - H2: Host sleep and process freezes
   - H2: Recovery after a failed update
+  - H3: Validation and activation
+  - H3: Rollback
+  - H3: Platform notes
   - H2: Automatic resume
   - H3: Subagents
   - H3: Agent-requested restarts
   - H2: Safety valves and observability
   - H2: Verify recovery after an update
   - H2: What is not resumed
-  - H2: Automatic peer results
 
 ## gateway/sandbox-vs-tool-policy-vs-elevated.md
 
