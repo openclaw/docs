@@ -405,6 +405,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Install
   - H2: Guided setup
   - H3: Bot approval
+  - H3: Bot profile and presence
   - H2: Agent tools and messaging
   - H3: Native mentions
   - H3: Directory and sender labels
@@ -419,9 +420,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Multiple bot identities
   - H3: Bot key storage
   - H2: Verify the connection
-  - H3: QA Lab round trip
   - H2: Rotate the bot identity
-  - H2: Current limits and roadmap
   - H2: Troubleshooting
   - H2: Related
 
@@ -451,7 +450,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Alternative: manual token
   - H3: Alternative: env-based token
   - H2: Configuration
-  - H3: JSON5 reference
   - H3: Account config keys
   - H3: Keep an auth-gated public hostname
   - H3: Plugin allowlist behavior
@@ -466,7 +464,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Mention detection
   - H3: Bot-to-bot messages
   - H3: Configuration example
-  - H3: Migration warning
   - H2: Targets
   - H2: Permissions
   - H2: Troubleshooting
@@ -507,27 +504,23 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Native commands and command auth
   - H2: Tools and action gates
 
-## channels/discord/events.md
-
-- Route: /channels/discord/events
-- Headings:
-  - H2: Events and operations
-
 ## channels/discord/messaging.md
 
 - Route: /channels/discord/messaging
 - Headings:
   - H2: Runtime model
   - H2: Message behavior
-  - H2: Receive OpenClaw notifications
-
-## channels/discord/rich-messages.md
-
-- Route: /channels/discord/rich-messages
-- Headings:
   - H2: Interactive components
-  - H2: Components v2 UI
   - H2: Approvals
+  - H2: Forum channels
+
+## channels/discord/sessions-and-events.md
+
+- Route: /channels/discord/sessions-and-events
+- Headings:
+  - H2: Session and thread behavior
+  - H2: Events and operations
+  - H2: Receive OpenClaw notifications
 
 ## channels/discord/setup.md
 
@@ -535,19 +528,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Quick setup
   - H2: Recommended: Set up a guild workspace
-
-## channels/discord/threads-and-sessions.md
-
-- Route: /channels/discord/threads-and-sessions
-- Headings:
-  - H2: Forum channels
-  - H2: Session and thread behavior
-
-## channels/discord/troubleshooting.md
-
-- Route: /channels/discord/troubleshooting
-- Headings:
-  - H2: Troubleshooting
 
 ## channels/discord/voice-channels.md
 
@@ -655,17 +635,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Quick start
   - H2: Inbound durability
   - H2: Webhook delivery window
-
-## channels/feishu/troubleshooting.md
-
-- Route: /channels/feishu/troubleshooting
-- Headings:
-  - H2: Troubleshooting
-  - H3: Bot does not respond in group chats
-  - H3: Bot does not receive messages
-  - H3: Webhook callbacks rejected with 401 Invalid signature
-  - H3: QR setup does not react in the Feishu mobile app
-  - H3: App Secret leaked
 
 ## channels/googlechat.md
 
@@ -793,14 +762,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Install the plugin
   - H2: Quick setup
   - H2: Requirements and permissions (macOS)
-
-## channels/imessage/troubleshooting.md
-
-- Route: /channels/imessage/troubleshooting
-- Headings:
-  - H2: Troubleshooting
-  - H2: Configuration reference pointers
-  - H2: Related
 
 ## channels/index.md
 
@@ -1070,6 +1031,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Environment variables
   - H2: History context
   - H2: Configuration
+  - H2: Teams clouds
   - H2: Migrating an existing webhook endpoint
 
 ## channels/msteams/manifest-and-permissions.md
@@ -1106,6 +1068,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Sharing behavior
   - H3: Fallback behavior
   - H3: Files stored location
+  - H2: Formatting
 
 ## channels/msteams/setup.md
 
@@ -1124,21 +1087,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Step 7: Run the gateway
   - H2: Local development (tunneling)
   - H2: Testing the bot
-
-## channels/msteams/troubleshooting.md
-
-- Route: /channels/msteams/troubleshooting
-- Headings:
-  - H2: Known limitations
-  - H3: Webhook timeouts
-  - H3: Teams cloud and service URL support
-  - H3: Formatting
-  - H2: Troubleshooting
-  - H3: Common issues
-  - H3: Manifest upload errors
-  - H3: RSC permissions not working
   - H2: References
-  - H2: Related
 
 ## channels/nextcloud-talk.md
 
@@ -1267,7 +1216,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /channels/signal
 - Headings:
   - H2: The number model (read this first)
-  - H2: Install
   - H2: Quick setup
   - H2: What it is
   - H2: Setup path A: link existing Signal account (QR)
@@ -1399,12 +1347,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Relay mode
   - H2: Socket Mode transport tuning
 
-## channels/slack/troubleshooting.md
-
-- Route: /channels/slack/troubleshooting
-- Headings:
-  - H2: Troubleshooting
-
 ## channels/sms.md
 
 - Route: /channels/sms
@@ -1466,20 +1408,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Access control and activation
   - H3: Group bot identity
 
-## channels/telegram/events.md
-
-- Route: /channels/telegram/events
-- Headings:
-  - H2: Events and operations
-  - H2: Error reply controls
-
-## channels/telegram/media.md
-
-- Route: /channels/telegram/media
-- Headings:
-  - H2: Media and attachments
-  - H2: Inbound attachments that fail to download
-
 ## channels/telegram/messaging.md
 
 - Route: /channels/telegram/messaging
@@ -1487,6 +1415,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Runtime behavior
   - H2: Inbound text batching
   - H2: Message behavior
+  - H2: Forum topics and sessions
+  - H3: Bot-created forum topics
+  - H2: Events and operations
+  - H3: Error reply controls
   - H2: Receive OpenClaw notifications
 
 ## channels/telegram/mini-app.md
@@ -1497,11 +1429,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Upgrading from /dashboard
   - H2: Publish the Mini App
 
-## channels/telegram/rich-messages.md
+## channels/telegram/rich-messages-and-media.md
 
-- Route: /channels/telegram/rich-messages
+- Route: /channels/telegram/rich-messages-and-media
 - Headings:
   - H2: Rich messages and approvals
+  - H2: Media and attachments
+  - H3: Inbound attachments that fail to download
 
 ## channels/telegram/setup.md
 
@@ -1509,13 +1443,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Quick setup
   - H2: Telegram side settings
-
-## channels/telegram/threads-and-sessions.md
-
-- Route: /channels/telegram/threads-and-sessions
-- Headings:
-  - H2: Forum topics and sessions
-  - H2: Bot-created forum topics
 
 ## channels/telegram/transports.md
 
@@ -1526,12 +1453,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Replay limits
   - H3: Shutdown
   - H3: Plugin hooks
-
-## channels/telegram/troubleshooting.md
-
-- Route: /channels/telegram/troubleshooting
-- Headings:
-  - H2: Troubleshooting
 
 ## channels/tlon.md
 
@@ -1555,29 +1476,71 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Notes
   - H2: Related
 
+## channels/troubleshooting-teams-slack-telegram.md
+
+- Route: /channels/troubleshooting-teams-slack-telegram
+- Headings:
+  - H2: Microsoft Teams
+  - H3: Common issues
+  - H3: Webhook limits
+  - H3: Manifest upload errors
+  - H3: RSC permissions not working
+  - H2: Slack
+  - H3: No replies in channels
+  - H3: DM messages ignored
+  - H3: Agent View DMs share one session
+  - H3: Session status could not return to active
+  - H3: Socket mode not connecting
+  - H3: HTTP mode not receiving events
+  - H3: Native/slash commands not firing
+  - H2: Telegram
+  - H3: Bot does not respond to non mention group messages
+  - H3: Bot not seeing group messages at all
+  - H3: Allowlist blocks you
+  - H3: Commands work partially or not at all
+  - H3: Startup reports unauthorized token
+  - H3: Messages fail with runtime owner was not published
+  - H3: A final reply fails during a network interruption or restart
+  - H3: Group replies arrive slowly or logs show flood control
+  - H3: Polling or network instability
+  - H2: Related
+
 ## channels/troubleshooting.md
 
 - Route: /channels/troubleshooting
 - Headings:
   - H2: Command ladder
+  - H2: Common failures
   - H2: After an update
-  - H2: WhatsApp
-  - H3: WhatsApp failure signatures
-  - H2: Telegram
-  - H3: Telegram failure signatures
-  - H2: Discord
-  - H3: Discord failure signatures
-  - H2: Slack
-  - H3: Slack failure signatures
-  - H2: iMessage
-  - H3: iMessage failure signatures
-  - H2: Signal
-  - H3: Signal failure signatures
-  - H2: QQ Bot
-  - H3: QQ Bot failure signatures
-  - H2: Matrix
-  - H3: Matrix failure signatures
   - H2: Gateway up but channel never connects
+  - H2: Discord
+  - H3: Plugin fails during register with ERRMODULENOTFOUND
+  - H3: Used disallowed intents or bot sees no guild messages
+  - H3: Guild messages blocked unexpectedly
+  - H3: Agent cannot see room history or attachments from other bots
+  - H3: Long-running Discord turns or duplicate replies
+  - H3: Gateway metadata lookup timeout warnings
+  - H3: Gateway READY timeout restarts
+  - H3: Permissions audit mismatches
+  - H3: DM and pairing issues
+  - H3: Bot to bot loops
+  - H3: Attachment downloads fail behind a fake-IP proxy
+  - H3: Voice STT drops with DecryptionFailed(...)
+  - H2: Feishu
+  - H3: Bot does not respond in group chats
+  - H3: Bot does not receive messages
+  - H3: Meeting invites do not auto-join
+  - H3: Webhook callbacks rejected with 401 Invalid signature
+  - H3: QR setup does not react in the Feishu mobile app
+  - H3: App Secret leaked
+  - H2: iMessage
+  - H3: imsg not found or RPC unsupported
+  - H3: Gateway is not running on macOS
+  - H3: Replies fail after an app update with AppleScript -1712 or -1743
+  - H3: macOS permission prompts were missed
+  - H3: Messages send but inbound iMessages do not arrive
+  - H3: Group messages are ignored
+  - H3: Remote attachments fail
   - H2: Related
 
 ## channels/twitch.md
