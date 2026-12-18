@@ -1412,103 +1412,103 @@
     },
     {
       "source": "/ci/pipeline-overview",
-      "destination": "/ci/pipeline#pipeline-overview"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/pipeline.md#pipeline-overview"
     },
     {
       "source": "/ci/fail-fast-order",
-      "destination": "/ci/pipeline#fail-fast-order"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/pipeline.md#fail-fast-order"
     },
     {
       "source": "/ci/control-ui-size-budgets",
-      "destination": "/ci/pipeline#control-ui-assets"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/pipeline.md#control-ui-assets"
     },
     {
       "source": "/ci/watching-pull-request-ci",
-      "destination": "/ci/watching-runs#watching-pull-request-ci"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/watching-runs.md#watching-pull-request-ci"
     },
     {
       "source": "/ci/pr-context-and-evidence",
-      "destination": "/ci/watching-runs#pr-context-and-evidence"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/watching-runs.md#pr-context-and-evidence"
     },
     {
       "source": "/ci/checkout-ownership",
-      "destination": "/ci/checkout#checkout-ownership"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/checkout.md#checkout-ownership"
     },
     {
       "source": "/ci/measured-shard-weights",
-      "destination": "/ci/capacity#measured-shard-weights"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/capacity.md#measured-shard-weights"
     },
     {
       "source": "/ci/clawsweeper-activity-forwarding",
-      "destination": "/ci/scheduled-workflows#clawsweeper-activity-forwarding"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scheduled-workflows.md#clawsweeper-activity-forwarding"
     },
     {
       "source": "/ci/manual-dispatches",
-      "destination": "/ci/scope-and-routing#manual-dispatches"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scope-and-routing.md#manual-dispatches"
     },
     {
       "source": "/ci/runner-registration-budget",
-      "destination": "/ci/capacity#runner-registration-budget"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/capacity.md#runner-registration-budget"
     },
     {
       "source": "/ci/surface-ratchets",
-      "destination": "/ci/local-proof#surface-ratchets"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/local-proof.md#surface-ratchets"
     },
     {
       "source": "/ci/local-equivalents",
-      "destination": "/ci/local-proof#local-equivalents"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/local-proof.md#local-equivalents"
     },
     {
       "source": "/ci/openclaw-performance",
-      "destination": "/ci/scheduled-workflows#openclaw-performance"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scheduled-workflows.md#openclaw-performance"
     },
     {
       "source": "/ci/full-release-validation",
-      "destination": "/ci/release-validation#full-release-validation"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md#full-release-validation"
     },
     {
       "source": "/ci/live-and-e2e-shards",
-      "destination": "/ci/release-validation#live-and-e2e-shards"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md#live-and-e2e-shards"
     },
     {
       "source": "/ci/package-acceptance",
-      "destination": "/ci/release-validation#package-acceptance"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md#package-acceptance"
     },
     {
       "source": "/ci/install-smoke",
-      "destination": "/ci/release-validation#install-smoke"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md#install-smoke"
     },
     {
       "source": "/ci/local-docker-e2e",
-      "destination": "/ci/release-validation#local-docker-e2e"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md#local-docker-e2e"
     },
     {
       "source": "/ci/plugin-prerelease",
-      "destination": "/ci/release-validation#plugin-prerelease"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md#plugin-prerelease"
     },
     {
       "source": "/ci/qa-lab",
-      "destination": "/ci/scheduled-workflows#qa-lab"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scheduled-workflows.md#qa-lab"
     },
     {
       "source": "/ci/codeql",
-      "destination": "/ci/scheduled-workflows#codeql"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scheduled-workflows.md#codeql"
     },
     {
       "source": "/ci/maintenance-workflows",
-      "destination": "/ci/scheduled-workflows#maintenance-workflows"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scheduled-workflows.md#maintenance-workflows"
     },
     {
       "source": "/ci/local-check-gates-and-changed-routing",
-      "destination": "/ci/local-proof#local-check-gates-and-changed-routing"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/local-proof.md#local-check-gates-and-changed-routing"
     },
     {
       "source": "/ci/testbox-validation",
-      "destination": "/ci/local-proof#testbox-validation"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/local-proof.md#testbox-validation"
     },
     {
       "source": "/ci/runner-backend-modes",
-      "destination": "/ci/runners#runner-backend-modes"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/runners.md#runner-backend-modes"
     },
     {
       "source": "/automation/tasks",
@@ -1837,6 +1837,106 @@
     {
       "source": "/platforms/mobile-store-release-readiness",
       "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/platforms/mobile-store-release-readiness.md"
+    },
+    {
+      "source": "/ci",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci.md"
+    },
+    {
+      "source": "/ci/adaptive-testing",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/adaptive-testing.md"
+    },
+    {
+      "source": "/ci/capacity",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/capacity.md"
+    },
+    {
+      "source": "/ci/checkout",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/checkout.md"
+    },
+    {
+      "source": "/ci/local-proof",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/local-proof.md"
+    },
+    {
+      "source": "/ci/pipeline",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/pipeline.md"
+    },
+    {
+      "source": "/ci/release-validation",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation.md"
+    },
+    {
+      "source": "/ci/release-validation/full-release-validation",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation/full-release-validation.md"
+    },
+    {
+      "source": "/ci/release-validation/install-smoke-and-docker-e2e",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation/install-smoke-and-docker-e2e.md"
+    },
+    {
+      "source": "/ci/release-validation/live-and-e2e-shards",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation/live-and-e2e-shards.md"
+    },
+    {
+      "source": "/ci/release-validation/package-acceptance",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation/package-acceptance.md"
+    },
+    {
+      "source": "/ci/release-validation/plugin-prerelease",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/release-validation/plugin-prerelease.md"
+    },
+    {
+      "source": "/ci/routing-costs",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/routing-costs.md"
+    },
+    {
+      "source": "/ci/runners",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/runners.md"
+    },
+    {
+      "source": "/ci/scheduled-workflows",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scheduled-workflows.md"
+    },
+    {
+      "source": "/ci/scope-and-routing",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scope-and-routing.md"
+    },
+    {
+      "source": "/ci/scope-and-routing/job-budgets",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scope-and-routing/job-budgets.md"
+    },
+    {
+      "source": "/ci/scope-and-routing/manual-dispatches",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scope-and-routing/manual-dispatches.md"
+    },
+    {
+      "source": "/ci/scope-and-routing/node-test-lanes",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scope-and-routing/node-test-lanes.md"
+    },
+    {
+      "source": "/ci/scope-and-routing/selection",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/scope-and-routing/selection.md"
+    },
+    {
+      "source": "/ci/watching-runs",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/ci/watching-runs.md"
+    },
+    {
+      "source": "/channels/slack/threads-and-sessions",
+      "destination": "/channels/slack/messaging"
+    },
+    {
+      "source": "/channels/slack/media",
+      "destination": "/channels/slack/messaging"
+    },
+    {
+      "source": "/channels/slack/rich-messages",
+      "destination": "/channels/slack/messaging"
+    },
+    {
+      "source": "/channels/slack/events",
+      "destination": "/channels/slack/messaging"
     }
   ],
   "navigation": {
@@ -2075,11 +2175,7 @@
                       "channels/slack/enterprise-grid",
                       "channels/slack/manifest-and-scopes",
                       "channels/slack/access-control",
-                      "channels/slack/threads-and-sessions",
-                      "channels/slack/messaging",
-                      "channels/slack/media",
-                      "channels/slack/rich-messages",
-                      "channels/slack/events"
+                      "channels/slack/messaging"
                     ]
                   },
                   "channels/sms",
@@ -3824,40 +3920,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "ci/pipeline",
-                      "ci/watching-runs",
-                      "ci/checkout",
-                      "ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "ci/scope-and-routing/selection",
-                          "ci/scope-and-routing/node-test-lanes",
-                          "ci/scope-and-routing/job-budgets",
-                          "ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "ci/runners",
-                      "ci/capacity",
-                      "ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "ci/release-validation/full-release-validation",
-                          "ci/release-validation/live-and-e2e-shards",
-                          "ci/release-validation/package-acceptance",
-                          "ci/release-validation/install-smoke-and-docker-e2e",
-                          "ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "ci/scheduled-workflows",
-                      "ci/local-proof"
-                    ]
-                  },
                   "help/scripts",
                   "concepts/qa-e2e-automation",
                   {
@@ -4176,11 +4238,7 @@
                       "zh-CN/channels/slack/enterprise-grid",
                       "zh-CN/channels/slack/manifest-and-scopes",
                       "zh-CN/channels/slack/access-control",
-                      "zh-CN/channels/slack/threads-and-sessions",
-                      "zh-CN/channels/slack/messaging",
-                      "zh-CN/channels/slack/media",
-                      "zh-CN/channels/slack/rich-messages",
-                      "zh-CN/channels/slack/events"
+                      "zh-CN/channels/slack/messaging"
                     ]
                   },
                   "zh-CN/channels/sms",
@@ -5891,40 +5949,6 @@
               {
                 "group": "测试与 CI",
                 "pages": [
-                  "zh-CN/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "zh-CN/ci/pipeline",
-                      "zh-CN/ci/watching-runs",
-                      "zh-CN/ci/checkout",
-                      "zh-CN/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "zh-CN/ci/scope-and-routing/selection",
-                          "zh-CN/ci/scope-and-routing/node-test-lanes",
-                          "zh-CN/ci/scope-and-routing/job-budgets",
-                          "zh-CN/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "zh-CN/ci/runners",
-                      "zh-CN/ci/capacity",
-                      "zh-CN/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "zh-CN/ci/release-validation/full-release-validation",
-                          "zh-CN/ci/release-validation/live-and-e2e-shards",
-                          "zh-CN/ci/release-validation/package-acceptance",
-                          "zh-CN/ci/release-validation/install-smoke-and-docker-e2e",
-                          "zh-CN/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "zh-CN/ci/scheduled-workflows",
-                      "zh-CN/ci/local-proof"
-                    ]
-                  },
                   "zh-CN/help/scripts",
                   "zh-CN/concepts/qa-e2e-automation",
                   {
@@ -6243,11 +6267,7 @@
                       "zh-TW/channels/slack/enterprise-grid",
                       "zh-TW/channels/slack/manifest-and-scopes",
                       "zh-TW/channels/slack/access-control",
-                      "zh-TW/channels/slack/threads-and-sessions",
-                      "zh-TW/channels/slack/messaging",
-                      "zh-TW/channels/slack/media",
-                      "zh-TW/channels/slack/rich-messages",
-                      "zh-TW/channels/slack/events"
+                      "zh-TW/channels/slack/messaging"
                     ]
                   },
                   "zh-TW/channels/sms",
@@ -7958,40 +7978,6 @@
               {
                 "group": "測試與 CI",
                 "pages": [
-                  "zh-TW/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "zh-TW/ci/pipeline",
-                      "zh-TW/ci/watching-runs",
-                      "zh-TW/ci/checkout",
-                      "zh-TW/ci/scope-and-routing",
-                      {
-                        "group": "範圍與路由",
-                        "pages": [
-                          "zh-TW/ci/scope-and-routing/selection",
-                          "zh-TW/ci/scope-and-routing/node-test-lanes",
-                          "zh-TW/ci/scope-and-routing/job-budgets",
-                          "zh-TW/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "zh-TW/ci/runners",
-                      "zh-TW/ci/capacity",
-                      "zh-TW/ci/release-validation",
-                      {
-                        "group": "版本驗證",
-                        "pages": [
-                          "zh-TW/ci/release-validation/full-release-validation",
-                          "zh-TW/ci/release-validation/live-and-e2e-shards",
-                          "zh-TW/ci/release-validation/package-acceptance",
-                          "zh-TW/ci/release-validation/install-smoke-and-docker-e2e",
-                          "zh-TW/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "zh-TW/ci/scheduled-workflows",
-                      "zh-TW/ci/local-proof"
-                    ]
-                  },
                   "zh-TW/help/scripts",
                   "zh-TW/concepts/qa-e2e-automation",
                   {
@@ -8310,11 +8296,7 @@
                       "ja-JP/channels/slack/enterprise-grid",
                       "ja-JP/channels/slack/manifest-and-scopes",
                       "ja-JP/channels/slack/access-control",
-                      "ja-JP/channels/slack/threads-and-sessions",
-                      "ja-JP/channels/slack/messaging",
-                      "ja-JP/channels/slack/media",
-                      "ja-JP/channels/slack/rich-messages",
-                      "ja-JP/channels/slack/events"
+                      "ja-JP/channels/slack/messaging"
                     ]
                   },
                   "ja-JP/channels/sms",
@@ -10025,40 +10007,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "ja-JP/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "ja-JP/ci/pipeline",
-                      "ja-JP/ci/watching-runs",
-                      "ja-JP/ci/checkout",
-                      "ja-JP/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "ja-JP/ci/scope-and-routing/selection",
-                          "ja-JP/ci/scope-and-routing/node-test-lanes",
-                          "ja-JP/ci/scope-and-routing/job-budgets",
-                          "ja-JP/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "ja-JP/ci/runners",
-                      "ja-JP/ci/capacity",
-                      "ja-JP/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "ja-JP/ci/release-validation/full-release-validation",
-                          "ja-JP/ci/release-validation/live-and-e2e-shards",
-                          "ja-JP/ci/release-validation/package-acceptance",
-                          "ja-JP/ci/release-validation/install-smoke-and-docker-e2e",
-                          "ja-JP/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "ja-JP/ci/scheduled-workflows",
-                      "ja-JP/ci/local-proof"
-                    ]
-                  },
                   "ja-JP/help/scripts",
                   "ja-JP/concepts/qa-e2e-automation",
                   {
@@ -10377,11 +10325,7 @@
                       "es/channels/slack/enterprise-grid",
                       "es/channels/slack/manifest-and-scopes",
                       "es/channels/slack/access-control",
-                      "es/channels/slack/threads-and-sessions",
-                      "es/channels/slack/messaging",
-                      "es/channels/slack/media",
-                      "es/channels/slack/rich-messages",
-                      "es/channels/slack/events"
+                      "es/channels/slack/messaging"
                     ]
                   },
                   "es/channels/sms",
@@ -12092,40 +12036,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "es/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "es/ci/pipeline",
-                      "es/ci/watching-runs",
-                      "es/ci/checkout",
-                      "es/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "es/ci/scope-and-routing/selection",
-                          "es/ci/scope-and-routing/node-test-lanes",
-                          "es/ci/scope-and-routing/job-budgets",
-                          "es/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "es/ci/runners",
-                      "es/ci/capacity",
-                      "es/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "es/ci/release-validation/full-release-validation",
-                          "es/ci/release-validation/live-and-e2e-shards",
-                          "es/ci/release-validation/package-acceptance",
-                          "es/ci/release-validation/install-smoke-and-docker-e2e",
-                          "es/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "es/ci/scheduled-workflows",
-                      "es/ci/local-proof"
-                    ]
-                  },
                   "es/help/scripts",
                   "es/concepts/qa-e2e-automation",
                   {
@@ -12444,11 +12354,7 @@
                       "pt-BR/channels/slack/enterprise-grid",
                       "pt-BR/channels/slack/manifest-and-scopes",
                       "pt-BR/channels/slack/access-control",
-                      "pt-BR/channels/slack/threads-and-sessions",
-                      "pt-BR/channels/slack/messaging",
-                      "pt-BR/channels/slack/media",
-                      "pt-BR/channels/slack/rich-messages",
-                      "pt-BR/channels/slack/events"
+                      "pt-BR/channels/slack/messaging"
                     ]
                   },
                   "pt-BR/channels/sms",
@@ -14159,40 +14065,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "pt-BR/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "pt-BR/ci/pipeline",
-                      "pt-BR/ci/watching-runs",
-                      "pt-BR/ci/checkout",
-                      "pt-BR/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "pt-BR/ci/scope-and-routing/selection",
-                          "pt-BR/ci/scope-and-routing/node-test-lanes",
-                          "pt-BR/ci/scope-and-routing/job-budgets",
-                          "pt-BR/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "pt-BR/ci/runners",
-                      "pt-BR/ci/capacity",
-                      "pt-BR/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "pt-BR/ci/release-validation/full-release-validation",
-                          "pt-BR/ci/release-validation/live-and-e2e-shards",
-                          "pt-BR/ci/release-validation/package-acceptance",
-                          "pt-BR/ci/release-validation/install-smoke-and-docker-e2e",
-                          "pt-BR/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "pt-BR/ci/scheduled-workflows",
-                      "pt-BR/ci/local-proof"
-                    ]
-                  },
                   "pt-BR/help/scripts",
                   "pt-BR/concepts/qa-e2e-automation",
                   {
@@ -14511,11 +14383,7 @@
                       "ko/channels/slack/enterprise-grid",
                       "ko/channels/slack/manifest-and-scopes",
                       "ko/channels/slack/access-control",
-                      "ko/channels/slack/threads-and-sessions",
-                      "ko/channels/slack/messaging",
-                      "ko/channels/slack/media",
-                      "ko/channels/slack/rich-messages",
-                      "ko/channels/slack/events"
+                      "ko/channels/slack/messaging"
                     ]
                   },
                   "ko/channels/sms",
@@ -16226,40 +16094,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "ko/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "ko/ci/pipeline",
-                      "ko/ci/watching-runs",
-                      "ko/ci/checkout",
-                      "ko/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "ko/ci/scope-and-routing/selection",
-                          "ko/ci/scope-and-routing/node-test-lanes",
-                          "ko/ci/scope-and-routing/job-budgets",
-                          "ko/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "ko/ci/runners",
-                      "ko/ci/capacity",
-                      "ko/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "ko/ci/release-validation/full-release-validation",
-                          "ko/ci/release-validation/live-and-e2e-shards",
-                          "ko/ci/release-validation/package-acceptance",
-                          "ko/ci/release-validation/install-smoke-and-docker-e2e",
-                          "ko/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "ko/ci/scheduled-workflows",
-                      "ko/ci/local-proof"
-                    ]
-                  },
                   "ko/help/scripts",
                   "ko/concepts/qa-e2e-automation",
                   {
@@ -16578,11 +16412,7 @@
                       "de/channels/slack/enterprise-grid",
                       "de/channels/slack/manifest-and-scopes",
                       "de/channels/slack/access-control",
-                      "de/channels/slack/threads-and-sessions",
-                      "de/channels/slack/messaging",
-                      "de/channels/slack/media",
-                      "de/channels/slack/rich-messages",
-                      "de/channels/slack/events"
+                      "de/channels/slack/messaging"
                     ]
                   },
                   "de/channels/sms",
@@ -18293,40 +18123,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "de/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "de/ci/pipeline",
-                      "de/ci/watching-runs",
-                      "de/ci/checkout",
-                      "de/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "de/ci/scope-and-routing/selection",
-                          "de/ci/scope-and-routing/node-test-lanes",
-                          "de/ci/scope-and-routing/job-budgets",
-                          "de/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "de/ci/runners",
-                      "de/ci/capacity",
-                      "de/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "de/ci/release-validation/full-release-validation",
-                          "de/ci/release-validation/live-and-e2e-shards",
-                          "de/ci/release-validation/package-acceptance",
-                          "de/ci/release-validation/install-smoke-and-docker-e2e",
-                          "de/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "de/ci/scheduled-workflows",
-                      "de/ci/local-proof"
-                    ]
-                  },
                   "de/help/scripts",
                   "de/concepts/qa-e2e-automation",
                   {
@@ -18645,11 +18441,7 @@
                       "fr/channels/slack/enterprise-grid",
                       "fr/channels/slack/manifest-and-scopes",
                       "fr/channels/slack/access-control",
-                      "fr/channels/slack/threads-and-sessions",
-                      "fr/channels/slack/messaging",
-                      "fr/channels/slack/media",
-                      "fr/channels/slack/rich-messages",
-                      "fr/channels/slack/events"
+                      "fr/channels/slack/messaging"
                     ]
                   },
                   "fr/channels/sms",
@@ -20360,40 +20152,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "fr/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "fr/ci/pipeline",
-                      "fr/ci/watching-runs",
-                      "fr/ci/checkout",
-                      "fr/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "fr/ci/scope-and-routing/selection",
-                          "fr/ci/scope-and-routing/node-test-lanes",
-                          "fr/ci/scope-and-routing/job-budgets",
-                          "fr/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "fr/ci/runners",
-                      "fr/ci/capacity",
-                      "fr/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "fr/ci/release-validation/full-release-validation",
-                          "fr/ci/release-validation/live-and-e2e-shards",
-                          "fr/ci/release-validation/package-acceptance",
-                          "fr/ci/release-validation/install-smoke-and-docker-e2e",
-                          "fr/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "fr/ci/scheduled-workflows",
-                      "fr/ci/local-proof"
-                    ]
-                  },
                   "fr/help/scripts",
                   "fr/concepts/qa-e2e-automation",
                   {
@@ -20712,11 +20470,7 @@
                       "hi/channels/slack/enterprise-grid",
                       "hi/channels/slack/manifest-and-scopes",
                       "hi/channels/slack/access-control",
-                      "hi/channels/slack/threads-and-sessions",
-                      "hi/channels/slack/messaging",
-                      "hi/channels/slack/media",
-                      "hi/channels/slack/rich-messages",
-                      "hi/channels/slack/events"
+                      "hi/channels/slack/messaging"
                     ]
                   },
                   "hi/channels/sms",
@@ -22427,40 +22181,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "hi/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "hi/ci/pipeline",
-                      "hi/ci/watching-runs",
-                      "hi/ci/checkout",
-                      "hi/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "hi/ci/scope-and-routing/selection",
-                          "hi/ci/scope-and-routing/node-test-lanes",
-                          "hi/ci/scope-and-routing/job-budgets",
-                          "hi/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "hi/ci/runners",
-                      "hi/ci/capacity",
-                      "hi/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "hi/ci/release-validation/full-release-validation",
-                          "hi/ci/release-validation/live-and-e2e-shards",
-                          "hi/ci/release-validation/package-acceptance",
-                          "hi/ci/release-validation/install-smoke-and-docker-e2e",
-                          "hi/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "hi/ci/scheduled-workflows",
-                      "hi/ci/local-proof"
-                    ]
-                  },
                   "hi/help/scripts",
                   "hi/concepts/qa-e2e-automation",
                   {
@@ -22779,11 +22499,7 @@
                       "ar/channels/slack/enterprise-grid",
                       "ar/channels/slack/manifest-and-scopes",
                       "ar/channels/slack/access-control",
-                      "ar/channels/slack/threads-and-sessions",
-                      "ar/channels/slack/messaging",
-                      "ar/channels/slack/media",
-                      "ar/channels/slack/rich-messages",
-                      "ar/channels/slack/events"
+                      "ar/channels/slack/messaging"
                     ]
                   },
                   "ar/channels/sms",
@@ -24494,40 +24210,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "ar/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "ar/ci/pipeline",
-                      "ar/ci/watching-runs",
-                      "ar/ci/checkout",
-                      "ar/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "ar/ci/scope-and-routing/selection",
-                          "ar/ci/scope-and-routing/node-test-lanes",
-                          "ar/ci/scope-and-routing/job-budgets",
-                          "ar/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "ar/ci/runners",
-                      "ar/ci/capacity",
-                      "ar/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "ar/ci/release-validation/full-release-validation",
-                          "ar/ci/release-validation/live-and-e2e-shards",
-                          "ar/ci/release-validation/package-acceptance",
-                          "ar/ci/release-validation/install-smoke-and-docker-e2e",
-                          "ar/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "ar/ci/scheduled-workflows",
-                      "ar/ci/local-proof"
-                    ]
-                  },
                   "ar/help/scripts",
                   "ar/concepts/qa-e2e-automation",
                   {
@@ -24846,11 +24528,7 @@
                       "it/channels/slack/enterprise-grid",
                       "it/channels/slack/manifest-and-scopes",
                       "it/channels/slack/access-control",
-                      "it/channels/slack/threads-and-sessions",
-                      "it/channels/slack/messaging",
-                      "it/channels/slack/media",
-                      "it/channels/slack/rich-messages",
-                      "it/channels/slack/events"
+                      "it/channels/slack/messaging"
                     ]
                   },
                   "it/channels/sms",
@@ -26561,40 +26239,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "it/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "it/ci/pipeline",
-                      "it/ci/watching-runs",
-                      "it/ci/checkout",
-                      "it/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "it/ci/scope-and-routing/selection",
-                          "it/ci/scope-and-routing/node-test-lanes",
-                          "it/ci/scope-and-routing/job-budgets",
-                          "it/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "it/ci/runners",
-                      "it/ci/capacity",
-                      "it/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "it/ci/release-validation/full-release-validation",
-                          "it/ci/release-validation/live-and-e2e-shards",
-                          "it/ci/release-validation/package-acceptance",
-                          "it/ci/release-validation/install-smoke-and-docker-e2e",
-                          "it/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "it/ci/scheduled-workflows",
-                      "it/ci/local-proof"
-                    ]
-                  },
                   "it/help/scripts",
                   "it/concepts/qa-e2e-automation",
                   {
@@ -26913,11 +26557,7 @@
                       "vi/channels/slack/enterprise-grid",
                       "vi/channels/slack/manifest-and-scopes",
                       "vi/channels/slack/access-control",
-                      "vi/channels/slack/threads-and-sessions",
-                      "vi/channels/slack/messaging",
-                      "vi/channels/slack/media",
-                      "vi/channels/slack/rich-messages",
-                      "vi/channels/slack/events"
+                      "vi/channels/slack/messaging"
                     ]
                   },
                   "vi/channels/sms",
@@ -28628,40 +28268,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "vi/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "vi/ci/pipeline",
-                      "vi/ci/watching-runs",
-                      "vi/ci/checkout",
-                      "vi/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "vi/ci/scope-and-routing/selection",
-                          "vi/ci/scope-and-routing/node-test-lanes",
-                          "vi/ci/scope-and-routing/job-budgets",
-                          "vi/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "vi/ci/runners",
-                      "vi/ci/capacity",
-                      "vi/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "vi/ci/release-validation/full-release-validation",
-                          "vi/ci/release-validation/live-and-e2e-shards",
-                          "vi/ci/release-validation/package-acceptance",
-                          "vi/ci/release-validation/install-smoke-and-docker-e2e",
-                          "vi/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "vi/ci/scheduled-workflows",
-                      "vi/ci/local-proof"
-                    ]
-                  },
                   "vi/help/scripts",
                   "vi/concepts/qa-e2e-automation",
                   {
@@ -28980,11 +28586,7 @@
                       "nl/channels/slack/enterprise-grid",
                       "nl/channels/slack/manifest-and-scopes",
                       "nl/channels/slack/access-control",
-                      "nl/channels/slack/threads-and-sessions",
-                      "nl/channels/slack/messaging",
-                      "nl/channels/slack/media",
-                      "nl/channels/slack/rich-messages",
-                      "nl/channels/slack/events"
+                      "nl/channels/slack/messaging"
                     ]
                   },
                   "nl/channels/sms",
@@ -30695,40 +30297,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "nl/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "nl/ci/pipeline",
-                      "nl/ci/watching-runs",
-                      "nl/ci/checkout",
-                      "nl/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "nl/ci/scope-and-routing/selection",
-                          "nl/ci/scope-and-routing/node-test-lanes",
-                          "nl/ci/scope-and-routing/job-budgets",
-                          "nl/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "nl/ci/runners",
-                      "nl/ci/capacity",
-                      "nl/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "nl/ci/release-validation/full-release-validation",
-                          "nl/ci/release-validation/live-and-e2e-shards",
-                          "nl/ci/release-validation/package-acceptance",
-                          "nl/ci/release-validation/install-smoke-and-docker-e2e",
-                          "nl/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "nl/ci/scheduled-workflows",
-                      "nl/ci/local-proof"
-                    ]
-                  },
                   "nl/help/scripts",
                   "nl/concepts/qa-e2e-automation",
                   {
@@ -31047,11 +30615,7 @@
                       "fa/channels/slack/enterprise-grid",
                       "fa/channels/slack/manifest-and-scopes",
                       "fa/channels/slack/access-control",
-                      "fa/channels/slack/threads-and-sessions",
-                      "fa/channels/slack/messaging",
-                      "fa/channels/slack/media",
-                      "fa/channels/slack/rich-messages",
-                      "fa/channels/slack/events"
+                      "fa/channels/slack/messaging"
                     ]
                   },
                   "fa/channels/sms",
@@ -32762,40 +32326,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "fa/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "fa/ci/pipeline",
-                      "fa/ci/watching-runs",
-                      "fa/ci/checkout",
-                      "fa/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "fa/ci/scope-and-routing/selection",
-                          "fa/ci/scope-and-routing/node-test-lanes",
-                          "fa/ci/scope-and-routing/job-budgets",
-                          "fa/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "fa/ci/runners",
-                      "fa/ci/capacity",
-                      "fa/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "fa/ci/release-validation/full-release-validation",
-                          "fa/ci/release-validation/live-and-e2e-shards",
-                          "fa/ci/release-validation/package-acceptance",
-                          "fa/ci/release-validation/install-smoke-and-docker-e2e",
-                          "fa/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "fa/ci/scheduled-workflows",
-                      "fa/ci/local-proof"
-                    ]
-                  },
                   "fa/help/scripts",
                   "fa/concepts/qa-e2e-automation",
                   {
@@ -33114,11 +32644,7 @@
                       "tr/channels/slack/enterprise-grid",
                       "tr/channels/slack/manifest-and-scopes",
                       "tr/channels/slack/access-control",
-                      "tr/channels/slack/threads-and-sessions",
-                      "tr/channels/slack/messaging",
-                      "tr/channels/slack/media",
-                      "tr/channels/slack/rich-messages",
-                      "tr/channels/slack/events"
+                      "tr/channels/slack/messaging"
                     ]
                   },
                   "tr/channels/sms",
@@ -34829,40 +34355,6 @@
               {
                 "group": "Test ve CI",
                 "pages": [
-                  "tr/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "tr/ci/pipeline",
-                      "tr/ci/watching-runs",
-                      "tr/ci/checkout",
-                      "tr/ci/scope-and-routing",
-                      {
-                        "group": "Kapsam ve yönlendirme",
-                        "pages": [
-                          "tr/ci/scope-and-routing/selection",
-                          "tr/ci/scope-and-routing/node-test-lanes",
-                          "tr/ci/scope-and-routing/job-budgets",
-                          "tr/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "tr/ci/runners",
-                      "tr/ci/capacity",
-                      "tr/ci/release-validation",
-                      {
-                        "group": "Sürüm doğrulaması",
-                        "pages": [
-                          "tr/ci/release-validation/full-release-validation",
-                          "tr/ci/release-validation/live-and-e2e-shards",
-                          "tr/ci/release-validation/package-acceptance",
-                          "tr/ci/release-validation/install-smoke-and-docker-e2e",
-                          "tr/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "tr/ci/scheduled-workflows",
-                      "tr/ci/local-proof"
-                    ]
-                  },
                   "tr/help/scripts",
                   "tr/concepts/qa-e2e-automation",
                   {
@@ -35181,11 +34673,7 @@
                       "uk/channels/slack/enterprise-grid",
                       "uk/channels/slack/manifest-and-scopes",
                       "uk/channels/slack/access-control",
-                      "uk/channels/slack/threads-and-sessions",
-                      "uk/channels/slack/messaging",
-                      "uk/channels/slack/media",
-                      "uk/channels/slack/rich-messages",
-                      "uk/channels/slack/events"
+                      "uk/channels/slack/messaging"
                     ]
                   },
                   "uk/channels/sms",
@@ -36896,40 +36384,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "uk/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "uk/ci/pipeline",
-                      "uk/ci/watching-runs",
-                      "uk/ci/checkout",
-                      "uk/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "uk/ci/scope-and-routing/selection",
-                          "uk/ci/scope-and-routing/node-test-lanes",
-                          "uk/ci/scope-and-routing/job-budgets",
-                          "uk/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "uk/ci/runners",
-                      "uk/ci/capacity",
-                      "uk/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "uk/ci/release-validation/full-release-validation",
-                          "uk/ci/release-validation/live-and-e2e-shards",
-                          "uk/ci/release-validation/package-acceptance",
-                          "uk/ci/release-validation/install-smoke-and-docker-e2e",
-                          "uk/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "uk/ci/scheduled-workflows",
-                      "uk/ci/local-proof"
-                    ]
-                  },
                   "uk/help/scripts",
                   "uk/concepts/qa-e2e-automation",
                   {
@@ -37248,11 +36702,7 @@
                       "id/channels/slack/enterprise-grid",
                       "id/channels/slack/manifest-and-scopes",
                       "id/channels/slack/access-control",
-                      "id/channels/slack/threads-and-sessions",
-                      "id/channels/slack/messaging",
-                      "id/channels/slack/media",
-                      "id/channels/slack/rich-messages",
-                      "id/channels/slack/events"
+                      "id/channels/slack/messaging"
                     ]
                   },
                   "id/channels/sms",
@@ -38963,40 +38413,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "id/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "id/ci/pipeline",
-                      "id/ci/watching-runs",
-                      "id/ci/checkout",
-                      "id/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "id/ci/scope-and-routing/selection",
-                          "id/ci/scope-and-routing/node-test-lanes",
-                          "id/ci/scope-and-routing/job-budgets",
-                          "id/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "id/ci/runners",
-                      "id/ci/capacity",
-                      "id/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "id/ci/release-validation/full-release-validation",
-                          "id/ci/release-validation/live-and-e2e-shards",
-                          "id/ci/release-validation/package-acceptance",
-                          "id/ci/release-validation/install-smoke-and-docker-e2e",
-                          "id/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "id/ci/scheduled-workflows",
-                      "id/ci/local-proof"
-                    ]
-                  },
                   "id/help/scripts",
                   "id/concepts/qa-e2e-automation",
                   {
@@ -39315,11 +38731,7 @@
                       "pl/channels/slack/enterprise-grid",
                       "pl/channels/slack/manifest-and-scopes",
                       "pl/channels/slack/access-control",
-                      "pl/channels/slack/threads-and-sessions",
-                      "pl/channels/slack/messaging",
-                      "pl/channels/slack/media",
-                      "pl/channels/slack/rich-messages",
-                      "pl/channels/slack/events"
+                      "pl/channels/slack/messaging"
                     ]
                   },
                   "pl/channels/sms",
@@ -41030,40 +40442,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "pl/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "pl/ci/pipeline",
-                      "pl/ci/watching-runs",
-                      "pl/ci/checkout",
-                      "pl/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "pl/ci/scope-and-routing/selection",
-                          "pl/ci/scope-and-routing/node-test-lanes",
-                          "pl/ci/scope-and-routing/job-budgets",
-                          "pl/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "pl/ci/runners",
-                      "pl/ci/capacity",
-                      "pl/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "pl/ci/release-validation/full-release-validation",
-                          "pl/ci/release-validation/live-and-e2e-shards",
-                          "pl/ci/release-validation/package-acceptance",
-                          "pl/ci/release-validation/install-smoke-and-docker-e2e",
-                          "pl/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "pl/ci/scheduled-workflows",
-                      "pl/ci/local-proof"
-                    ]
-                  },
                   "pl/help/scripts",
                   "pl/concepts/qa-e2e-automation",
                   {
@@ -41382,11 +40760,7 @@
                       "th/channels/slack/enterprise-grid",
                       "th/channels/slack/manifest-and-scopes",
                       "th/channels/slack/access-control",
-                      "th/channels/slack/threads-and-sessions",
-                      "th/channels/slack/messaging",
-                      "th/channels/slack/media",
-                      "th/channels/slack/rich-messages",
-                      "th/channels/slack/events"
+                      "th/channels/slack/messaging"
                     ]
                   },
                   "th/channels/sms",
@@ -43097,40 +42471,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "th/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "th/ci/pipeline",
-                      "th/ci/watching-runs",
-                      "th/ci/checkout",
-                      "th/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "th/ci/scope-and-routing/selection",
-                          "th/ci/scope-and-routing/node-test-lanes",
-                          "th/ci/scope-and-routing/job-budgets",
-                          "th/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "th/ci/runners",
-                      "th/ci/capacity",
-                      "th/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "th/ci/release-validation/full-release-validation",
-                          "th/ci/release-validation/live-and-e2e-shards",
-                          "th/ci/release-validation/package-acceptance",
-                          "th/ci/release-validation/install-smoke-and-docker-e2e",
-                          "th/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "th/ci/scheduled-workflows",
-                      "th/ci/local-proof"
-                    ]
-                  },
                   "th/help/scripts",
                   "th/concepts/qa-e2e-automation",
                   {
@@ -43449,11 +42789,7 @@
                       "ru/channels/slack/enterprise-grid",
                       "ru/channels/slack/manifest-and-scopes",
                       "ru/channels/slack/access-control",
-                      "ru/channels/slack/threads-and-sessions",
-                      "ru/channels/slack/messaging",
-                      "ru/channels/slack/media",
-                      "ru/channels/slack/rich-messages",
-                      "ru/channels/slack/events"
+                      "ru/channels/slack/messaging"
                     ]
                   },
                   "ru/channels/sms",
@@ -45164,40 +44500,6 @@
               {
                 "group": "Testing and CI",
                 "pages": [
-                  "ru/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "ru/ci/pipeline",
-                      "ru/ci/watching-runs",
-                      "ru/ci/checkout",
-                      "ru/ci/scope-and-routing",
-                      {
-                        "group": "Scope and routing",
-                        "pages": [
-                          "ru/ci/scope-and-routing/selection",
-                          "ru/ci/scope-and-routing/node-test-lanes",
-                          "ru/ci/scope-and-routing/job-budgets",
-                          "ru/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "ru/ci/runners",
-                      "ru/ci/capacity",
-                      "ru/ci/release-validation",
-                      {
-                        "group": "Release validation",
-                        "pages": [
-                          "ru/ci/release-validation/full-release-validation",
-                          "ru/ci/release-validation/live-and-e2e-shards",
-                          "ru/ci/release-validation/package-acceptance",
-                          "ru/ci/release-validation/install-smoke-and-docker-e2e",
-                          "ru/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "ru/ci/scheduled-workflows",
-                      "ru/ci/local-proof"
-                    ]
-                  },
                   "ru/help/scripts",
                   "ru/concepts/qa-e2e-automation",
                   {
@@ -45516,11 +44818,7 @@
                       "sv/channels/slack/enterprise-grid",
                       "sv/channels/slack/manifest-and-scopes",
                       "sv/channels/slack/access-control",
-                      "sv/channels/slack/threads-and-sessions",
-                      "sv/channels/slack/messaging",
-                      "sv/channels/slack/media",
-                      "sv/channels/slack/rich-messages",
-                      "sv/channels/slack/events"
+                      "sv/channels/slack/messaging"
                     ]
                   },
                   "sv/channels/sms",
@@ -47231,40 +46529,6 @@
               {
                 "group": "Testning och CI",
                 "pages": [
-                  "sv/ci",
-                  {
-                    "group": "CI",
-                    "pages": [
-                      "sv/ci/pipeline",
-                      "sv/ci/watching-runs",
-                      "sv/ci/checkout",
-                      "sv/ci/scope-and-routing",
-                      {
-                        "group": "Omfattning och routning",
-                        "pages": [
-                          "sv/ci/scope-and-routing/selection",
-                          "sv/ci/scope-and-routing/node-test-lanes",
-                          "sv/ci/scope-and-routing/job-budgets",
-                          "sv/ci/scope-and-routing/manual-dispatches"
-                        ]
-                      },
-                      "sv/ci/runners",
-                      "sv/ci/capacity",
-                      "sv/ci/release-validation",
-                      {
-                        "group": "Utgåvevalidering",
-                        "pages": [
-                          "sv/ci/release-validation/full-release-validation",
-                          "sv/ci/release-validation/live-and-e2e-shards",
-                          "sv/ci/release-validation/package-acceptance",
-                          "sv/ci/release-validation/install-smoke-and-docker-e2e",
-                          "sv/ci/release-validation/plugin-prerelease"
-                        ]
-                      },
-                      "sv/ci/scheduled-workflows",
-                      "sv/ci/local-proof"
-                    ]
-                  },
                   "sv/help/scripts",
                   "sv/concepts/qa-e2e-automation",
                   {

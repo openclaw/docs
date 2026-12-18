@@ -1236,35 +1236,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Socket Mode
   - H3: HTTP Request URLs
 
-## channels/slack/events.md
-
-- Route: /channels/slack/events
-- Headings:
-  - H2: Events and operational behavior
-  - H3: Presence events
-
 ## channels/slack/manifest-and-scopes.md
 
 - Route: /channels/slack/manifest-and-scopes
 - Headings:
   - H2: Manifest and scope checklist
   - H3: Additional manifest settings
-
-## channels/slack/media.md
-
-- Route: /channels/slack/media
-- Headings:
-  - H2: Voice input
-  - H2: Media, chunking, and delivery
-  - H2: Attachment media reference
-  - H3: Downloading an attachment by file ID
-  - H3: Supported media types
-  - H3: Inbound pipeline
-  - H3: Thread-root attachment inheritance
-  - H3: Multi-attachment handling
-  - H3: Size, download, and model limits
-  - H3: Known limits
-  - H3: Related documentation
 
 ## channels/slack/messaging.md
 
@@ -1274,20 +1251,38 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Emoji (ackReaction)
   - H3: Scope (messages.ackReactionScope)
   - H2: Text streaming
+  - H3: Top-level turns
+  - H3: Native task cards
+  - H3: Block Kit and compact progress
+  - H3: Session links
+  - H3: Delivery rules
   - H3: Reasoning cards
   - H4: Continuation messages
   - H2: Typing reaction fallback
   - H2: Question buttons
   - H2: Commands and slash behavior
-
-## channels/slack/rich-messages.md
-
-- Route: /channels/slack/rich-messages
-- Headings:
+  - H2: Threading, sessions, and reply tags
+  - H3: Agent View DMs
+  - H3: Recent room history
+  - H2: Voice input
+  - H2: Media, chunking, and delivery
+  - H3: Inbound attachments
+  - H3: Outbound text and files
+  - H3: Delivery targets
+  - H2: Attachment media reference
+  - H3: Downloading an attachment by file ID
+  - H3: Supported media types
+  - H3: Inbound pipeline
+  - H3: Thread-root attachment inheritance
+  - H3: Multi-attachment handling
+  - H3: Size, download, and model limits
+  - H3: Known limits
   - H2: Native charts
   - H2: Native tables
   - H2: Plugin-owned modal submissions
   - H2: Native approvals in Slack
+  - H2: Events and operational behavior
+  - H3: Presence events
 
 ## channels/slack/setup.md
 
@@ -1297,14 +1292,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Quick setup
   - H2: User identity (post as a real person)
   - H2: Token model
-
-## channels/slack/threads-and-sessions.md
-
-- Route: /channels/slack/threads-and-sessions
-- Headings:
-  - H2: Threading, sessions, and reply tags
-  - H3: Agent View DMs
-  - H2: Recent room history
 
 ## channels/slack/transports.md
 
@@ -1690,263 +1677,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Environment variables
   - H2: Typing, reactions, and delivery acknowledgements
   - H2: Troubleshooting
-  - H2: Related
-
-## ci.md
-
-- Route: /ci
-- Headings:
-  - H2: Where each section moved
-  - H2: Related
-  - H2: Adaptive observation pilot
-
-## ci/adaptive-testing.md
-
-- Route: /ci/adaptive-testing
-- Headings:
-  - H1: Adaptive CI experiments
-  - H2: Export observations
-  - H2: Observation pilot
-  - H3: Published prior snapshots
-  - H3: Owned model rankings
-  - H2: Current coverage
-  - H3: Qualified Markdown skipping pilot
-  - H2: Plan in shadow mode
-  - H2: Evaluate recorded decisions
-  - H2: Estimate cost and compute savings
-  - H2: Declared file inputs
-  - H2: Optional Jev ranking experiment
-
-## ci/capacity.md
-
-- Route: /ci/capacity
-- Headings:
-  - H2: Boat start admission
-  - H2: Runner registration budget
-  - H2: Vitest worker sizing
-  - H3: Fixed job preparation
-  - H3: Worker ceilings
-  - H2: Owner-path and release coverage
-  - H2: Measured shard weights
-  - H2: Bounded hybrid hosted offload
-  - H2: Related
-
-## ci/checkout.md
-
-- Route: /ci/checkout
-- Headings:
-  - H2: Checkout ownership
-  - H2: Preflight materialization
-  - H2: Related
-
-## ci/local-proof.md
-
-- Route: /ci/local-proof
-- Headings:
-  - H2: Local equivalents
-  - H3: Independent full-check stages
-  - H3: Delegating changed compilers in CI
-  - H3: Opt-in compiler evidence
-  - H2: Workflow lint tools
-  - H2: Repository checks
-  - H2: Local check gates and changed routing
-  - H3: Assertion inventory reports
-  - H3: Config schema hash
-  - H2: Testbox validation
-  - H2: Related
-
-## ci/pipeline.md
-
-- Route: /ci/pipeline
-- Headings:
-  - H2: Pipeline overview
-  - H3: Test runtime selection
-  - H3: Node execution and runtime compatibility
-  - H3: iOS simulator evidence
-  - H3: macOS Swift phases
-  - H2: Security review checks
-  - H3: Enable enforcement after deployment
-  - H2: Job ordering and failure reporting
-  - H2: Control UI assets
-  - H2: Related
-
-## ci/release-validation.md
-
-- Route: /ci/release-validation
-- Headings:
-  - H2: Where each section moved
-  - H2: Related
-
-## ci/release-validation/full-release-validation.md
-
-- Route: /ci/release-validation/full-release-validation
-- Headings:
-  - H2: Mobile store releases
-  - H2: Full Release Validation
-  - H3: Choose and freeze the run
-  - H3: Coverage and runners
-  - H3: Publish qualified artifacts
-  - H3: Dispatch and recover
-
-## ci/release-validation/install-smoke-and-docker-e2e.md
-
-- Route: /ci/release-validation/install-smoke-and-docker-e2e
-- Headings:
-  - H2: Install smoke
-  - H2: Local Docker E2E
-  - H3: Tunables
-  - H3: Reusable live/E2E workflow
-  - H3: Release-path chunks
-
-## ci/release-validation/live-and-e2e-shards.md
-
-- Route: /ci/release-validation/live-and-e2e-shards
-- Headings:
-  - H2: Live and E2E shards
-  - H3: Z.AI credentials
-  - H3: Native live execution
-  - H2: Frozen native clients against candidate source
-
-## ci/release-validation/package-acceptance.md
-
-- Route: /ci/release-validation/package-acceptance
-- Headings:
-  - H2: Package Acceptance
-  - H3: Jobs
-  - H3: Installed package tree
-  - H3: Candidate sources
-  - H3: Suite profiles
-  - H3: Legacy compatibility windows
-  - H3: Examples
-
-## ci/release-validation/plugin-prerelease.md
-
-- Route: /ci/release-validation/plugin-prerelease
-- Headings:
-  - H2: Plugin Prerelease
-
-## ci/routing-costs.md
-
-- Route: /ci/routing-costs
-- Headings:
-  - H2: Blacksmith physical allocation
-  - H2: Routing from measured wall time
-  - H3: Telegram process overlap
-  - H2: Hosted assignment on the critical path
-  - H2: Compiler planning queue
-  - H2: Repository checks and Node tests
-  - H2: RunsOn remains unqualified
-  - H2: Packing and cost arithmetic
-  - H2: Measured compact packing
-  - H3: Native calibration
-  - H3: Current inventory
-  - H2: Whole-run acceptance
-
-## ci/runners.md
-
-- Route: /ci/runners
-- Headings:
-  - H2: Runners
-  - H3: Testbox spending limits
-  - H3: CI runner routing
-  - H3: Windows dependency-cache experiment
-  - H3: Android release runner
-  - H3: Blacksmith runner capacity
-  - H3: Runner backend modes
-  - H3: Android Store routing
-  - H3: Hourly plugin routing
-  - H3: Boat build qualification
-  - H3: Scheduled Android CodeQL routing
-  - H3: RunsOn qualification
-  - H3: Hybrid hosted assignment guard
-  - H2: Related
-
-## ci/scheduled-workflows.md
-
-- Route: /ci/scheduled-workflows
-- Headings:
-  - H2: PR vs hourly vs release
-  - H2: Hourly main CI
-  - H3: Restore per-push CI
-  - H3: What stays on pushes
-  - H2: Weekly mobile store releases
-  - H2: Nightly Full Release Validation
-  - H2: OpenClaw Performance
-  - H3: Gateway concurrency benchmark
-  - H3: Vitest paired benchmark
-  - H4: Node compile-cache diagnostic qualification
-  - H4: Prepared workload disabled control
-  - H4: Prepared workload cache controls
-  - H4: Admit prepared workload qualification
-  - H4: Qualified paired measurements
-  - H2: Security Review reconciler
-  - H2: QA Lab
-  - H2: OpenGrep
-  - H2: CodeQL
-  - H3: Security categories
-  - H3: Platform-specific security shards
-  - H3: Critical Quality categories
-  - H2: Maintenance workflows
-  - H3: PR CI Sweeper
-  - H3: Comment automation
-  - H3: Dependency Audit
-  - H3: Docs Sync Publish Repo
-  - H3: Docs Agent
-  - H3: Duplicate PRs After Merge
-  - H3: Update Migration
-  - H2: ClawSweeper activity forwarding
-  - H3: Barnacle inactivity lifecycle
-  - H2: Related
-
-## ci/scope-and-routing.md
-
-- Route: /ci/scope-and-routing
-- Headings:
-  - H2: Where each section moved
-  - H2: Related
-
-## ci/scope-and-routing/job-budgets.md
-
-- Route: /ci/scope-and-routing/job-budgets
-- Headings:
-  - H2: Android matrix
-
-## ci/scope-and-routing/manual-dispatches.md
-
-- Route: /ci/scope-and-routing/manual-dispatches
-- Headings:
-  - H2: Manual dispatches
-  - H3: Windows Testbox Check
-  - H4: Installed Scheduled Task upgrades
-  - H4: Exact Windows test replay
-  - H4: Installed repair-worker compatibility and cleanup
-  - H4: Installed Gateway startup measurements
-
-## ci/scope-and-routing/node-test-lanes.md
-
-- Route: /ci/scope-and-routing/node-test-lanes
-- Headings: none
-
-## ci/scope-and-routing/selection.md
-
-- Route: /ci/scope-and-routing/selection
-- Headings:
-  - H2: Scope and routing
-  - H3: PR vs hourly vs release
-  - H3: Published-driver update cell
-  - H2: Process proof tier
-
-## ci/watching-runs.md
-
-- Route: /ci/watching-runs
-- Headings:
-  - H2: Spotting a possible main break
-  - H2: Lint phase timings
-  - H2: Watching pull request CI
-  - H3: Fix failed tests locally
-  - H3: Recover an existing PR run first
-  - H2: PR context and evidence
-  - H2: Adaptive test observations
   - H2: Related
 
 ## cli/acp.md
