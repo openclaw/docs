@@ -1814,6 +1814,16 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Size and performance
   - H2: Related
 
+## cli/browser-files-state-debugging.md
+
+- Route: /cli/browser-files-state-debugging
+- Headings:
+  - H1: openclaw browser: files, state, and debugging
+  - H2: Files and dialogs
+  - H2: State and storage
+  - H2: Debugging
+  - H2: Related
+
 ## cli/browser.md
 
 - Route: /cli/browser
@@ -1829,8 +1839,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Chrome extension relay
   - H2: Tabs
   - H2: Snapshot / screenshot / actions
-  - H2: State and storage
-  - H2: Debugging
   - H2: Existing Chrome via MCP
   - H2: Remote browser control (node host proxy)
   - H2: Related
@@ -6177,7 +6185,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/security/browser-control
 - Headings:
   - H2: Browser control risks
-  - H3: Browser SSRF policy (strict by default)
+  - H2: Control API authentication
+  - H2: Remote CDP credentials
+  - H2: Local preview access
+  - H2: Browser SSRF policy (strict by default)
 
 ## gateway/security/dependency-locking.md
 
@@ -8592,195 +8603,35 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Troubleshooting
   - H2: Related
 
-## plugins/codex-harness-reference.md
-
-- Route: /plugins/codex-harness-reference
-- Headings:
-  - H2: Plugin config surface
-  - H2: Where each section moved
-  - H3: Codex session catalog and supervision
-  - H3: Codex app-server transport
-  - H3: Codex approval and sandbox modes
-  - H3: Codex auth and environment isolation
-  - H3: Codex dynamic tools
-  - H3: Codex timeouts and turn settlement
-  - H3: Codex model discovery
-  - H3: Codex restricted turns
-  - H3: Codex workspace bootstrap files
-  - H2: Related
-
-## plugins/codex-harness-reference/app-server-transport.md
-
-- Route: /plugins/codex-harness-reference/app-server-transport
-- Headings:
-  - H2: App-server transport
-  - H3: Newer installed Codex
-  - H2: Environment overrides
-
-## plugins/codex-harness-reference/approval-and-sandbox.md
-
-- Route: /plugins/codex-harness-reference/approval-and-sandbox
-- Headings:
-  - H2: Approval and sandbox modes
-  - H3: Linux: Codex tools fail before the command starts
-  - H2: Sandboxed native execution
-
-## plugins/codex-harness-reference/auth.md
-
-- Route: /plugins/codex-harness-reference/auth
-- Headings:
-  - H2: Auth and environment isolation
-  - H2: Custom providers with native command auth
-  - H2: Upgrading from 2026.9.4 with Codex sign-in
-
-## plugins/codex-harness-reference/dynamic-tools.md
-
-- Route: /plugins/codex-harness-reference/dynamic-tools
-- Headings:
-  - H2: Dynamic tools
-  - H2: Direct tools for a strict endpoint
-  - H2: Protected conversation continuity
-
-## plugins/codex-harness-reference/model-discovery.md
-
-- Route: /plugins/codex-harness-reference/model-discovery
-- Headings:
-  - H2: Model discovery
-
-## plugins/codex-harness-reference/restricted-turns.md
-
-- Route: /plugins/codex-harness-reference/restricted-turns
-- Headings:
-  - H2: Restricted turns
-
-## plugins/codex-harness-reference/supervision.md
-
-- Route: /plugins/codex-harness-reference/supervision
-- Headings:
-  - H2: Supervision
-
-## plugins/codex-harness-reference/timeouts.md
-
-- Route: /plugins/codex-harness-reference/timeouts
-- Headings:
-  - H2: Timeouts
-  - H3: Session catalog reads
-  - H3: Turn execution and settlement
-
-## plugins/codex-harness-reference/workspace-bootstrap-files.md
-
-- Route: /plugins/codex-harness-reference/workspace-bootstrap-files
-- Headings:
-  - H2: Workspace bootstrap files
-  - H3: Skills, persona, and memory on the thread
-
-## plugins/codex-harness-runtime.md
-
-- Route: /plugins/codex-harness-runtime
-- Headings:
-  - H2: Overview
-  - H2: Media and delivery
-  - H2: Where each section moved
-  - H3: Codex process recovery
-  - H3: Codex thread bindings and supervision
-  - H3: Codex replies and final answers
-  - H3: Codex hook boundaries
-  - H3: Codex sandbox process streaming
-  - H3: Codex runtime v1 support contract
-  - H3: Codex native permissions and elicitations
-  - H3: Codex queue steering and feedback upload
-  - H3: Codex compaction and transcript mirror
-  - H2: Related
-
-## plugins/codex-harness-runtime/compaction.md
-
-- Route: /plugins/codex-harness-runtime/compaction
-- Headings:
-  - H2: Compaction and transcript mirror
-
-## plugins/codex-harness-runtime/hooks.md
-
-- Route: /plugins/codex-harness-runtime/hooks
-- Headings:
-  - H2: Hook boundaries
-  - H2: Remote native hook callbacks
-
-## plugins/codex-harness-runtime/permissions.md
-
-- Route: /plugins/codex-harness-runtime/permissions
-- Headings:
-  - H2: Native permissions and MCP elicitations
-  - H2: Async questions
-
-## plugins/codex-harness-runtime/queue-and-feedback.md
-
-- Route: /plugins/codex-harness-runtime/queue-and-feedback
-- Headings:
-  - H2: Queue steering
-  - H2: Configuration and policy warnings
-  - H2: Diagnostic-log warnings
-  - H2: Codex feedback upload
-
-## plugins/codex-harness-runtime/recovery.md
-
-- Route: /plugins/codex-harness-runtime/recovery
-- Headings:
-  - H2: Timed-out model discovery
-  - H2: Recovery after a hard Gateway stop
-
-## plugins/codex-harness-runtime/replies.md
-
-- Route: /plugins/codex-harness-runtime/replies
-- Headings:
-  - H2: Visible replies and scheduled turns
-  - H2: Attachments in a remote workspace
-  - H2: Final answers after settled tool work
-
-## plugins/codex-harness-runtime/sandbox-streaming.md
-
-- Route: /plugins/codex-harness-runtime/sandbox-streaming
-- Headings:
-  - H2: Experimental sandbox process streaming
-
-## plugins/codex-harness-runtime/threads.md
-
-- Route: /plugins/codex-harness-runtime/threads
-- Headings:
-  - H2: Thread bindings and model changes
-  - H2: Supervision and safe continuation
-
-## plugins/codex-harness-runtime/v1-support-contract.md
-
-- Route: /plugins/codex-harness-runtime/v1-support-contract
-- Headings:
-  - H2: V1 support contract
-
 ## plugins/codex-harness.md
 
 - Route: /plugins/codex-harness
 - Headings:
-  - H2: Shared output projection
-  - H3: Parent-local inference connection recovery
-  - H3: Intentional yield and native interruption markers
-  - H3: Stop and cancellation
-  - H2: Saved-account usage
-  - H2: Native subagent status
-  - H2: Choosing subagent tools
   - H2: Requirements
   - H2: Quickstart
   - H2: Verify Codex runtime
+  - H2: When OpenClaw selects Codex
+  - H2: Native execution and tools
+  - H3: Gateway and node execution
+  - H3: Background commands
+  - H2: Attachments and remote workspaces
+  - H2: Threads and recovery
+  - H3: Diagnostics
+  - H2: Stop and cancellation
+  - H2: Native subagents
+  - H2: Choosing subagent tools
+  - H2: Native session catalog
+  - H2: Saved-account usage
   - H2: Luna Reserve and credit usage
-  - H2: Where each section moved
-  - H3: Run Codex on another machine
-  - H3: Codex routing and deployment
-  - H3: Codex harness configuration
-  - H3: Codex app-server policy
-  - H3: Codex plugin config fields
-  - H3: Codex commands and diagnostics
-  - H3: Codex runtime behavior
-  - H3: Native Codex state and features
-  - H3: Codex harness troubleshooting
   - H2: Related
+
+## plugins/codex-harness/app-server-transport.md
+
+- Route: /plugins/codex-harness/app-server-transport
+- Headings:
+  - H2: App-server transport
+  - H3: Newer installed Codex
+  - H2: Environment overrides
 
 ## plugins/codex-harness/app-server.md
 
@@ -8794,6 +8645,22 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Environment isolation
   - H2: Local testing env overrides
 
+## plugins/codex-harness/approval-and-sandbox.md
+
+- Route: /plugins/codex-harness/approval-and-sandbox
+- Headings:
+  - H2: Approval and sandbox modes
+  - H3: Linux: Codex tools fail before the command starts
+  - H2: Sandboxed native execution
+
+## plugins/codex-harness/auth.md
+
+- Route: /plugins/codex-harness/auth
+- Headings:
+  - H2: Auth and environment isolation
+  - H2: Custom providers with native command auth
+  - H2: Upgrading from 2026.9.4 with Codex sign-in
+
 ## plugins/codex-harness/commands.md
 
 - Route: /plugins/codex-harness/commands
@@ -8802,6 +8669,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Shared Fast mode and Codex fast mode
   - H3: Verify tool access before a Codex turn
   - H3: Inspect Codex threads locally
+
+## plugins/codex-harness/compaction.md
+
+- Route: /plugins/codex-harness/compaction
+- Headings:
+  - H2: Compaction and transcript mirror
 
 ## plugins/codex-harness/config-fields.md
 
@@ -8819,6 +8692,34 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Compaction
   - H3: Direct API long context
 
+## plugins/codex-harness/dynamic-tools.md
+
+- Route: /plugins/codex-harness/dynamic-tools
+- Headings:
+  - H2: Dynamic tools
+  - H2: Direct tools for a strict endpoint
+  - H2: Protected conversation continuity
+
+## plugins/codex-harness/hooks.md
+
+- Route: /plugins/codex-harness/hooks
+- Headings:
+  - H2: Hook boundaries
+  - H2: Remote native hook callbacks
+
+## plugins/codex-harness/instructions-and-media.md
+
+- Route: /plugins/codex-harness/instructions-and-media
+- Headings:
+  - H2: Instructions and context
+  - H2: Media and delivery
+
+## plugins/codex-harness/model-discovery.md
+
+- Route: /plugins/codex-harness/model-discovery
+- Headings:
+  - H2: Model discovery
+
 ## plugins/codex-harness/native-features.md
 
 - Route: /plugins/codex-harness/native-features
@@ -8831,12 +8732,49 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Computer Use
   - H2: Rich MCP forms
 
+## plugins/codex-harness/permissions.md
+
+- Route: /plugins/codex-harness/permissions
+- Headings:
+  - H2: Native permissions and MCP elicitations
+  - H2: Async questions
+
 ## plugins/codex-harness/placement.md
 
 - Route: /plugins/codex-harness/placement
 - Headings:
   - H2: Run Codex on a paired device
   - H2: Run Codex on a cloud worker
+
+## plugins/codex-harness/queue-and-feedback.md
+
+- Route: /plugins/codex-harness/queue-and-feedback
+- Headings:
+  - H2: Queue steering
+  - H2: Configuration and policy warnings
+  - H2: Diagnostic-log warnings
+  - H2: Codex feedback upload
+
+## plugins/codex-harness/recovery.md
+
+- Route: /plugins/codex-harness/recovery
+- Headings:
+  - H2: Timed-out model discovery
+  - H2: Recovery after a hard Gateway stop
+
+## plugins/codex-harness/replies.md
+
+- Route: /plugins/codex-harness/replies
+- Headings:
+  - H2: Visible replies and scheduled turns
+  - H2: Attachments in a remote workspace
+  - H2: Final answers after settled tool work
+
+## plugins/codex-harness/restricted-turns.md
+
+- Route: /plugins/codex-harness/restricted-turns
+- Headings:
+  - H2: Restricted turns
 
 ## plugins/codex-harness/routing.md
 
@@ -8863,6 +8801,33 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Parallel chats and thread ownership
   - H2: Runtime boundaries
 
+## plugins/codex-harness/sandbox-streaming.md
+
+- Route: /plugins/codex-harness/sandbox-streaming
+- Headings:
+  - H2: Experimental sandbox process streaming
+
+## plugins/codex-harness/supervision.md
+
+- Route: /plugins/codex-harness/supervision
+- Headings:
+  - H2: Supervision
+
+## plugins/codex-harness/threads.md
+
+- Route: /plugins/codex-harness/threads
+- Headings:
+  - H2: Thread bindings and model changes
+  - H2: Supervision and safe continuation
+
+## plugins/codex-harness/timeouts.md
+
+- Route: /plugins/codex-harness/timeouts
+- Headings:
+  - H2: Timeouts
+  - H3: Session catalog reads
+  - H3: Turn execution and settlement
+
 ## plugins/codex-harness/troubleshooting.md
 
 - Route: /plugins/codex-harness/troubleshooting
@@ -8870,6 +8835,19 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Troubleshooting
   - H3: Image-heavy conversations exceed the request-size limit
   - H2: Worker-hosted app-server
+
+## plugins/codex-harness/v1-support-contract.md
+
+- Route: /plugins/codex-harness/v1-support-contract
+- Headings:
+  - H2: V1 support contract
+
+## plugins/codex-harness/workspace-bootstrap-files.md
+
+- Route: /plugins/codex-harness/workspace-bootstrap-files
+- Headings:
+  - H2: Workspace bootstrap files
+  - H3: Skills, persona, and memory on the thread
 
 ## plugins/codex-native-plugins.md
 
@@ -15656,59 +15634,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: /act error contract
   - H3: Playwright requirement
   - H4: Docker Playwright install
-  - H2: How it works (internal)
-  - H2: CLI quick reference
   - H2: Snapshots and refs
   - H2: Browser batch CLI
   - H2: Wait power-ups
-  - H2: Debug workflows
-  - H2: JSON output
-  - H2: State and environment knobs
   - H2: Security and privacy
-  - H2: Related
-
-## tools/browser-linux-troubleshooting.md
-
-- Route: /tools/browser-linux-troubleshooting
-- Headings:
-  - H2: Problem: Failed to start Chrome CDP on port 18800
-  - H3: Root cause
-  - H3: Solution 1: install Google Chrome (recommended)
-  - H3: Solution 2: use snap Chromium in attach-only mode
-  - H3: Missing shared libraries
-  - H3: Verify the browser works
-  - H3: Config reference
-  - H2: Problem: No Chrome tabs found for profile="user"
-  - H2: Related
-
-## tools/browser-login.md
-
-- Route: /tools/browser-login
-- Headings:
-  - H2: Manual login (recommended)
-  - H2: Passkeys in headless browsers
-  - H2: Which Chrome profile is used?
-  - H2: Sandboxing: allow host browser access
-  - H2: Related
-
-## tools/browser-wsl2-windows-remote-cdp-troubleshooting.md
-
-- Route: /tools/browser-wsl2-windows-remote-cdp-troubleshooting
-- Headings:
-  - H2: Choose the right browser mode first
-  - H3: Option 1: raw remote CDP from WSL2 to Windows
-  - H3: Option 2: host-local Chrome MCP
-  - H2: Working architecture
-  - H2: Critical rule for the Control UI
-  - H2: Validate in layers
-  - H3: Layer 1: verify Chrome is serving CDP on Windows
-  - H4: Diagnose IPv4 and IPv6 before changing portproxy
-  - H3: Layer 2: verify WSL2 can reach that Windows endpoint
-  - H3: Layer 3: configure the correct browser profile
-  - H3: Layer 4: verify the Control UI layer separately
-  - H3: Layer 5: verify end-to-end browser control
-  - H2: Common misleading errors
-  - H2: Fast triage checklist
   - H2: Related
 
 ## tools/browser.md
@@ -15724,6 +15653,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/browser/agent-tools
 - Headings: none
 
+## tools/browser/chromium-browsers.md
+
+- Route: /tools/browser/chromium-browsers
+- Headings:
+  - H2: Use Brave or another Chromium-based browser
+  - H3: Try Ardia on Linux
+  - H2: Related
+
 ## tools/browser/configuration.md
 
 - Route: /tools/browser/configuration
@@ -15731,8 +15668,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Configuration
   - H3: Tab cleanup ownership
   - H3: Screenshot vision (text-only model support)
-  - H2: Use Brave or another Chromium-based browser
-  - H3: Try Ardia on Linux
 
 ## tools/browser/existing-session.md
 
@@ -15741,14 +15676,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Profiles (multi-browser)
   - H2: Existing session via Chrome DevTools MCP
   - H3: Custom Chrome MCP launch
-
-## tools/browser/isolation.md
-
-- Route: /tools/browser/isolation
-- Headings:
-  - H2: Isolation guarantees
-  - H2: Browser selection
-  - H2: Control API (optional)
 
 ## tools/browser/lightweight.md
 
@@ -15778,6 +15705,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/browser/profiles
 - Headings:
+  - H2: Sign in to sites
+  - H3: Sign in through a visible window
+  - H3: Passkeys in headless browsers
+  - H3: Sandboxed agents and the host browser
   - H2: Browser panel in the Control UI
   - H2: Browser handoff
   - H3: When to use it
@@ -15798,12 +15729,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Browser Use
   - H3: Notte
 
-## tools/browser/security.md
-
-- Route: /tools/browser/security
-- Headings:
-  - H2: Local preview access
-
 ## tools/browser/setup.md
 
 - Route: /tools/browser/setup
@@ -15822,6 +15747,20 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Inspection times out but screenshots work
   - H2: Output directory errors
   - H2: CDP startup failure vs navigation SSRF block
+  - H2: No Chrome tabs found for profile="user"
+  - H2: Linux
+  - H3: Failed to start Chrome CDP on port 18800
+  - H3: Other Linux launch failures
+  - H3: Verify the browser works
+  - H3: Config reference
+  - H2: WSL2 Gateway with Windows Chrome
+  - H3: Layer 1: Chrome serves CDP on Windows
+  - H3: Layer 2: WSL2 reaches the Windows endpoint
+  - H3: Layer 3: configure the browser profile
+  - H3: Layer 4: Control UI
+  - H3: Layer 5: end-to-end browser control
+  - H3: Misleading errors
+  - H2: Related
 
 ## tools/btw.md
 
@@ -15842,6 +15781,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H1: Chrome extension
   - H2: Requirements
   - H2: Install
+  - H3: Desktop apps
   - H2: Shared setup controller
   - H2: Use it
   - H3: Standalone direct-loopback relay
@@ -15922,22 +15862,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: TypeScript
   - H2: Security boundary
 
-## tools/code-mode/maintainers.md
-
-- Route: /tools/code-mode/maintainers
-- Headings:
-  - H2: Implementation layout
-  - H2: Validation checklist
-  - H2: E2E test plan
-  - H2: Engine performance qualification
-
 ## tools/code-mode/output.md
 
 - Route: /tools/code-mode/output
 - Headings:
   - H2: Declared output contracts
+  - H3: MCP declarations
   - H2: Input-dependent outputs
   - H2: Output API
+  - H3: Data limits
 
 ## tools/code-mode/quickstart.md
 
@@ -16055,29 +15988,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Notes
   - H2: Related
 
-## tools/exec-approvals-advanced.md
-
-- Route: /tools/exec-approvals-advanced
-- Headings:
-  - H2: Safe bins (stdin-only)
-  - H3: Argv validation and denied flags
-  - H3: Trusted binary directories
-  - H3: Shell chaining, wrappers, and multiplexers
-  - H3: Safe bins versus allowlist
-  - H2: Interpreter/runtime commands
-  - H3: Followup delivery behavior
-  - H2: Minimal scopes for third-party clients
-  - H2: Approval forwarding to chat channels
-  - H3: Plugin approval forwarding
-  - H3: Same-chat approvals on any channel
-  - H3: Native approval delivery
-  - H3: Official mobile operator apps
-  - H3: macOS IPC flow
-  - H2: FAQ
-  - H3: When would accountId and threadId be used on an approval target?
-  - H3: When approvals are sent to a session, can anyone in that session approve them?
-  - H2: Related
-
 ## tools/exec-approvals.md
 
 - Route: /tools/exec-approvals
@@ -16085,8 +15995,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Who can review session approvals
   - H2: Where it applies
   - H3: Trust model
-  - H3: Working directories in shell chains
   - H3: macOS split
+  - H3: macOS IPC flow
   - H2: Inspecting the effective policy
   - H2: Settings and storage
   - H2: Policy knobs
@@ -16104,17 +16014,32 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Session and turn shortcuts
   - H2: Allowlist (per agent)
   - H3: Restricting arguments with argPattern
+  - H3: Shell chaining, wrappers, and multiplexers
+  - H2: Safe bins (stdin-only)
+  - H3: Argv validation and denied flags
+  - H3: Trusted binary directories
+  - H3: Safe bins versus allowlist
+  - H2: Interpreter/runtime commands
   - H2: MCP tool grants
   - H2: Standing grants for automations
   - H3: What a grant covers, and when it stops
   - H3: Grant lifetime
   - H3: Listing and revoking
   - H2: Auto-allow skill CLIs
-  - H2: Safe bins and approval forwarding
   - H2: Control UI editing
   - H2: Approval flow
   - H2: Approval scope summaries
   - H2: System events and denials
+  - H3: Followup delivery behavior
+  - H2: Minimal scopes for third-party clients
+  - H2: Approval forwarding to chat channels
+  - H3: Plugin approval forwarding
+  - H3: Same-chat approvals on any channel
+  - H3: Native approval delivery
+  - H3: Official mobile operator apps
+  - H2: FAQ
+  - H3: When would accountId and threadId be used on an approval target?
+  - H3: When approvals are sent to a session, can anyone in that session approve them?
   - H2: Implications
   - H2: Related
 
@@ -16208,7 +16133,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Quick start
   - H2: Common routes
   - H2: Supported providers
-  - H2: Provider capabilities
   - H2: Tool parameters
   - H2: Configuration
   - H3: Model selection
@@ -16690,7 +16614,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/subagents/operations
 - Headings:
   - H2: Concurrency
+  - H3: Delivery backlog
   - H2: Liveness and recovery
+  - H3: Gateway restart
+  - H3: Late corrections
+  - H3: Cleanup and spawn errors
   - H2: Stopping
   - H2: Limitations
 
@@ -16944,7 +16872,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Tool parameters
   - H2: Result
   - H2: How it works
-  - H2: Progress updates
   - H2: Config
   - H2: JavaScript-rendered pages
   - H2: Firecrawl fallback
