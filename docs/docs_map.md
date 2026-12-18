@@ -12475,7 +12475,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Google AI Ultra plan
   - H2: Models
-  - H3: Gemini 4 Carbon
+  - H3: Gemini Carbon
   - H3: Other models
   - H2: Capabilities
   - H2: Thinking
