@@ -14414,7 +14414,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Headline Numbers
   - H3: Install footprint
   - H3: npm package size
-  - H2: Kova agent turn summary
+  - H2: Historical agent turn summary
   - H2: Source checks
   - H2: Install footprint audit
   - H3: Shrinkwrap boundary
