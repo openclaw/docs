@@ -10175,14 +10175,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Distribution
   - H2: Surface
 
-## plugins/reference/admin-http-rpc.md
-
-- Route: /plugins/reference/admin-http-rpc
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/advisor.md
 
 - Route: /plugins/reference/advisor
@@ -10191,22 +10183,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: How Advisor works
   - H2: Review instructions
-
-## plugins/reference/agent-guidance.md
-
-- Route: /plugins/reference/agent-guidance
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/agentsapi.md
-
-- Route: /plugins/reference/agentsapi
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
 
 ## plugins/reference/alibaba.md
 
@@ -10249,14 +10225,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/apple-fm.md
-
-- Route: /plugins/reference/apple-fm
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/arcee.md
 
 - Route: /plugins/reference/arcee
@@ -10283,14 +10251,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 ## plugins/reference/baseten.md
 
 - Route: /plugins/reference/baseten
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/beam.md
-
-- Route: /plugins/reference/beam
 - Headings:
   - H2: Distribution
   - H2: Surface
@@ -10397,14 +10357,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/cloudflare.md
-
-- Route: /plugins/reference/cloudflare
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/code-mode-quickjs.md
 
 - Route: /plugins/reference/code-mode-quickjs
@@ -10442,14 +10394,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Distribution
   - H2: Surface
-
-## plugins/reference/copilot.md
-
-- Route: /plugins/reference/copilot
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
 
 ## plugins/reference/crabbox.md
 
@@ -10576,14 +10520,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/facetime.md
-
-- Route: /plugins/reference/facetime
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/fal.md
 
 - Route: /plugins/reference/fal
@@ -10649,14 +10585,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/geolocation.md
-
-- Route: /plugins/reference/geolocation
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/github-copilot.md
 
 - Route: /plugins/reference/github-copilot
@@ -10665,25 +10593,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/github.md
-
-- Route: /plugins/reference/github
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/gmi.md
 
 - Route: /plugins/reference/gmi
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/google-meet.md
-
-- Route: /plugins/reference/google-meet
 - Headings:
   - H2: Distribution
   - H2: Surface
@@ -10785,14 +10697,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/knowledge.md
-
-- Route: /plugins/reference/knowledge
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/levanto.md
 
 - Route: /plugins/reference/levanto
@@ -10832,15 +10736,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/llama-cpp.md
-
-- Route: /plugins/reference/llama-cpp
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Managed text models
-  - H2: Related docs
-
 ## plugins/reference/llm-task.md
 
 - Route: /plugins/reference/llm-task
@@ -10870,14 +10765,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Distribution
   - H2: Surface
-
-## plugins/reference/logbook.md
-
-- Route: /plugins/reference/logbook
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
 
 ## plugins/reference/longcat.md
 
@@ -10910,36 +10797,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Distribution
   - H2: Surface
 
-## plugins/reference/mcp-relay.md
-
-- Route: /plugins/reference/mcp-relay
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/memory-core.md
 
 - Route: /plugins/reference/memory-core
 - Headings:
   - H2: Distribution
   - H2: Surface
-
-## plugins/reference/memory-lancedb.md
-
-- Route: /plugins/reference/memory-lancedb
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/memory-wiki.md
-
-- Route: /plugins/reference/memory-wiki
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
 
 ## plugins/reference/meta.md
 
@@ -11013,14 +10876,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/muse.md
-
-- Route: /plugins/reference/muse
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/mxc.md
 
 - Route: /plugins/reference/mxc
@@ -11068,14 +10923,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/oc-path.md
-
-- Route: /plugins/reference/oc-path
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/ollama.md
 
 - Route: /plugins/reference/ollama
@@ -11087,22 +10934,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 ## plugins/reference/omlx.md
 
 - Route: /plugins/reference/omlx
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/onepassword.md
-
-- Route: /plugins/reference/onepassword
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/onnx.md
-
-- Route: /plugins/reference/onnx
 - Headings:
   - H2: Distribution
   - H2: Surface
@@ -11283,14 +11114,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/session-share.md
-
-- Route: /plugins/reference/session-share
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/sglang.md
 
 - Route: /plugins/reference/sglang
@@ -11314,14 +11137,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Distribution
   - H2: Surface
 
-## plugins/reference/slack-huddles.md
-
-- Route: /plugins/reference/slack-huddles
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/slack.md
 
 - Route: /plugins/reference/slack
@@ -11341,14 +11156,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 ## plugins/reference/stepfun.md
 
 - Route: /plugins/reference/stepfun
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/subq.md
-
-- Route: /plugins/reference/subq
 - Headings:
   - H2: Distribution
   - H2: Surface
@@ -11381,22 +11188,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 ## plugins/reference/tavily.md
 
 - Route: /plugins/reference/tavily
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/team-reports.md
-
-- Route: /plugins/reference/team-reports
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/teams-meetings.md
-
-- Route: /plugins/reference/teams-meetings
 - Headings:
   - H2: Distribution
   - H2: Surface
@@ -11458,22 +11249,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/typesafe.md
-
-- Route: /plugins/reference/typesafe
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/vault.md
-
-- Route: /plugins/reference/vault
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/venice.md
 
 - Route: /plugins/reference/venice
@@ -11501,14 +11276,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 ## plugins/reference/vllm.md
 
 - Route: /plugins/reference/vllm
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/voice-call.md
-
-- Route: /plugins/reference/voice-call
 - Headings:
   - H2: Distribution
   - H2: Surface
@@ -11552,14 +11319,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/reference/workboard.md
-
-- Route: /plugins/reference/workboard
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
 ## plugins/reference/x.md
 
 - Route: /plugins/reference/x
@@ -11595,22 +11354,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 ## plugins/reference/zalo.md
 
 - Route: /plugins/reference/zalo
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/zalouser.md
-
-- Route: /plugins/reference/zalouser
-- Headings:
-  - H2: Distribution
-  - H2: Surface
-  - H2: Related docs
-
-## plugins/reference/zoom-meetings.md
-
-- Route: /plugins/reference/zoom-meetings
 - Headings:
   - H2: Distribution
   - H2: Surface
