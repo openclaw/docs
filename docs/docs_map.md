@@ -11897,6 +11897,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-migration/removal-timeline
 - Headings:
   - H2: Removal timeline
+  - H2: Retired surfaces
 
 ## plugins/sdk-migration/removed-surfaces.md
 
@@ -12123,16 +12124,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /plugins/sdk-runtime
 - Headings:
+  - H2: Runtime namespaces
   - H2: Resource profile
   - H2: Settled agent lifecycle events
   - H2: Exec approval waits
   - H2: Reply session initialization conflicts
   - H2: Module loading and host identity
-  - H2: What each page covers
-  - H2: Runtime namespaces
-  - H3: Session forks
-  - H4: Tool-free forks
-  - H4: Forked turns with plugin tools
+  - H2: Session forks
+  - H3: Tool-free forks
+  - H3: Forked turns with plugin tools
   - H2: Skill usage
   - H2: Storing runtime references
   - H2: Plugin lifecycle and cleanup
@@ -12142,22 +12142,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Instance-bound background context
   - H3: Background session notices
   - H3: Memory runtime replacement
-  - H2: Browser meeting transport builders
-  - H2: Browser meeting configuration
-  - H2: Browser meeting status ownership
-  - H2: Browser meeting participation
-  - H2: Worker provider allocation authority
-  - H2: Harness request-policy denials
-  - H2: Harness runtime updates
-  - H2: Harness execution identity
+  - H2: Storage helpers
+  - H2: Browser meeting plugins
+  - H3: Browser meeting participation
+  - H2: Worker providers
+  - H3: Worker provisioning status
+  - H2: Setup secret egress
+  - H2: Agent harness errors
+  - H2: Other helpers
   - H2: Other top-level api fields
   - H2: Where each section moved
   - H2: Related
-  - H2: Decision model runtime
-  - H2: Setup secret egress
-  - H3: Bounded stale reads
-  - H3: Worker provisioning status
-  - H2: Runtime schema validation
 
 ## plugins/sdk-runtime/agent.md
 
@@ -12235,7 +12230,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-runtime/media
 - Headings:
   - H2: FFmpeg command discovery
-  - H2: Realtime voice playback
   - H2: Media and generation namespaces
 
 ## plugins/sdk-runtime/models.md
@@ -12595,22 +12589,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /providers/anthropic
 - Headings:
   - H2: Choose a model route
-  - H2: Claude Haiku 5.5
-  - H2: Usage and cost tracking
   - H2: Getting started
-  - H2: Use Claude Opus 5.5
-  - H2: Use Claude Sonnet 5.5
-  - H2: Use Claude Fable 5.1
-  - H3: Tool calls and retained thinking
-  - H2: Claude sessions across computers
-  - H2: Live model discovery
+  - H2: Usage and cost tracking
+  - H2: Models
   - H2: Thinking defaults (Claude 5.5, 5, 4.8, and 4.6)
+  - H3: Tool calls and retained thinking
+  - H2: Live model discovery
   - H2: Safety refusal fallback (Claude Opus, Sonnet 5.5, and Fable)
-  - H3: Why this exists
-  - H3: How it works
-  - H3: Observability and billing
-  - H3: Scope
   - H2: Prompt caching
+  - H2: Claude sessions across computers
   - H2: Advanced configuration
   - H2: Troubleshooting
   - H2: Related
@@ -13435,7 +13422,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Authentication and headers
   - H2: Advanced configuration
   - H2: Related
-  - H2: Routing variants
 
 ## providers/particle.md
 
@@ -13654,7 +13640,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Legacy fast-mode compatibility
   - H3: Legacy compatibility and moving aliases
   - H2: Features
-  - H2: Live testing
   - H2: Related
 
 ## providers/xiaomi.md
