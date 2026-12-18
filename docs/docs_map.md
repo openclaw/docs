@@ -6056,35 +6056,35 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Slow first search after a bulk import
   - H2: Roll back to SQLite
 
+## gateway/prometheus-metrics.md
+
+- Route: /gateway/prometheus-metrics
+- Headings: none
+
 ## gateway/prometheus.md
 
 - Route: /gateway/prometheus
 - Headings:
   - H2: Quick start
-  - H2: Metrics exported
-  - H3: Model-call errors
-  - H3: Outbound HTTP bodies
-  - H3: HTTP cancellations
+  - H2: Key metrics
+  - H3: Sessions and active work
+  - H3: Model calls
+  - H3: Runtime identity
+  - H3: Gateway RPC timing
+  - H3: Request attribution
+  - H3: WebSocket events
   - H3: Worktree preparation
   - H3: Control UI documents
   - H3: Session diff stages
   - H3: Chat startup stages
   - H3: Catalog list stages
-  - H3: Current sessions and work
-  - H3: Runtime identity
   - H3: Event-loop observation windows
-  - H3: Main-thread stall attribution
-  - H3: Worker request queues
-  - H3: Agent run registry
-  - H3: Agent cleanup settlement
-  - H3: Turn object retention
-  - H3: Memory and process churn
-  - H4: Heap headroom and a sustained-pressure alert
-  - H4: Memory samples and worker coverage
-  - H3: Pool worker task and GC totals
   - H3: Garbage collection duration
+  - H3: Memory and workers
+  - H3: Heap headroom and a sustained-pressure alert
   - H2: Plugin metric families
   - H2: Label policy
+  - H3: Series cap and overflow
   - H2: PromQL recipes
   - H2: Choosing between Prometheus and OpenTelemetry export
   - H2: Troubleshooting

@@ -2875,6 +2875,7 @@
                         ]
                       },
                       "gateway/prometheus",
+                      "gateway/prometheus-metrics",
                       "gateway/logging",
                       "gateway/diagnostics",
                       "gateway/troubleshooting",
@@ -4975,6 +4976,7 @@
                         ]
                       },
                       "zh-CN/gateway/prometheus",
+                      "zh-CN/gateway/prometheus-metrics",
                       "zh-CN/gateway/logging",
                       "zh-CN/gateway/diagnostics",
                       "zh-CN/gateway/troubleshooting",
@@ -7075,6 +7077,7 @@
                         ]
                       },
                       "zh-TW/gateway/prometheus",
+                      "zh-TW/gateway/prometheus-metrics",
                       "zh-TW/gateway/logging",
                       "zh-TW/gateway/diagnostics",
                       "zh-TW/gateway/troubleshooting",
@@ -9175,6 +9178,7 @@
                         ]
                       },
                       "ja-JP/gateway/prometheus",
+                      "ja-JP/gateway/prometheus-metrics",
                       "ja-JP/gateway/logging",
                       "ja-JP/gateway/diagnostics",
                       "ja-JP/gateway/troubleshooting",
@@ -11275,6 +11279,7 @@
                         ]
                       },
                       "es/gateway/prometheus",
+                      "es/gateway/prometheus-metrics",
                       "es/gateway/logging",
                       "es/gateway/diagnostics",
                       "es/gateway/troubleshooting",
@@ -13375,6 +13380,7 @@
                         ]
                       },
                       "pt-BR/gateway/prometheus",
+                      "pt-BR/gateway/prometheus-metrics",
                       "pt-BR/gateway/logging",
                       "pt-BR/gateway/diagnostics",
                       "pt-BR/gateway/troubleshooting",
@@ -15475,6 +15481,7 @@
                         ]
                       },
                       "ko/gateway/prometheus",
+                      "ko/gateway/prometheus-metrics",
                       "ko/gateway/logging",
                       "ko/gateway/diagnostics",
                       "ko/gateway/troubleshooting",
@@ -17575,6 +17582,7 @@
                         ]
                       },
                       "de/gateway/prometheus",
+                      "de/gateway/prometheus-metrics",
                       "de/gateway/logging",
                       "de/gateway/diagnostics",
                       "de/gateway/troubleshooting",
@@ -19675,6 +19683,7 @@
                         ]
                       },
                       "fr/gateway/prometheus",
+                      "fr/gateway/prometheus-metrics",
                       "fr/gateway/logging",
                       "fr/gateway/diagnostics",
                       "fr/gateway/troubleshooting",
@@ -21775,6 +21784,7 @@
                         ]
                       },
                       "hi/gateway/prometheus",
+                      "hi/gateway/prometheus-metrics",
                       "hi/gateway/logging",
                       "hi/gateway/diagnostics",
                       "hi/gateway/troubleshooting",
@@ -23875,6 +23885,7 @@
                         ]
                       },
                       "ar/gateway/prometheus",
+                      "ar/gateway/prometheus-metrics",
                       "ar/gateway/logging",
                       "ar/gateway/diagnostics",
                       "ar/gateway/troubleshooting",
@@ -25975,6 +25986,7 @@
                         ]
                       },
                       "it/gateway/prometheus",
+                      "it/gateway/prometheus-metrics",
                       "it/gateway/logging",
                       "it/gateway/diagnostics",
                       "it/gateway/troubleshooting",
@@ -28075,6 +28087,7 @@
                         ]
                       },
                       "vi/gateway/prometheus",
+                      "vi/gateway/prometheus-metrics",
                       "vi/gateway/logging",
                       "vi/gateway/diagnostics",
                       "vi/gateway/troubleshooting",
@@ -30175,6 +30188,7 @@
                         ]
                       },
                       "nl/gateway/prometheus",
+                      "nl/gateway/prometheus-metrics",
                       "nl/gateway/logging",
                       "nl/gateway/diagnostics",
                       "nl/gateway/troubleshooting",
@@ -32275,6 +32289,7 @@
                         ]
                       },
                       "fa/gateway/prometheus",
+                      "fa/gateway/prometheus-metrics",
                       "fa/gateway/logging",
                       "fa/gateway/diagnostics",
                       "fa/gateway/troubleshooting",
@@ -34375,6 +34390,7 @@
                         ]
                       },
                       "tr/gateway/prometheus",
+                      "tr/gateway/prometheus-metrics",
                       "tr/gateway/logging",
                       "tr/gateway/diagnostics",
                       "tr/gateway/troubleshooting",
@@ -36475,6 +36491,7 @@
                         ]
                       },
                       "uk/gateway/prometheus",
+                      "uk/gateway/prometheus-metrics",
                       "uk/gateway/logging",
                       "uk/gateway/diagnostics",
                       "uk/gateway/troubleshooting",
@@ -38575,6 +38592,7 @@
                         ]
                       },
                       "id/gateway/prometheus",
+                      "id/gateway/prometheus-metrics",
                       "id/gateway/logging",
                       "id/gateway/diagnostics",
                       "id/gateway/troubleshooting",
@@ -40675,6 +40693,7 @@
                         ]
                       },
                       "pl/gateway/prometheus",
+                      "pl/gateway/prometheus-metrics",
                       "pl/gateway/logging",
                       "pl/gateway/diagnostics",
                       "pl/gateway/troubleshooting",
@@ -42775,6 +42794,7 @@
                         ]
                       },
                       "th/gateway/prometheus",
+                      "th/gateway/prometheus-metrics",
                       "th/gateway/logging",
                       "th/gateway/diagnostics",
                       "th/gateway/troubleshooting",
@@ -44875,6 +44895,7 @@
                         ]
                       },
                       "ru/gateway/prometheus",
+                      "ru/gateway/prometheus-metrics",
                       "ru/gateway/logging",
                       "ru/gateway/diagnostics",
                       "ru/gateway/troubleshooting",
@@ -46975,6 +46996,7 @@
                         ]
                       },
                       "sv/gateway/prometheus",
+                      "sv/gateway/prometheus-metrics",
                       "sv/gateway/logging",
                       "sv/gateway/diagnostics",
                       "sv/gateway/troubleshooting",
