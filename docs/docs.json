@@ -1164,7 +1164,15 @@
     },
     {
       "source": "/wizard",
-      "destination": "/start/wizard"
+      "destination": "/start/onboarding"
+    },
+    {
+      "source": "/start/wizard",
+      "destination": "/start/onboarding"
+    },
+    {
+      "source": "/start/onboarding-overview",
+      "destination": "/start/onboarding"
     },
     {
       "source": "/start/wizard-cli-flow",
@@ -1321,6 +1329,10 @@
     {
       "source": "/web/control-ui/composer-capability-menu",
       "destination": "/web/control-ui/chat#composer-capability-menu"
+    },
+    {
+      "source": "/web/control-ui/feature-reference",
+      "destination": "/web/control-ui/settings#feature-and-rpc-reference"
     },
     {
       "source": "/web/control-ui/hosted-embeds",
@@ -1672,8 +1684,6 @@
                 "group": "First steps",
                 "pages": [
                   "start/getting-started",
-                  "start/onboarding-overview",
-                  "start/wizard",
                   "start/onboarding"
                 ]
               },
@@ -3097,7 +3107,6 @@
                       "web/control-ui/chat",
                       "web/control-ui/panels",
                       "web/control-ui/settings",
-                      "web/control-ui/feature-reference",
                       "web/control-ui/offline-and-reconnect",
                       "web/control-ui/security-model",
                       "web/control-ui/development"
@@ -3807,8 +3816,6 @@
                 "group": "第一步",
                 "pages": [
                   "zh-CN/start/getting-started",
-                  "zh-CN/start/onboarding-overview",
-                  "zh-CN/start/wizard",
                   "zh-CN/start/onboarding"
                 ]
               },
@@ -5198,7 +5205,6 @@
                       "zh-CN/web/control-ui/chat",
                       "zh-CN/web/control-ui/panels",
                       "zh-CN/web/control-ui/settings",
-                      "zh-CN/web/control-ui/feature-reference",
                       "zh-CN/web/control-ui/offline-and-reconnect",
                       "zh-CN/web/control-ui/security-model",
                       "zh-CN/web/control-ui/development"
@@ -5908,8 +5914,6 @@
                 "group": "初次使用",
                 "pages": [
                   "zh-TW/start/getting-started",
-                  "zh-TW/start/onboarding-overview",
-                  "zh-TW/start/wizard",
                   "zh-TW/start/onboarding"
                 ]
               },
@@ -7299,7 +7303,6 @@
                       "zh-TW/web/control-ui/chat",
                       "zh-TW/web/control-ui/panels",
                       "zh-TW/web/control-ui/settings",
-                      "zh-TW/web/control-ui/feature-reference",
                       "zh-TW/web/control-ui/offline-and-reconnect",
                       "zh-TW/web/control-ui/security-model",
                       "zh-TW/web/control-ui/development"
@@ -8009,8 +8012,6 @@
                 "group": "初回セットアップ",
                 "pages": [
                   "ja-JP/start/getting-started",
-                  "ja-JP/start/onboarding-overview",
-                  "ja-JP/start/wizard",
                   "ja-JP/start/onboarding"
                 ]
               },
@@ -9400,7 +9401,6 @@
                       "ja-JP/web/control-ui/chat",
                       "ja-JP/web/control-ui/panels",
                       "ja-JP/web/control-ui/settings",
-                      "ja-JP/web/control-ui/feature-reference",
                       "ja-JP/web/control-ui/offline-and-reconnect",
                       "ja-JP/web/control-ui/security-model",
                       "ja-JP/web/control-ui/development"
@@ -10110,8 +10110,6 @@
                 "group": "Primeros pasos",
                 "pages": [
                   "es/start/getting-started",
-                  "es/start/onboarding-overview",
-                  "es/start/wizard",
                   "es/start/onboarding"
                 ]
               },
@@ -11501,7 +11499,6 @@
                       "es/web/control-ui/chat",
                       "es/web/control-ui/panels",
                       "es/web/control-ui/settings",
-                      "es/web/control-ui/feature-reference",
                       "es/web/control-ui/offline-and-reconnect",
                       "es/web/control-ui/security-model",
                       "es/web/control-ui/development"
@@ -12211,8 +12208,6 @@
                 "group": "Primeiros passos",
                 "pages": [
                   "pt-BR/start/getting-started",
-                  "pt-BR/start/onboarding-overview",
-                  "pt-BR/start/wizard",
                   "pt-BR/start/onboarding"
                 ]
               },
@@ -13602,7 +13597,6 @@
                       "pt-BR/web/control-ui/chat",
                       "pt-BR/web/control-ui/panels",
                       "pt-BR/web/control-ui/settings",
-                      "pt-BR/web/control-ui/feature-reference",
                       "pt-BR/web/control-ui/offline-and-reconnect",
                       "pt-BR/web/control-ui/security-model",
                       "pt-BR/web/control-ui/development"
@@ -14312,8 +14306,6 @@
                 "group": "첫 단계",
                 "pages": [
                   "ko/start/getting-started",
-                  "ko/start/onboarding-overview",
-                  "ko/start/wizard",
                   "ko/start/onboarding"
                 ]
               },
@@ -15703,7 +15695,6 @@
                       "ko/web/control-ui/chat",
                       "ko/web/control-ui/panels",
                       "ko/web/control-ui/settings",
-                      "ko/web/control-ui/feature-reference",
                       "ko/web/control-ui/offline-and-reconnect",
                       "ko/web/control-ui/security-model",
                       "ko/web/control-ui/development"
@@ -16413,8 +16404,6 @@
                 "group": "Erste Schritte",
                 "pages": [
                   "de/start/getting-started",
-                  "de/start/onboarding-overview",
-                  "de/start/wizard",
                   "de/start/onboarding"
                 ]
               },
@@ -17804,7 +17793,6 @@
                       "de/web/control-ui/chat",
                       "de/web/control-ui/panels",
                       "de/web/control-ui/settings",
-                      "de/web/control-ui/feature-reference",
                       "de/web/control-ui/offline-and-reconnect",
                       "de/web/control-ui/security-model",
                       "de/web/control-ui/development"
@@ -18514,8 +18502,6 @@
                 "group": "Premiers pas",
                 "pages": [
                   "fr/start/getting-started",
-                  "fr/start/onboarding-overview",
-                  "fr/start/wizard",
                   "fr/start/onboarding"
                 ]
               },
@@ -19905,7 +19891,6 @@
                       "fr/web/control-ui/chat",
                       "fr/web/control-ui/panels",
                       "fr/web/control-ui/settings",
-                      "fr/web/control-ui/feature-reference",
                       "fr/web/control-ui/offline-and-reconnect",
                       "fr/web/control-ui/security-model",
                       "fr/web/control-ui/development"
@@ -20615,8 +20600,6 @@
                 "group": "First steps",
                 "pages": [
                   "hi/start/getting-started",
-                  "hi/start/onboarding-overview",
-                  "hi/start/wizard",
                   "hi/start/onboarding"
                 ]
               },
@@ -22006,7 +21989,6 @@
                       "hi/web/control-ui/chat",
                       "hi/web/control-ui/panels",
                       "hi/web/control-ui/settings",
-                      "hi/web/control-ui/feature-reference",
                       "hi/web/control-ui/offline-and-reconnect",
                       "hi/web/control-ui/security-model",
                       "hi/web/control-ui/development"
@@ -22716,8 +22698,6 @@
                 "group": "الخطوات الأولى",
                 "pages": [
                   "ar/start/getting-started",
-                  "ar/start/onboarding-overview",
-                  "ar/start/wizard",
                   "ar/start/onboarding"
                 ]
               },
@@ -24107,7 +24087,6 @@
                       "ar/web/control-ui/chat",
                       "ar/web/control-ui/panels",
                       "ar/web/control-ui/settings",
-                      "ar/web/control-ui/feature-reference",
                       "ar/web/control-ui/offline-and-reconnect",
                       "ar/web/control-ui/security-model",
                       "ar/web/control-ui/development"
@@ -24817,8 +24796,6 @@
                 "group": "Primi passi",
                 "pages": [
                   "it/start/getting-started",
-                  "it/start/onboarding-overview",
-                  "it/start/wizard",
                   "it/start/onboarding"
                 ]
               },
@@ -26208,7 +26185,6 @@
                       "it/web/control-ui/chat",
                       "it/web/control-ui/panels",
                       "it/web/control-ui/settings",
-                      "it/web/control-ui/feature-reference",
                       "it/web/control-ui/offline-and-reconnect",
                       "it/web/control-ui/security-model",
                       "it/web/control-ui/development"
@@ -26918,8 +26894,6 @@
                 "group": "First steps",
                 "pages": [
                   "vi/start/getting-started",
-                  "vi/start/onboarding-overview",
-                  "vi/start/wizard",
                   "vi/start/onboarding"
                 ]
               },
@@ -28309,7 +28283,6 @@
                       "vi/web/control-ui/chat",
                       "vi/web/control-ui/panels",
                       "vi/web/control-ui/settings",
-                      "vi/web/control-ui/feature-reference",
                       "vi/web/control-ui/offline-and-reconnect",
                       "vi/web/control-ui/security-model",
                       "vi/web/control-ui/development"
@@ -29019,8 +28992,6 @@
                 "group": "First steps",
                 "pages": [
                   "nl/start/getting-started",
-                  "nl/start/onboarding-overview",
-                  "nl/start/wizard",
                   "nl/start/onboarding"
                 ]
               },
@@ -30410,7 +30381,6 @@
                       "nl/web/control-ui/chat",
                       "nl/web/control-ui/panels",
                       "nl/web/control-ui/settings",
-                      "nl/web/control-ui/feature-reference",
                       "nl/web/control-ui/offline-and-reconnect",
                       "nl/web/control-ui/security-model",
                       "nl/web/control-ui/development"
@@ -31120,8 +31090,6 @@
                 "group": "First steps",
                 "pages": [
                   "fa/start/getting-started",
-                  "fa/start/onboarding-overview",
-                  "fa/start/wizard",
                   "fa/start/onboarding"
                 ]
               },
@@ -32511,7 +32479,6 @@
                       "fa/web/control-ui/chat",
                       "fa/web/control-ui/panels",
                       "fa/web/control-ui/settings",
-                      "fa/web/control-ui/feature-reference",
                       "fa/web/control-ui/offline-and-reconnect",
                       "fa/web/control-ui/security-model",
                       "fa/web/control-ui/development"
@@ -33221,8 +33188,6 @@
                 "group": "İlk adımlar",
                 "pages": [
                   "tr/start/getting-started",
-                  "tr/start/onboarding-overview",
-                  "tr/start/wizard",
                   "tr/start/onboarding"
                 ]
               },
@@ -34612,7 +34577,6 @@
                       "tr/web/control-ui/chat",
                       "tr/web/control-ui/panels",
                       "tr/web/control-ui/settings",
-                      "tr/web/control-ui/feature-reference",
                       "tr/web/control-ui/offline-and-reconnect",
                       "tr/web/control-ui/security-model",
                       "tr/web/control-ui/development"
@@ -35322,8 +35286,6 @@
                 "group": "First steps",
                 "pages": [
                   "uk/start/getting-started",
-                  "uk/start/onboarding-overview",
-                  "uk/start/wizard",
                   "uk/start/onboarding"
                 ]
               },
@@ -36713,7 +36675,6 @@
                       "uk/web/control-ui/chat",
                       "uk/web/control-ui/panels",
                       "uk/web/control-ui/settings",
-                      "uk/web/control-ui/feature-reference",
                       "uk/web/control-ui/offline-and-reconnect",
                       "uk/web/control-ui/security-model",
                       "uk/web/control-ui/development"
@@ -37423,8 +37384,6 @@
                 "group": "Langkah pertama",
                 "pages": [
                   "id/start/getting-started",
-                  "id/start/onboarding-overview",
-                  "id/start/wizard",
                   "id/start/onboarding"
                 ]
               },
@@ -38814,7 +38773,6 @@
                       "id/web/control-ui/chat",
                       "id/web/control-ui/panels",
                       "id/web/control-ui/settings",
-                      "id/web/control-ui/feature-reference",
                       "id/web/control-ui/offline-and-reconnect",
                       "id/web/control-ui/security-model",
                       "id/web/control-ui/development"
@@ -39524,8 +39482,6 @@
                 "group": "Pierwsze kroki",
                 "pages": [
                   "pl/start/getting-started",
-                  "pl/start/onboarding-overview",
-                  "pl/start/wizard",
                   "pl/start/onboarding"
                 ]
               },
@@ -40915,7 +40871,6 @@
                       "pl/web/control-ui/chat",
                       "pl/web/control-ui/panels",
                       "pl/web/control-ui/settings",
-                      "pl/web/control-ui/feature-reference",
                       "pl/web/control-ui/offline-and-reconnect",
                       "pl/web/control-ui/security-model",
                       "pl/web/control-ui/development"
@@ -41625,8 +41580,6 @@
                 "group": "First steps",
                 "pages": [
                   "th/start/getting-started",
-                  "th/start/onboarding-overview",
-                  "th/start/wizard",
                   "th/start/onboarding"
                 ]
               },
@@ -43016,7 +42969,6 @@
                       "th/web/control-ui/chat",
                       "th/web/control-ui/panels",
                       "th/web/control-ui/settings",
-                      "th/web/control-ui/feature-reference",
                       "th/web/control-ui/offline-and-reconnect",
                       "th/web/control-ui/security-model",
                       "th/web/control-ui/development"
@@ -43726,8 +43678,6 @@
                 "group": "First steps",
                 "pages": [
                   "ru/start/getting-started",
-                  "ru/start/onboarding-overview",
-                  "ru/start/wizard",
                   "ru/start/onboarding"
                 ]
               },
@@ -45117,7 +45067,6 @@
                       "ru/web/control-ui/chat",
                       "ru/web/control-ui/panels",
                       "ru/web/control-ui/settings",
-                      "ru/web/control-ui/feature-reference",
                       "ru/web/control-ui/offline-and-reconnect",
                       "ru/web/control-ui/security-model",
                       "ru/web/control-ui/development"
@@ -45827,8 +45776,6 @@
                 "group": "Första stegen",
                 "pages": [
                   "sv/start/getting-started",
-                  "sv/start/onboarding-overview",
-                  "sv/start/wizard",
                   "sv/start/onboarding"
                 ]
               },
@@ -47218,7 +47165,6 @@
                       "sv/web/control-ui/chat",
                       "sv/web/control-ui/panels",
                       "sv/web/control-ui/settings",
-                      "sv/web/control-ui/feature-reference",
                       "sv/web/control-ui/offline-and-reconnect",
                       "sv/web/control-ui/security-model",
                       "sv/web/control-ui/development"

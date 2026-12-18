@@ -2044,14 +2044,22 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/agent
 - Headings:
   - H1: openclaw agent
+  - H2: Sessions
+  - H3: ACP agents
+  - H2: Exit status and output
   - H2: agent exec
-  - H3: Code Mode model matrix
-  - H4: Paired performance workloads
-  - H4: Gateway tasks and follow-up interviews
+  - H3: State
+  - H3: Config
+  - H3: Credentials
+  - H3: Models and tools
+  - H3: Timeout, exit status, and cleanup
+  - H3: JSON envelope
   - H3: agent exec options
   - H2: Options
   - H2: Examples
   - H2: Notes
+  - H3: Subagent handoff
+  - H3: Signals and connection loss
   - H2: JSON follow-up payloads
   - H2: JSON failures
   - H2: JSON delivery status
@@ -2062,7 +2070,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/agents
 - Headings:
   - H1: openclaw agents
-  - H2: Reserved agent IDs and setup recovery
+  - H2: Reserved agent IDs
   - H2: Examples
   - H2: Command surface
   - H3: agents list
@@ -2122,22 +2130,26 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/backup
 - Headings:
   - H1: openclaw backup
+  - H2: Create an archive
+  - H3: Verify an archive
+  - H2: What gets backed up
+  - H3: Omitted paths
+  - H3: Volatile files
+  - H3: Databases
+  - H3: Symbolic links
+  - H3: Private update captures
+  - H2: Secrets in full archives
   - H2: PostgreSQL stores
   - H2: Local companion checkpoints
-  - H2: Notes
-  - H2: Secrets in full archives
   - H2: Offsite archives
   - H3: Offsite retention
   - H3: List and verify remote archives
   - H2: Restore a full archive
-  - H2: Private update captures
   - H2: SQLite snapshots
-  - H3: Verify and restore
   - H2: Versioned Git backups
   - H2: Schedule backups
   - H2: Recorded runs and freshness
   - H3: Record external backup jobs
-  - H2: What gets backed up
   - H2: Invalid config behavior
   - H2: Size and performance
   - H2: Related
@@ -2203,6 +2215,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /cli/config
 - Headings:
+  - H2: Writes with a running Gateway
   - H2: Externally managed config
   - H2: Root options
   - H2: Examples
@@ -2273,9 +2286,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Models
   - H3: Isolated automation model precedence
   - H3: Fast mode
-  - H3: Live model switch retries
   - H2: Run output and denials
-  - H3: Stale acknowledgement suppression
   - H3: Silent token suppression
   - H3: Structured denials
   - H2: Retention
@@ -2419,6 +2430,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/doctor/running
 - Headings:
   - H2: Postures
+  - H3: Exit codes
+  - H3: Interactive runs
+  - H3: Repair runs
+  - H3: Integrity checks
+  - H3: Client credentials
+  - H3: During updates
   - H2: Examples
   - H2: Options
   - H2: Understanding findings
@@ -2432,6 +2449,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Shared state SQLite compaction
   - H2: Session SQLite migration
+  - H3: How Doctor handles retained legacy files
   - H3: Changed archived registry
   - H3: Import staging and validation
   - H3: Hard-linked legacy artifacts
@@ -2441,7 +2459,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /cli/doctor/state-migrations
 - Headings:
+  - H2: Sources by area
   - H2: Legacy state migration
+  - H3: Refusal receipts
+  - H3: Workspace setup state
+  - H3: Skill Workshop proposals
+  - H3: Deleted and held agent stores
+  - H3: Auth profiles
+  - H3: Exec approvals
+  - H3: Repair readiness
   - H2: Pending plugin migrations
   - H2: Plugin migration recovery coverage
   - H3: Older updater recovery copies
@@ -2752,6 +2778,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Status
   - H4: Read status correctly
   - H3: List
+  - H4: Discovery diagnostics
   - H3: Refresh the hosted catalog
   - H3: Set default / image model
   - H3: Scan
@@ -2759,6 +2786,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Fallbacks
   - H2: Personal model accounts
   - H2: Auth profiles
+  - H3: Running Gateway
   - H3: Replace an API key
   - H2: Related
 
@@ -4652,6 +4680,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Piece forms
   - H3: Example
   - H2: Providers + credentials
+  - H2: Control UI Usage page
   - H2: Related
 
 ## concepts/user-model.md
@@ -7875,7 +7904,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Provider-only (SenseAudio)
   - H3: Echo transcript to chat (opt-in)
   - H2: Notes and limits
-  - H3: Resident local STT
   - H3: Proxy environment support
   - H2: Mention detection in groups
   - H2: Gotchas
@@ -7918,15 +7946,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Requirements
   - H2: Gateway desktop
-  - H3: Linux Gateway live proof
   - H2: The computer agent tool
   - H2: CUA Driver provider
   - H3: macOS app-owned daemon
   - H4: Trust model
   - H4: Browser profiles
-  - H3: Maintainer live-proof rig
-  - H4: macOS
-  - H4: Linux X11 through Crabbox
   - H3: Windows and Linux (experimental, direct SDK)
   - H4: Windows MSIX desktop exception
   - H4: Experimental SDK setup
@@ -7973,14 +7997,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /nodes/images
 - Headings:
-  - H2: Goals
   - H2: CLI Surface
   - H2: Message tool attachment metadata
   - H2: WhatsApp Web channel behavior
   - H2: Auto-Reply Pipeline
   - H2: Inbound Media To Commands
   - H2: Limits and errors
-  - H2: Notes for Tests
   - H2: Related
 
 ## nodes/index.md
@@ -7995,14 +8017,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /nodes/location-command
 - Headings:
   - H2: TL;DR
-  - H2: Why a selector (not just a switch)
   - H2: Settings model
   - H2: Permissions mapping (node.permissions)
   - H2: Command: location.get
   - H2: Background behavior
   - H2: Linux node host
   - H2: Model/tooling integration
-  - H2: UX copy (suggested)
   - H2: Related
 
 ## nodes/mcp-and-skills.md
@@ -8085,7 +8105,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: System commands (node host / mac node)
   - H2: Headless node host (cross-platform)
   - H2: Mac node mode
-  - H2: Existing-folder session consent
+  - H2: Existing-folder sessions
 
 ## nodes/pairing-and-status.md
 
@@ -8122,6 +8142,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /nodes/session-hosting
 - Headings:
   - H2: Host OpenClaw sessions
+  - H3: Node and Gateway versions
+  - H3: Choose a device
+  - H3: Tools on hosted turns
+  - H3: Capacity and idle workers
+  - H3: Offline devices
   - H3: Writable volume ancestors
   - H3: Work in an existing device folder
   - H3: Restrict Linux worker filesystem access
@@ -8341,6 +8366,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Desktop sharing
   - H3: First-run setup
   - H3: Host sleep
+  - H3: Download
   - H3: Media codecs
   - H3: Raspberry Pi and low-memory desktops
   - H3: Quick Chat
@@ -8681,6 +8707,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: First launch and local Gateway
   - H3: Desktop app troubleshooting
   - H2: Native Windows CLI and Gateway
+  - H3: Gateway Scheduled Task
   - H3: Updating from 2026.9.4
   - H2: WSL2 Gateway
   - H2: Gateway auto-start before Windows login
@@ -16016,31 +16043,31 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: When to split things up
   - H2: Related
 
-## start/onboarding-overview.md
-
-- Route: /start/onboarding-overview
-- Headings:
-  - H2: Which path should I use?
-  - H2: What onboarding configures
-  - H2: CLI onboarding
-  - H2: macOS app onboarding
-  - H2: Linux app onboarding
-  - H2: Custom or unlisted providers
-  - H2: Related
-
 ## start/onboarding.md
 
 - Route: /start/onboarding
 - Headings:
-  - H2: First run
-  - H2: macOS prompts
-  - H2: Setup steps
-  - H2: AI connection options
-  - H3: Automatic selection
-  - H3: Codex login and isolation
-  - H3: Claude Code login
-  - H3: Other connections
-  - H2: If AI setup stalls
+  - H2: Which path should I use?
+  - H2: CLI onboarding
+  - H3: Guided default
+  - H3: Choose one agent or a team
+  - H3: Memory embeddings
+  - H3: Locale
+  - H3: Classic wizard setup modes
+  - H3: What classic onboarding configures
+  - H3: Add another agent
+  - H2: macOS app onboarding
+  - H3: First run
+  - H3: macOS prompts
+  - H3: Setup steps
+  - H3: AI connection options
+  - H4: Automatic selection
+  - H4: Codex login and isolation
+  - H4: Claude Code login
+  - H4: Other connections
+  - H4: If AI setup stalls
+  - H2: Linux app onboarding
+  - H2: Custom or unlisted providers
   - H2: Related
 
 ## start/openclaw.md
@@ -16152,20 +16179,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Non-interactive setup
   - H2: Gateway wizard RPC
   - H2: Signal setup behavior
-  - H2: Related docs
-
-## start/wizard.md
-
-- Route: /start/wizard
-- Headings:
-  - H2: Memory embeddings
-  - H2: Locale
-  - H2: Guided default
-  - H2: Choose one agent or a team
-  - H2: Classic wizard setup modes
-  - H2: What classic onboarding configures
-  - H2: Add another agent
-  - H2: Full reference
   - H2: Related docs
 
 ## tools/acp-agents-setup.md
@@ -17671,23 +17684,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/control-ui
 - Headings:
-  - H2: Feedback and support
-  - H2: Answer an agent question
-  - H2: Rewind and fork
-  - H2: Command palette file attachments
-  - H2: Choose a session workspace
-  - H2: Create a nested session
-  - H2: Rename a session
-  - H2: Automatic session names
-  - H2: Temporary disconnections
+  - H2: Open it
+  - H2: Serving settings
+  - H3: Read-only configuration
   - H2: Browser requirements
-  - H2: Download files
-  - H2: Take a photo in chat
-  - H2: Watch a desktop in Picture-in-Picture
-  - H2: Quick open (local)
-  - H2: Agents and Templates
-  - H2: What each page covers
-  - H2: Where each section moved
+  - H2: Pages
+  - H2: Feedback and support
   - H2: Related
 
 ## web/control-ui/asset-delivery.md
@@ -17701,6 +17703,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: HTTP multiplexing
   - H3: Direct HTTP/2 design boundary
   - H2: Fonts
+  - H2: App-shell fallback
 
 ## web/control-ui/chat.md
 
@@ -17791,12 +17794,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Chat render scheduling
   - H2: Talk live smoke test
   - H2: Debugging/testing: dev server + remote Gateway
-
-## web/control-ui/feature-reference.md
-
-- Route: /web/control-ui/feature-reference
-- Headings:
-  - H2: Feature and RPC reference
 
 ## web/control-ui/offline-and-reconnect.md
 
@@ -17899,6 +17896,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Native embed mode
   - H3: Side panel keyboard shortcuts
   - H3: This device (macOS and iOS apps)
+  - H2: Settings pages and RPCs
   - H2: Templates
   - H2: Speech bubbles
   - H2: Custom plugin UI
