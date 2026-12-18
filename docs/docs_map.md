@@ -5742,6 +5742,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Verify a two-step tool task
   - H2: Output budgets and repetition stops
   - H2: Troubleshooting
+  - H3: Small model profile
   - H3: Local model lean mode
   - H4: Why these tools
   - H4: When to turn it on
