@@ -1818,10 +1818,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Delegating changed compilers in CI
   - H3: Opt-in compiler evidence
   - H2: Workflow lint tools
-  - H2: Surface ratchets
+  - H2: Repository checks
   - H2: Local check gates and changed routing
   - H3: Assertion inventory reports
-  - H3: Config baseline count ratchet
+  - H3: Config schema hash
   - H2: Testbox validation
   - H2: Related
 
@@ -1904,7 +1904,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Telegram process overlap
   - H2: Hosted assignment on the critical path
   - H2: Compiler planning queue
-  - H2: Ratchet admission and Node tests
+  - H2: Repository checks and Node tests
   - H2: RunsOn remains unqualified
   - H2: Packing and cost arithmetic
   - H2: Measured compact packing
