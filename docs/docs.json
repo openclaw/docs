@@ -871,6 +871,10 @@
       "destination": "/tools/skills"
     },
     {
+      "source": "/tools/creating-skills",
+      "destination": "/tools/skills#create-a-skill"
+    },
+    {
       "source": "/skill-workshop",
       "destination": "/tools/skill-workshop"
     },
@@ -2127,7 +2131,6 @@
                   "tools/skill-workshop",
                   "tools/skill-workshop/personal-library",
                   "tools/self-learning",
-                  "tools/creating-skills",
                   "tools/skills-config",
                   "tools/slash-commands"
                 ]
@@ -4262,7 +4265,6 @@
                   "zh-CN/tools/skill-workshop",
                   "zh-CN/tools/skill-workshop/personal-library",
                   "zh-CN/tools/self-learning",
-                  "zh-CN/tools/creating-skills",
                   "zh-CN/tools/skills-config",
                   "zh-CN/tools/slash-commands"
                 ]
@@ -6363,7 +6365,6 @@
                   "zh-TW/tools/skill-workshop",
                   "zh-TW/tools/skill-workshop/personal-library",
                   "zh-TW/tools/self-learning",
-                  "zh-TW/tools/creating-skills",
                   "zh-TW/tools/skills-config",
                   "zh-TW/tools/slash-commands"
                 ]
@@ -8464,7 +8465,6 @@
                   "ja-JP/tools/skill-workshop",
                   "ja-JP/tools/skill-workshop/personal-library",
                   "ja-JP/tools/self-learning",
-                  "ja-JP/tools/creating-skills",
                   "ja-JP/tools/skills-config",
                   "ja-JP/tools/slash-commands"
                 ]
@@ -10565,7 +10565,6 @@
                   "es/tools/skill-workshop",
                   "es/tools/skill-workshop/personal-library",
                   "es/tools/self-learning",
-                  "es/tools/creating-skills",
                   "es/tools/skills-config",
                   "es/tools/slash-commands"
                 ]
@@ -12666,7 +12665,6 @@
                   "pt-BR/tools/skill-workshop",
                   "pt-BR/tools/skill-workshop/personal-library",
                   "pt-BR/tools/self-learning",
-                  "pt-BR/tools/creating-skills",
                   "pt-BR/tools/skills-config",
                   "pt-BR/tools/slash-commands"
                 ]
@@ -14767,7 +14765,6 @@
                   "ko/tools/skill-workshop",
                   "ko/tools/skill-workshop/personal-library",
                   "ko/tools/self-learning",
-                  "ko/tools/creating-skills",
                   "ko/tools/skills-config",
                   "ko/tools/slash-commands"
                 ]
@@ -16868,7 +16865,6 @@
                   "de/tools/skill-workshop",
                   "de/tools/skill-workshop/personal-library",
                   "de/tools/self-learning",
-                  "de/tools/creating-skills",
                   "de/tools/skills-config",
                   "de/tools/slash-commands"
                 ]
@@ -18969,7 +18965,6 @@
                   "fr/tools/skill-workshop",
                   "fr/tools/skill-workshop/personal-library",
                   "fr/tools/self-learning",
-                  "fr/tools/creating-skills",
                   "fr/tools/skills-config",
                   "fr/tools/slash-commands"
                 ]
@@ -21070,7 +21065,6 @@
                   "hi/tools/skill-workshop",
                   "hi/tools/skill-workshop/personal-library",
                   "hi/tools/self-learning",
-                  "hi/tools/creating-skills",
                   "hi/tools/skills-config",
                   "hi/tools/slash-commands"
                 ]
@@ -23171,7 +23165,6 @@
                   "ar/tools/skill-workshop",
                   "ar/tools/skill-workshop/personal-library",
                   "ar/tools/self-learning",
-                  "ar/tools/creating-skills",
                   "ar/tools/skills-config",
                   "ar/tools/slash-commands"
                 ]
@@ -25272,7 +25265,6 @@
                   "it/tools/skill-workshop",
                   "it/tools/skill-workshop/personal-library",
                   "it/tools/self-learning",
-                  "it/tools/creating-skills",
                   "it/tools/skills-config",
                   "it/tools/slash-commands"
                 ]
@@ -27373,7 +27365,6 @@
                   "vi/tools/skill-workshop",
                   "vi/tools/skill-workshop/personal-library",
                   "vi/tools/self-learning",
-                  "vi/tools/creating-skills",
                   "vi/tools/skills-config",
                   "vi/tools/slash-commands"
                 ]
@@ -29474,7 +29465,6 @@
                   "nl/tools/skill-workshop",
                   "nl/tools/skill-workshop/personal-library",
                   "nl/tools/self-learning",
-                  "nl/tools/creating-skills",
                   "nl/tools/skills-config",
                   "nl/tools/slash-commands"
                 ]
@@ -31575,7 +31565,6 @@
                   "fa/tools/skill-workshop",
                   "fa/tools/skill-workshop/personal-library",
                   "fa/tools/self-learning",
-                  "fa/tools/creating-skills",
                   "fa/tools/skills-config",
                   "fa/tools/slash-commands"
                 ]
@@ -33676,7 +33665,6 @@
                   "tr/tools/skill-workshop",
                   "tr/tools/skill-workshop/personal-library",
                   "tr/tools/self-learning",
-                  "tr/tools/creating-skills",
                   "tr/tools/skills-config",
                   "tr/tools/slash-commands"
                 ]
@@ -35777,7 +35765,6 @@
                   "uk/tools/skill-workshop",
                   "uk/tools/skill-workshop/personal-library",
                   "uk/tools/self-learning",
-                  "uk/tools/creating-skills",
                   "uk/tools/skills-config",
                   "uk/tools/slash-commands"
                 ]
@@ -37878,7 +37865,6 @@
                   "id/tools/skill-workshop",
                   "id/tools/skill-workshop/personal-library",
                   "id/tools/self-learning",
-                  "id/tools/creating-skills",
                   "id/tools/skills-config",
                   "id/tools/slash-commands"
                 ]
@@ -39979,7 +39965,6 @@
                   "pl/tools/skill-workshop",
                   "pl/tools/skill-workshop/personal-library",
                   "pl/tools/self-learning",
-                  "pl/tools/creating-skills",
                   "pl/tools/skills-config",
                   "pl/tools/slash-commands"
                 ]
@@ -42080,7 +42065,6 @@
                   "th/tools/skill-workshop",
                   "th/tools/skill-workshop/personal-library",
                   "th/tools/self-learning",
-                  "th/tools/creating-skills",
                   "th/tools/skills-config",
                   "th/tools/slash-commands"
                 ]
@@ -44181,7 +44165,6 @@
                   "ru/tools/skill-workshop",
                   "ru/tools/skill-workshop/personal-library",
                   "ru/tools/self-learning",
-                  "ru/tools/creating-skills",
                   "ru/tools/skills-config",
                   "ru/tools/slash-commands"
                 ]
@@ -46282,7 +46265,6 @@
                   "sv/tools/skill-workshop",
                   "sv/tools/skill-workshop/personal-library",
                   "sv/tools/self-learning",
-                  "sv/tools/creating-skills",
                   "sv/tools/skills-config",
                   "sv/tools/slash-commands"
                 ]

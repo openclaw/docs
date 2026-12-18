@@ -16922,22 +16922,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Telemetry
   - H2: Debugging
 
-## tools/creating-skills.md
-
-- Route: /tools/creating-skills
-- Headings:
-  - H2: Create your first skill
-  - H2: Create a personal skill on a shared Gateway
-  - H2: SKILL.md reference
-  - H3: Required fields
-  - H3: Optional frontmatter keys
-  - H3: Using {baseDir}
-  - H2: Adding conditional activation
-  - H2: Learned skills (Skill Workshop)
-  - H2: Publishing to ClawHub
-  - H2: Best practices
-  - H2: Related
-
 ## tools/custodian-skills.md
 
 - Route: /tools/custodian-skills
@@ -17552,7 +17536,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Workshop settings
   - H2: Symlinked skill roots
   - H2: Sandboxed skills and env vars
-  - H2: Loading order reminder
   - H2: Related
 
 ## tools/skills.md
@@ -17568,15 +17551,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Agent allowlists
   - H2: Plugins and skills
   - H2: Reference a skill in a prompt
-  - H2: Skill Workshop
-  - H2: Installing from ClawHub
-  - H2: Security
+  - H2: Create a skill
   - H2: SKILL.md format
-  - H3: Optional frontmatter keys
   - H2: Gating
   - H3: Installer specs
   - H2: Config overrides
-  - H2: Environment injection
+  - H2: Skill Workshop
+  - H2: Installing from ClawHub
+  - H3: Publish to ClawHub
+  - H2: Security
   - H2: Snapshots and refresh
   - H2: Search installed skills
   - H2: Token impact
