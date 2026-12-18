@@ -26,6 +26,10 @@ const base = `http://127.0.0.1:${server.address().port}`;
 const expectedLinks = [
   ["Join Discord", "https://openclaw.ai/discord?from=docs-community-invite"],
 ];
+const previousDismissals = [
+  { name: "openclaw.docs.community-invite", value: JSON.stringify({ dismissedAtMs: 1 }) },
+  { name: "openclaw.docs.community-invite.v2", value: JSON.stringify({ dismissedAtMs: 2 }) },
+];
 let checked = 0;
 try {
   for (const name of selected) {
@@ -33,7 +37,10 @@ try {
     try {
       for (const theme of ["dark", "light"]) {
         for (const viewport of [{ width: 1440, height: 900 }, { width: 1024, height: 800 }, { width: 390, height: 844 }, { width: 320, height: 568 }, { width: 820, height: 600 }]) {
-          const context = await browser.newContext({ viewport, reducedMotion: "reduce", hasTouch: viewport.width === 390 });
+          const context = await browser.newContext({
+            viewport, reducedMotion: "reduce", hasTouch: viewport.width === 390,
+            storageState: { cookies: [], origins: [{ origin: base, localStorage: [{ name: "theme", value: theme }, ...previousDismissals] }] },
+          });
           const page = await context.newPage();
           const label = `${name}-${theme}-${viewport.width}`;
           // macOS WebKit follows Safari’s default of using Option-Tab for links.
@@ -41,13 +48,6 @@ try {
           const errors = [];
           page.on("pageerror", (error) => errors.push(error.message));
           try {
-            await page.addInitScript((value) => {
-              localStorage.setItem("theme", value);
-              // Existing visitors have a valid dismissal under the original key.
-              if (localStorage.getItem("openclaw.docs.community-invite") === null) {
-                localStorage.setItem("openclaw.docs.community-invite", JSON.stringify({ dismissedAtMs: 1 }));
-              }
-            }, theme);
             await page.goto(base, { waitUntil: "networkidle" });
             const mobile = viewport.width <= 820;
             if (mobile) {
@@ -135,7 +135,9 @@ try {
               await peer.getByRole("complementary", { name: "Pull up a chair." }).waitFor({ state: "hidden" });
               await peer.close();
             }
-            assert.equal(await page.evaluate(() => localStorage.getItem("openclaw.docs.community-invite")), '{"dismissedAtMs":1}', `${label}: legacy preference remains untouched`);
+            for (const { name, value } of previousDismissals) {
+              assert.equal(await page.evaluate(key => localStorage.getItem(key), name), value, `${label}: ${name} remains untouched`);
+            }
             await page.reload({ waitUntil: "networkidle" });
             if (mobile) await page.locator("[data-nav-toggle]").click();
             await invite.waitFor({ state: "hidden" });
