@@ -9755,11 +9755,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Stores
   - H3: Manage stores from the Control UI
   - H2: Conversation access
+  - H2: Verified-person spaces
+  - H3: Deployment boundary
   - H2: Storage layout
   - H2: Partitions
   - H2: Caller authority
   - H2: Runtime
   - H2: Limits
+  - H2: Installed context-engine continuity qualification
 
 ## plugins/knowledge/tools.md
 
