@@ -11959,6 +11959,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-overview/events-and-hooks
 - Headings:
   - H2: Events and lifecycle
+  - H2: Published session cards
   - H2: Hook decision semantics
 
 ## plugins/sdk-overview/host-hooks.md
