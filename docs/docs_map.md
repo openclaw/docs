@@ -2975,16 +2975,24 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H1: openclaw update
   - H2: Usage
-  - H2: Immutable release installations
-  - H2: Build a local update tarball
+  - H2: Subcommands
+  - H2: Options
+  - H2: Update methods
+  - H2: Platform notes
+  - H2: Configuration and admission errors
+  - H2: update status
+  - H3: Status JSON fields
+  - H2: Run history and reports
+  - H2: Reason codes
+  - H2: Interactive failure reports
   - H2: Candidate-owned admission
-  - H3: External supervisor readiness
   - H2: Database capture and recovery
   - H2: Runtime retention failures
   - H2: Gateway recovery verification failures
+  - H2: Immutable release installations
+  - H2: Build a local update tarball
   - H2: Automation and SSH
-  - H2: Native service commands during updates
-  - H2: Options
+  - H2: Older installed updaters
   - H2: update wizard
   - H2: update plugins
   - H2: Detailed topics
@@ -2995,19 +3003,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/update/how-updates-run
 - Headings:
   - H2: What it does
-  - H3: Validation and activation
-  - H4: Private rehearsal by older installed updaters
-  - H4: Inspection before staging
-  - H4: Owed steps
+  - H2: Validation and activation
+  - H3: Owed steps
   - H3: Recovery limits
-  - H3: Compatibility-checked package rollback
-  - H3: Restart handoff
-  - H4: Update validation and service definitions
-  - H4: Shell installers
-  - H4: Linux without a service manager
-  - H4: Node runtime for package-manager updates
-  - H4: macOS LaunchAgent verification
-  - H4: When restart is skipped or fails
+  - H4: Package rollback
+  - H2: Restart handoff
+  - H3: Service managers
+  - H3: When restart is skipped or fails
   - H3: Control-plane response shape
   - H2: Git checkout flow
   - H3: Channel selection
@@ -3018,6 +3020,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Replacing the package directory
   - H3: Release directories on OpenClaw-owned prefixes
   - H3: Local packaged overrides
+  - H2: Related
 
 ## cli/update/repair-and-recovery.md
 
@@ -3070,15 +3073,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: What automatic cleanup deletes
   - H3: Capture and snapshot reasons
   - H3: Explicitly retire an unmanifested original
+  - H2: Package-publication recovery
+  - H3: Unfinished publication and rollback
+  - H3: Recover an unfinished publication after a remount
+  - H3: Recover a completed receipt with an older updater
+  - H3: npm plugin rollback
+  - H2: Dev checkouts built between 2026-11-17 and 2026-11-19
+  - H2: Inspect FreeBSD service discovery
   - H2: Support diagnostics
   - H2: Related
-
-## cli/update/status-and-history.md
-
-- Route: /cli/update/status-and-history
-- Headings:
-  - H2: update status
-  - H2: Run history and reports
 
 ## cli/users.md
 
@@ -4491,6 +4494,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/cli-backends
 - Headings:
   - H2: Quick start
+  - H3: Utility completions
   - H2: Using it as a fallback
   - H2: Configuration
   - H2: How it works
@@ -4498,6 +4502,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Timeouts and long-running work
   - H3: Claude CLI specifics
   - H3: Claude browser tools and 1Password sign-in
+  - H3: Claude authentication
   - H2: Sessions
   - H3: History account boundaries
   - H2: Fallback prelude from claude-cli sessions
@@ -5170,20 +5175,23 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Chat command
   - H2: What the export contains
   - H2: Privacy model
-  - H2: WebSocket disconnect logs
-  - H2: Command-lane diagnostics
-  - H2: Stability recorder
-  - H2: Runtime capabilities
-  - H2: CPU profile
-  - H2: Full heap snapshot
-  - H3: Worker heap snapshot
-  - H2: Sampling heap profile
   - H2: Useful options
   - H2: Disable diagnostics
+  - H2: Stability recorder
+  - H3: Liveness and stalls
+  - H3: Slow-operation records
+  - H3: WebSocket disconnect logs
+  - H2: Memory pressure
   - H2: Linux worker thread names
   - H2: Garbage collection metrics
   - H2: Outbound WebSocket event traffic
   - H2: RPC response size and heap changes
+  - H2: Runtime capabilities
+  - H2: CPU profile
+  - H2: Full heap snapshot
+  - H3: Worker heap snapshot
+  - H3: Comparing snapshots
+  - H2: Sampling heap profile
   - H2: Related
 
 ## gateway/discovery.md
@@ -5221,50 +5229,52 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/doctor/config-migrations
 - Headings:
-  - H2: Plugin prompt-modification permission
-  - H2: Retired A2UI widgets
-  - H2: Retired Access plugin
-  - H2: Skill library tool split
-  - H2: Skill Workshop plugin policy
-  - H2: Group allowlist fallback
-  - H2: Copied model allowlists
-  - H2: Collaborative steering default
-  - H2: Removed security presets
-  - H2: Cloud setup secret migration
-  - H2: Runtime config migration
+  - H2: How migrations run
+  - H2: Legacy config keys
+  - H3: Talk speech fields
+  - H2: Repairs with extra rules
+  - H3: Plugin prompt-modification permission
+  - H3: Retired A2UI widgets
+  - H3: Retired Access plugin
+  - H3: Skill library tool split
+  - H3: Skill Workshop plugin policy
+  - H3: Group allowlist fallback
+  - H3: Copied model allowlists
+  - H3: Collaborative steering default
+  - H3: Removed security presets
+  - H3: Cloud setup secret migration
   - H3: Heartbeat to ordinary automations
   - H3: Memory flush model selection
   - H3: Provider configuration
-  - H2: Direct Ollama Cloud routing
-  - H2: Claude CLI model routing
-  - H2: Command-owner target kinds
+  - H3: Direct Ollama Cloud routing
+  - H3: Claude CLI model routing
+  - H3: Command-owner target kinds
+  - H3: Legacy cron delivery settings
+  - H3: Cron ownership before roster migration
+  - H3: Exec approval policy
+  - H3: Template provenance schema
+  - H3: Channel account routing during an update
+  - H3: Channel ownership during an update
+  - H3: Sender tool policies
+  - H3: Agent roster migration
+  - H3: Channel private-network opt-ins
+  - H3: Channel webhook listeners
+  - H3: Talk realtime inheritance
+  - H3: ACP session metadata
+  - H3: ACP agents' model precedence
+  - H3: Saved model output caps
+  - H3: Missing plugins during migration
+  - H3: Context engine plugin-ID selectors
+  - H3: Blocked local plugins
+  - H3: Retired TaskFlow Webhooks plugin
+  - H3: Auth credential fields
+  - H3: Local memory embeddings
   - H2: Retention policy
   - H3: Deferred compaction checkpoints
-  - H3: Workspace setup
+  - H3: Retired inputs
   - H3: Session settings
-  - H3: Retired state and config formats
-  - H2: Cron ownership before roster migration
-  - H2: Legacy cron delivery settings
-  - H2: Exec approval policy
-  - H2: Template provenance schema
-  - H2: Channel account routing during an update
-  - H2: Channel ownership during an update
-  - H2: Sender tool policies
-  - H2: Agent roster migration
-  - H2: Channel private-network opt-ins
-  - H2: Channel webhook listeners
-  - H2: Talk realtime inheritance
-  - H2: ACP session metadata
-  - H2: ACP agents' model precedence
-  - H2: Saved model output caps
-  - H2: Missing plugins during migration
-  - H2: Context engine plugin-ID selectors
-  - H2: Blocked local plugins
-  - H2: Retired TaskFlow Webhooks plugin
   - H2: Schema publication during a 2026.9.2 update
   - H2: Native Codex recovery after Tasks removal
-  - H2: Replay a July 2026 config upgrade
-  - H2: Auth credential fields
   - H2: Checks 0-2
 
 ## gateway/doctor/gateway-and-services.md
@@ -5433,20 +5443,23 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/logging
 - Headings:
-  - H2: File-based logger
-  - H3: Verbose vs. log levels
-  - H3: SQLite session writes
-  - H3: Slow SQLite transcript hydration and appends
-  - H3: SQLite snapshot cleanup
-  - H3: Slow agent database opens
-  - H3: Slow cron list pages
-  - H3: Slow cron list requests
-  - H3: Slow Codex catalog pages
-  - H2: Console capture
-  - H2: Redaction
+  - H2: Where logs live
+  - H2: Reading logs
+  - H3: CLI: live tail (recommended)
+  - H3: Control UI
+  - H3: Channel-only logs
+  - H2: Configuration
+  - H2: Log formats
+  - H3: File logs (JSONL)
+  - H3: Console output
+  - H3: Startup lines
   - H2: Gateway WebSocket logs
-  - H3: WS log style
-  - H2: Console formatting (subsystem logging)
+  - H2: Model transport diagnostics
+  - H2: Diagnosing slow replies
+  - H2: Diagnostic log messages
+  - H2: Redaction
+  - H2: Diagnostics and OpenTelemetry
+  - H2: Troubleshooting
   - H2: Related
 
 ## gateway/multiple-gateways.md
@@ -5703,23 +5716,24 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H1: PostgreSQL operator guide
   - H2: Support matrix
-  - H2: App and node qualification
-  - H2: Server-major qualification
-  - H2: Native Windows qualification
   - H2: When to use PostgreSQL
+  - H3: What stays local
+  - H3: Connection budget
+  - H2: Configure the engine
   - H2: Requirements
   - H3: Provision a database and runtime role
   - H3: Connection poolers
   - H3: Supply the connection securely
   - H3: TLS and exec connection qualification
   - H2: Set up a fresh installation
-  - H2: Run independent Gateways on one server
   - H2: Mixed engines
+  - H2: Run independent Gateways on one server
+  - H3: Gateway ownership in PostgreSQL
   - H2: Migrate an existing installation
-  - H3: Move an exact stopped source between disposable hosts
   - H3: Prepare and port to PostgreSQL
   - H3: Recover an interrupted port
   - H3: Understand refusals
+  - H3: Move an exact stopped source between disposable hosts
   - H2: Backup and restore
   - H3: Capture both server data and local state
   - H3: Physical backups and primary replacement
@@ -5727,16 +5741,24 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H4: Run an isolated restore drill
   - H3: Recover a retained agent store
   - H3: Disaster recovery from Git
-  - H2: Published-stable upgrade qualification
   - H2: Updates and schema migrations
+  - H3: Server recovery captures
+  - H3: Timeouts and durability
   - H2: Search on PostgreSQL
-  - H2: Performance evidence
   - H2: Monitoring and troubleshooting
   - H3: Recover missing local client credentials
   - H3: Read the Doctor and status store report
+  - H3: Errors
   - H3: Outcome unknown after a connection loss
   - H3: Slow first search after a bulk import
+  - H3: Observe database work
   - H2: Roll back to SQLite
+  - H2: Qualification scope
+  - H3: Server-major qualification
+  - H3: Native Windows qualification
+  - H3: App and node qualification
+  - H3: Published-stable upgrade qualification
+  - H3: Performance
 
 ## gateway/prometheus-metrics.md
 
@@ -7364,41 +7386,32 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /install/updating
 - Headings:
+  - H2: Before you update
   - H2: Check local inference scripts
   - H2: Update OpenClaw
-  - H2: Older Linux user services for named profiles
+  - H3: Prepared releases and restarts
+  - H3: Installs that update elsewhere
+  - H2: Common refusals
+  - H3: Update never finishes or rolls back after 20 minutes
   - H2: Linux system service run by another account
   - H3: Operator-owned update timer
   - H3: Older installed updaters
   - H2: Local packaged-code overrides
-  - H2: Update implementation contract
-  - H2: Moved sections
-  - H3: Release updates
-  - H3: Uncovered database paths
-  - H3: Proof for update changes
-  - H3: Recorded contract notes
-  - H3: Migration integrity checks
-  - H2: Retired tenant-container management
-  - H2: Upgrading after a legacy Linux Gateway crash
   - H2: Upgrading very old versions
-  - H2: Recommended: openclaw update
-  - H3: Host prerequisites
-  - H3: npm plugin rollback
-  - H3: Package-publication recovery
-  - H3: Recover an unfinished publication after a remount
-  - H3: Recover a completed receipt with an older updater
-  - H3: Unfinished publication and rollback
   - H3: Updating from 2026.9.2 across a schema bump
-  - H3: Check for updates in Settings
+  - H3: Upgrading after a legacy Linux Gateway crash
+  - H3: Retired tenant-container management
+  - H3: Known issues with older installed updaters
+  - H2: Update from chat or the Control UI
   - H3: From chat
-  - H2: Inspect FreeBSD service discovery
-  - H2: Stale update history
-  - H2: Retire update recovery data
   - H2: After updating
   - H3: Run doctor
   - H3: Restart the gateway
   - H3: Verify
   - H3: Background exec notifications after an update
+  - H2: Stale update history
+  - H2: Retire update recovery data
+  - H2: Roll back
   - H2: Detailed topics
   - H2: Related
 
@@ -7448,48 +7461,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Auto-restart
   - H2: Troubleshooting
   - H2: Next steps
-  - H2: Related
-
-## logging.md
-
-- Route: /logging
-- Headings:
-  - H2: Where logs live
-  - H2: How to read logs
-  - H3: CLI: live tail (recommended)
-  - H3: Control UI (web)
-  - H3: Channel-only logs
-  - H2: Log formats
-  - H3: File logs (JSONL)
-  - H3: Console output
-  - H3: Gateway WebSocket logs
-  - H3: Reply watchdog failures
-  - H3: Operator authority failures
-  - H3: Steering and input cancellation
-  - H2: Configuring logging
-  - H3: Log levels
-  - H3: Expected shutdown cancellation
-  - H3: Provider request failures
-  - H3: Targeted model transport diagnostics
-  - H3: Trace correlation
-  - H3: Chat-send startup
-  - H3: Embedded attempt preparation
-  - H3: Session catalog provider waits
-  - H3: Codex catalog phases
-  - H3: Lifecycle queue waits
-  - H3: Worker pool capacity
-  - H3: Slow Git content reads
-  - H3: Slow worktree cleanup
-  - H3: Slow agent database opens
-  - H3: State lease renewal failures
-  - H3: SQLite transaction timing
-  - H3: SQLite session writes
-  - H3: Slow reply preparation
-  - H3: Model call size and timing
-  - H3: Console styles
-  - H3: Redaction
-  - H2: Diagnostics and OpenTelemetry
-  - H2: Troubleshooting tips
   - H2: Related
 
 ## maturity/scorecard.md
@@ -13259,27 +13230,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: License
   - H2: Related
 
-## reference/database-engines.md
-
-- Route: /reference/database-engines
-- Headings:
-  - H2: Configure PostgreSQL
-  - H3: Legacy data and PostgreSQL
-  - H3: Mixed engines
-  - H2: Workflow support and qualification
-  - H2: Search on PostgreSQL
-  - H2: Port existing stores
-  - H2: Several Gateways on one PostgreSQL server
-  - H3: Recommended: one database per Gateway
-  - H3: One database with separate namespaces
-  - H3: Gateway ownership in PostgreSQL
-  - H2: Isolation and durability
-  - H2: Anchors and backups
-  - H2: Updates and target compatibility
-  - H3: Server recovery captures
-  - H2: Limits and recovery
-  - H2: Observe database work
-
 ## reference/database-schemas.md
 
 - Route: /reference/database-schemas
@@ -13327,8 +13277,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Gateway database ownership
   - H2: Chat history projection recovery
   - H2: Integrity checks
+  - H3: Admission across restarts
   - H3: Version migrations keep full verification
   - H3: Startup on multi-agent hosts
+  - H3: Snapshots and temporary copies
+  - H3: Quarantine and deletion holds
   - H2: btrfs and NOCOW
   - H2: Planner statistics maintenance
   - H2: Historical import evidence

@@ -2045,6 +2045,18 @@
     {
       "source": "/channels/slack/events",
       "destination": "/channels/slack/messaging"
+    },
+    {
+      "source": "/cli/update/status-and-history",
+      "destination": "/cli/update#update-status"
+    },
+    {
+      "source": "/reference/database-engines",
+      "destination": "/gateway/postgresql"
+    },
+    {
+      "source": "/logging",
+      "destination": "/gateway/logging"
     }
   ],
   "navigation": {
@@ -3271,7 +3283,6 @@
                       },
                       "gateway/audit",
                       "gateway/telemetry",
-                      "logging",
                       "gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -3565,7 +3576,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "cli/update/status-and-history",
                           "cli/update/repair-and-recovery",
                           "cli/update/how-updates-run"
                         ]
@@ -3902,7 +3912,6 @@
                   },
                   "reference/transcript-hygiene",
                   "reference/memory-config",
-                  "reference/database-engines",
                   "reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -5289,7 +5298,6 @@
                       },
                       "zh-CN/gateway/audit",
                       "zh-CN/gateway/telemetry",
-                      "zh-CN/logging",
                       "zh-CN/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -5583,7 +5591,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "zh-CN/cli/update/status-and-history",
                           "zh-CN/cli/update/repair-and-recovery",
                           "zh-CN/cli/update/how-updates-run"
                         ]
@@ -5920,7 +5927,6 @@
                   },
                   "zh-CN/reference/transcript-hygiene",
                   "zh-CN/reference/memory-config",
-                  "zh-CN/reference/database-engines",
                   "zh-CN/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -7307,7 +7313,6 @@
                       },
                       "zh-TW/gateway/audit",
                       "zh-TW/gateway/telemetry",
-                      "zh-TW/logging",
                       "zh-TW/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -7601,7 +7606,6 @@
                       {
                         "group": "更新",
                         "pages": [
-                          "zh-TW/cli/update/status-and-history",
                           "zh-TW/cli/update/repair-and-recovery",
                           "zh-TW/cli/update/how-updates-run"
                         ]
@@ -7938,7 +7942,6 @@
                   },
                   "zh-TW/reference/transcript-hygiene",
                   "zh-TW/reference/memory-config",
-                  "zh-TW/reference/database-engines",
                   "zh-TW/reference/database-schemas",
                   {
                     "group": "資料庫結構描述",
@@ -9325,7 +9328,6 @@
                       },
                       "ja-JP/gateway/audit",
                       "ja-JP/gateway/telemetry",
-                      "ja-JP/logging",
                       "ja-JP/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -9619,7 +9621,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "ja-JP/cli/update/status-and-history",
                           "ja-JP/cli/update/repair-and-recovery",
                           "ja-JP/cli/update/how-updates-run"
                         ]
@@ -9956,7 +9957,6 @@
                   },
                   "ja-JP/reference/transcript-hygiene",
                   "ja-JP/reference/memory-config",
-                  "ja-JP/reference/database-engines",
                   "ja-JP/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -11343,7 +11343,6 @@
                       },
                       "es/gateway/audit",
                       "es/gateway/telemetry",
-                      "es/logging",
                       "es/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -11637,7 +11636,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "es/cli/update/status-and-history",
                           "es/cli/update/repair-and-recovery",
                           "es/cli/update/how-updates-run"
                         ]
@@ -11974,7 +11972,6 @@
                   },
                   "es/reference/transcript-hygiene",
                   "es/reference/memory-config",
-                  "es/reference/database-engines",
                   "es/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -13361,7 +13358,6 @@
                       },
                       "pt-BR/gateway/audit",
                       "pt-BR/gateway/telemetry",
-                      "pt-BR/logging",
                       "pt-BR/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -13655,7 +13651,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "pt-BR/cli/update/status-and-history",
                           "pt-BR/cli/update/repair-and-recovery",
                           "pt-BR/cli/update/how-updates-run"
                         ]
@@ -13992,7 +13987,6 @@
                   },
                   "pt-BR/reference/transcript-hygiene",
                   "pt-BR/reference/memory-config",
-                  "pt-BR/reference/database-engines",
                   "pt-BR/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -15379,7 +15373,6 @@
                       },
                       "ko/gateway/audit",
                       "ko/gateway/telemetry",
-                      "ko/logging",
                       "ko/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -15673,7 +15666,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "ko/cli/update/status-and-history",
                           "ko/cli/update/repair-and-recovery",
                           "ko/cli/update/how-updates-run"
                         ]
@@ -16010,7 +16002,6 @@
                   },
                   "ko/reference/transcript-hygiene",
                   "ko/reference/memory-config",
-                  "ko/reference/database-engines",
                   "ko/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -17397,7 +17388,6 @@
                       },
                       "de/gateway/audit",
                       "de/gateway/telemetry",
-                      "de/logging",
                       "de/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -17691,7 +17681,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "de/cli/update/status-and-history",
                           "de/cli/update/repair-and-recovery",
                           "de/cli/update/how-updates-run"
                         ]
@@ -18028,7 +18017,6 @@
                   },
                   "de/reference/transcript-hygiene",
                   "de/reference/memory-config",
-                  "de/reference/database-engines",
                   "de/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -19415,7 +19403,6 @@
                       },
                       "fr/gateway/audit",
                       "fr/gateway/telemetry",
-                      "fr/logging",
                       "fr/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -19709,7 +19696,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "fr/cli/update/status-and-history",
                           "fr/cli/update/repair-and-recovery",
                           "fr/cli/update/how-updates-run"
                         ]
@@ -20046,7 +20032,6 @@
                   },
                   "fr/reference/transcript-hygiene",
                   "fr/reference/memory-config",
-                  "fr/reference/database-engines",
                   "fr/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -21433,7 +21418,6 @@
                       },
                       "hi/gateway/audit",
                       "hi/gateway/telemetry",
-                      "hi/logging",
                       "hi/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -21727,7 +21711,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "hi/cli/update/status-and-history",
                           "hi/cli/update/repair-and-recovery",
                           "hi/cli/update/how-updates-run"
                         ]
@@ -22064,7 +22047,6 @@
                   },
                   "hi/reference/transcript-hygiene",
                   "hi/reference/memory-config",
-                  "hi/reference/database-engines",
                   "hi/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -23451,7 +23433,6 @@
                       },
                       "ar/gateway/audit",
                       "ar/gateway/telemetry",
-                      "ar/logging",
                       "ar/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -23745,7 +23726,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "ar/cli/update/status-and-history",
                           "ar/cli/update/repair-and-recovery",
                           "ar/cli/update/how-updates-run"
                         ]
@@ -24082,7 +24062,6 @@
                   },
                   "ar/reference/transcript-hygiene",
                   "ar/reference/memory-config",
-                  "ar/reference/database-engines",
                   "ar/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -25469,7 +25448,6 @@
                       },
                       "it/gateway/audit",
                       "it/gateway/telemetry",
-                      "it/logging",
                       "it/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -25763,7 +25741,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "it/cli/update/status-and-history",
                           "it/cli/update/repair-and-recovery",
                           "it/cli/update/how-updates-run"
                         ]
@@ -26100,7 +26077,6 @@
                   },
                   "it/reference/transcript-hygiene",
                   "it/reference/memory-config",
-                  "it/reference/database-engines",
                   "it/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -27487,7 +27463,6 @@
                       },
                       "vi/gateway/audit",
                       "vi/gateway/telemetry",
-                      "vi/logging",
                       "vi/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -27781,7 +27756,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "vi/cli/update/status-and-history",
                           "vi/cli/update/repair-and-recovery",
                           "vi/cli/update/how-updates-run"
                         ]
@@ -28118,7 +28092,6 @@
                   },
                   "vi/reference/transcript-hygiene",
                   "vi/reference/memory-config",
-                  "vi/reference/database-engines",
                   "vi/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -29505,7 +29478,6 @@
                       },
                       "nl/gateway/audit",
                       "nl/gateway/telemetry",
-                      "nl/logging",
                       "nl/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -29799,7 +29771,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "nl/cli/update/status-and-history",
                           "nl/cli/update/repair-and-recovery",
                           "nl/cli/update/how-updates-run"
                         ]
@@ -30136,7 +30107,6 @@
                   },
                   "nl/reference/transcript-hygiene",
                   "nl/reference/memory-config",
-                  "nl/reference/database-engines",
                   "nl/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -31523,7 +31493,6 @@
                       },
                       "fa/gateway/audit",
                       "fa/gateway/telemetry",
-                      "fa/logging",
                       "fa/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -31817,7 +31786,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "fa/cli/update/status-and-history",
                           "fa/cli/update/repair-and-recovery",
                           "fa/cli/update/how-updates-run"
                         ]
@@ -32154,7 +32122,6 @@
                   },
                   "fa/reference/transcript-hygiene",
                   "fa/reference/memory-config",
-                  "fa/reference/database-engines",
                   "fa/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -33541,7 +33508,6 @@
                       },
                       "tr/gateway/audit",
                       "tr/gateway/telemetry",
-                      "tr/logging",
                       "tr/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -33835,7 +33801,6 @@
                       {
                         "group": "Güncelleme",
                         "pages": [
-                          "tr/cli/update/status-and-history",
                           "tr/cli/update/repair-and-recovery",
                           "tr/cli/update/how-updates-run"
                         ]
@@ -34172,7 +34137,6 @@
                   },
                   "tr/reference/transcript-hygiene",
                   "tr/reference/memory-config",
-                  "tr/reference/database-engines",
                   "tr/reference/database-schemas",
                   {
                     "group": "Veritabanı şemaları",
@@ -35559,7 +35523,6 @@
                       },
                       "uk/gateway/audit",
                       "uk/gateway/telemetry",
-                      "uk/logging",
                       "uk/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -35853,7 +35816,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "uk/cli/update/status-and-history",
                           "uk/cli/update/repair-and-recovery",
                           "uk/cli/update/how-updates-run"
                         ]
@@ -36190,7 +36152,6 @@
                   },
                   "uk/reference/transcript-hygiene",
                   "uk/reference/memory-config",
-                  "uk/reference/database-engines",
                   "uk/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -37577,7 +37538,6 @@
                       },
                       "id/gateway/audit",
                       "id/gateway/telemetry",
-                      "id/logging",
                       "id/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -37871,7 +37831,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "id/cli/update/status-and-history",
                           "id/cli/update/repair-and-recovery",
                           "id/cli/update/how-updates-run"
                         ]
@@ -38208,7 +38167,6 @@
                   },
                   "id/reference/transcript-hygiene",
                   "id/reference/memory-config",
-                  "id/reference/database-engines",
                   "id/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -39595,7 +39553,6 @@
                       },
                       "pl/gateway/audit",
                       "pl/gateway/telemetry",
-                      "pl/logging",
                       "pl/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -39889,7 +39846,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "pl/cli/update/status-and-history",
                           "pl/cli/update/repair-and-recovery",
                           "pl/cli/update/how-updates-run"
                         ]
@@ -40226,7 +40182,6 @@
                   },
                   "pl/reference/transcript-hygiene",
                   "pl/reference/memory-config",
-                  "pl/reference/database-engines",
                   "pl/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -41613,7 +41568,6 @@
                       },
                       "th/gateway/audit",
                       "th/gateway/telemetry",
-                      "th/logging",
                       "th/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -41907,7 +41861,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "th/cli/update/status-and-history",
                           "th/cli/update/repair-and-recovery",
                           "th/cli/update/how-updates-run"
                         ]
@@ -42244,7 +42197,6 @@
                   },
                   "th/reference/transcript-hygiene",
                   "th/reference/memory-config",
-                  "th/reference/database-engines",
                   "th/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -43631,7 +43583,6 @@
                       },
                       "ru/gateway/audit",
                       "ru/gateway/telemetry",
-                      "ru/logging",
                       "ru/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -43925,7 +43876,6 @@
                       {
                         "group": "Update",
                         "pages": [
-                          "ru/cli/update/status-and-history",
                           "ru/cli/update/repair-and-recovery",
                           "ru/cli/update/how-updates-run"
                         ]
@@ -44262,7 +44212,6 @@
                   },
                   "ru/reference/transcript-hygiene",
                   "ru/reference/memory-config",
-                  "ru/reference/database-engines",
                   "ru/reference/database-schemas",
                   {
                     "group": "Database schemas",
@@ -45649,7 +45598,6 @@
                       },
                       "sv/gateway/audit",
                       "sv/gateway/telemetry",
-                      "sv/logging",
                       "sv/gateway/opentelemetry",
                       {
                         "group": "OpenTelemetry",
@@ -45943,7 +45891,6 @@
                       {
                         "group": "Uppdatering",
                         "pages": [
-                          "sv/cli/update/status-and-history",
                           "sv/cli/update/repair-and-recovery",
                           "sv/cli/update/how-updates-run"
                         ]
@@ -46280,7 +46227,6 @@
                   },
                   "sv/reference/transcript-hygiene",
                   "sv/reference/memory-config",
-                  "sv/reference/database-engines",
                   "sv/reference/database-schemas",
                   {
                     "group": "Databasscheman",
