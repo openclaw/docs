@@ -14463,6 +14463,30 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Other QOL Improvements
   - H2: Other Bug Fixes
 
+## releases/2026.12.15.md
+
+- Route: /releases/2026.12.15
+- Headings:
+  - H1: OpenClaw v2026.12.15
+  - H2: Highlights
+  - H3: Change course without stopping your coding agent
+  - H3: Auto-retry when your usage limit resets
+  - H3: Download a local model from Settings
+  - H2: Installation and Onboarding
+  - H2: Web UI
+  - H2: Updates and Maintenance
+  - H2: Messaging
+  - H2: Memory
+  - H2: Skills
+  - H2: Native Apps
+  - H2: Models and Providers
+  - H2: Automations and Scheduling
+  - H2: Browser and Computer Use
+  - H2: Plugins and Integrations
+  - H2: Security and Privacy
+  - H2: Other QOL Improvements
+  - H2: Other Bug Fixes
+
 ## releases/2026.12.2.md
 
 - Route: /releases/2026.12.2
