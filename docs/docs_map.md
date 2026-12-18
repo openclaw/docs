@@ -12920,28 +12920,23 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /providers/clawrouter
 - Headings:
   - H2: Getting started
+  - H2: Model discovery
   - H2: Chat speed
-  - H2: Bedrock Converse
-  - H2: Vercel native Messages
   - H2: Utility model
   - H2: Decision models
   - H2: Text embeddings for memory
-  - H2: Managed non-interactive deployment
-  - H2: Readiness and live proof
-  - H2: Model discovery
-  - H2: Protocol and provider plugins
+  - H2: Native routes
+  - H3: OpenCode session identity
   - H2: Hosted web search
   - H2: Image generation
-  - H3: Native Google images
-  - H3: Native MiniMax H3 images
   - H2: Native Gradium speech
   - H2: Explicit Google continuation
   - H2: Quotas and usage
   - H2: Pool dashboard
+  - H2: Managed non-interactive deployment
+  - H2: Readiness and live proof
   - H2: Troubleshooting
-  - H2: Security behavior
   - H2: Related
-  - H2: OpenCode proxy session identity
 
 ## providers/cloudflare-ai-gateway.md
 
@@ -13098,7 +13093,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/google-ai-ultra-plan
 - Headings:
-  - H2: Before you start
   - H2: Sign in
   - H2: Choose a model
   - H2: Plan and Gemini API key together
@@ -13106,10 +13100,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Check your allowance
   - H2: Limits and errors
   - H3: Monthly plan allowance
-  - H3: Short burst limits
-  - H3: No eligible plan
-  - H3: Gemini permission removed
-  - H3: Google disabled OpenClaw's sign-in
   - H3: Temporary request failures
   - H2: Sign out or disconnect
   - H2: Privacy
@@ -13134,10 +13124,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Getting started
   - H2: Google AI Ultra plan
-  - H2: Gemini 4 Carbon
-  - H2: Gemini 4 Hydrogen
-  - H2: Runtime context
+  - H2: Models
+  - H3: Gemini 4 Carbon
+  - H3: Other models
   - H2: Capabilities
+  - H2: Thinking
   - H2: Decision models
   - H2: Web search
   - H2: Image generation
@@ -13270,9 +13261,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Hosted models through llmman
   - H2: Vision and image description
   - H2: Configuration
-  - H2: Common recipes
-  - H3: Model selection
-  - H3: Quick verification
   - H2: Advanced configuration
   - H2: Troubleshooting
   - H2: Related
