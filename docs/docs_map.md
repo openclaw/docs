@@ -7147,6 +7147,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Observability
   - H2: Choose the lifecycle mode
   - H2: Limits and recovery
+  - H3: Take a complete backup
   - H2: Update
   - H2: Troubleshooting
   - H2: Related
