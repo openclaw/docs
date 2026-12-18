@@ -9644,6 +9644,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Partitions
   - H2: Caller authority
   - H2: Runtime
+  - H3: Recover an interrupted edit after a device number change
   - H2: Limits
   - H2: Installed context-engine continuity qualification
 
