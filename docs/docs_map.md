@@ -5930,12 +5930,23 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Connection roles
   - H2: Scope levels
+  - H3: Automations
+  - H3: Self-service exceptions
+  - H3: Session-scoped access
   - H2: Named operator roles
-  - H3: Retained participant work
+  - H3: Role configuration
+  - H3: Role assignment
+  - H3: Access policy plugins
+  - H3: Live reload
+  - H3: Other people's sessions
+  - H3: Invited participation
+  - H3: Project grants
   - H3: Session approvals
   - H3: OpenClaw ID member roles
   - H3: Access program grants
   - H3: Model policy
+  - H3: Sandbox requirement
+  - H3: Scope ceiling
   - H2: Identity scope grants
   - H2: Method scope is only the first gate
   - H2: Device pairing approvals
@@ -5943,7 +5954,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Shared-secret auth
   - H2: Recovering from inactive authority
   - H2: Related
-  - H3: Automation administrator delegation across UI clients
 
 ## gateway/pairing.md
 
