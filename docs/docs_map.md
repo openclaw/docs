@@ -9,19 +9,6 @@ title: "Docs map"
 This file is generated from `docs/**/*.md` and `docs/**/*.mdx` headings to help agents navigate the documentation tree.
 Do not edit it by hand; run `pnpm docs:map:gen`.
 
-## agent-runtime-architecture.md
-
-- Route: /agent-runtime-architecture
-- Headings:
-  - H2: Runtime Layout
-  - H2: Boundaries
-  - H2: Streaming update ownership
-  - H2: Manifests
-  - H2: Runtime Selection
-  - H2: Model Runtime Generations
-  - H2: Compute workers
-  - H2: Related
-
 ## announcements/bluebubbles-imessage.md
 
 - Route: /announcements/bluebubbles-imessage
@@ -31,16 +18,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: What to do
   - H2: Migration notes
   - H2: See also
-
-## architecture/writer-admission-authority.md
-
-- Route: /architecture/writer-admission-authority
-- Headings:
-  - H1: Writer admission authority
-  - H2: Current owners and required transfers
-  - H2: Shared publication and retention
-  - H2: Service and typed operations
-  - H2: Incremental delivery and proof
 
 ## auth-credential-semantics.md
 
@@ -1154,16 +1131,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Node pairing state storage
   - H3: Notes
   - H2: Related docs
-
-## channels/qa-channel.md
-
-- Route: /channels/qa-channel
-- Headings:
-  - H2: What it does
-  - H2: Config
-  - H2: Runners
-  - H2: Installed-candidate fixtures
-  - H2: Related
 
 ## channels/qqbot.md
 
@@ -4390,15 +4357,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Durable outbound delivery
   - H2: Related
 
-## concepts/runtime-profiles.md
-
-- Route: /concepts/runtime-profiles
-- Headings:
-  - H2: Profiles
-  - H2: Features that execute code
-  - H2: Plugins fetched after the build
-  - H2: String-codegen hardening
-
 ## concepts/session-attachment.md
 
 - Route: /concepts/session-attachment
@@ -4562,15 +4520,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Progress draft rendering
   - H3: Commentary progress lane
   - H2: Related
-
-## concepts/subagent-yield-handoff.md
-
-- Route: /concepts/subagent-yield-handoff
-- Headings:
-  - H1: Subagent yield handoff
-  - H2: Ownership through the handoff
-  - H2: Invariants
-  - H2: Progress after yield
 
 ## concepts/system-prompt.md
 
@@ -7634,11 +7583,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Health check failures
   - H2: Next steps
 
-## install/standalone-aot-actions.md
-
-- Route: /install/standalone-aot-actions
-- Headings: none
-
 ## install/standalone.md
 
 - Route: /install/standalone
@@ -7724,17 +7668,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Choose an automatic-update schedule
   - H3: Update campaigns
   - H3: Owed plugin steps
-
-## install/updating/implementation-background.md
-
-- Route: /install/updating/implementation-background
-- Headings:
-  - H2: Implementation notes
-  - H3: Release updates
-  - H3: Uncovered database paths
-  - H3: Proof for update changes
-  - H3: Recorded contract notes
-  - H3: Migration integrity checks
 
 ## install/updating/legacy-linux-profiles.md
 
@@ -8183,16 +8116,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Client behavior
   - H2: Related
 
-## openclaw-agent-runtime.md
-
-- Route: /openclaw-agent-runtime
-- Headings:
-  - H2: Type checking and linting
-  - H2: Running Agent Runtime Tests
-  - H2: Manual testing
-  - H2: Clean slate reset
-  - H2: Related
-
 ## platforms/android.md
 
 - Route: /platforms/android
@@ -8388,26 +8311,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Migrating documents from a custom root
   - H2: Related
 
-## platforms/mac/dev-setup.md
-
-- Route: /platforms/mac/dev-setup
-- Headings:
-  - H1: macOS developer setup
-  - H2: Prerequisites
-  - H2: 1. Install dependencies
-  - H2: 2. Build and package the app
-  - H3: Replace an installed release app
-  - H3: Shared Bun pin and repin gate
-  - H2: 3. Install the CLI and Gateway
-  - H2: Run native tests safely
-  - H2: Troubleshooting
-  - H3: Build fails while freezing Peekaboo sources
-  - H3: Build fails: toolchain or SDK mismatch
-  - H3: Build fails: MLX voice helper Metal shaders
-  - H3: App crashes on permission grant
-  - H3: Gateway "Starting..." indefinitely
-  - H2: Related
-
 ## platforms/mac/health.md
 
 - Route: /platforms/mac/health
@@ -8459,18 +8362,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Debug override
   - H2: Testing checklist
   - H2: Related
-
-## platforms/mac/openclaw-id-sign-in-testing.md
-
-- Route: /platforms/mac/openclaw-id-sign-in-testing
-- Headings:
-  - H1: Mac OpenClaw ID sign-in testing
-  - H2: 1. Prepare an isolated Mac
-  - H2: 2. What the native regression proves
-  - H3: Red/green comparison
-  - H2: 3. GitHub Actions and remaining focused checks
-  - H2: 4. Test the actual app against OpenClaw ID
-  - H2: 5. Evidence to return
 
 ## platforms/mac/peekaboo.md
 
@@ -8633,17 +8524,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: HealthKit summaries
   - H2: Official iOS push relay
   - H2: Reconcile each disclosure
-
-## platforms/mobile-store-release-readiness.md
-
-- Route: /platforms/mobile-store-release-readiness
-- Headings:
-  - H2: Identify the candidate
-  - H2: Inspect the signed artifacts
-  - H3: iOS
-  - H3: Android
-  - H2: Verify runtime behavior
-  - H2: Hand off console and disclosure evidence
 
 ## platforms/omarchy.md
 
@@ -11361,11 +11241,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
-## plugins/research-adapters.md
-
-- Route: /plugins/research-adapters
-- Headings: none
-
 ## plugins/runtime-compatibility.md
 
 - Route: /plugins/runtime-compatibility
@@ -13629,43 +13504,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Advanced configuration
   - H2: Related
 
-## refactor/conversation-transcript-ownership.md
-
-- Route: /refactor/conversation-transcript-ownership
-- Headings:
-  - H1: Conversation transcript ownership
-  - H2: Problem
-  - H2: Decision
-  - H3: Rule 1: the transcript matches the chat
-  - H3: Rule 2: a job runs in a chat, or in the background
-  - H3: One owner
-  - H2: Considered options
-  - H2: Status and order
-  - H2: Limits and risks
-
-## refactor/cron-worker-owned.md
-
-- Route: /refactor/cron-worker-owned
-- Headings:
-  - H1: Worker-owned cron
-  - H2: Current design and contract
-  - H3: Preserve observable behavior
-  - H2: Proposed ownership and flow
-  - H3: Rows and idempotency
-  - H3: Common failures, cheaply handled
-  - H2: Delete and consolidate
-  - H2: Existing data and staged PRs
-
-## refactor/transcript-event-bytes.md
-
-- Route: /refactor/transcript-event-bytes
-- Headings:
-  - H1: Transcript event bytes
-  - H2: Current allocations
-  - H2: Representation and lifecycle
-  - H2: First slice and remaining work
-  - H3: Slice 2: retain the owned shared-response buffer
-
 ## reference/AGENTS.default.md
 
 - Route: /reference/AGENTS.default
@@ -13683,27 +13521,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Core skills (enable in Settings → Skills)
   - H2: Usage notes
   - H2: Related
-
-## reference/RELEASING.md
-
-- Route: /reference/RELEASING
-- Headings:
-  - H2: Release channels
-  - H2: Version naming
-  - H2: Release cadence
-  - H2: Release validation
-  - H3: Operator capabilities
-  - H3: Resume activation while ClawHub recovery is independent
-  - H3: Explicit beta plugin authentication deferrals
-  - H3: Beta.1 plugin trust closeout
-  - H3: Watch publication
-  - H3: Plugin SDK evidence transport
-  - H3: Shared qualification validation
-  - H3: Frozen qualification identity
-  - H2: Packages and apps can become available at different times
-  - H2: Release notes and verification
-  - H3: Downstream packaging
-  - H2: Maintainer procedures
 
 ## reference/api-usage-costs.md
 
@@ -13724,18 +13541,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Talk (speech)
   - H3: Skills (third-party APIs)
   - H2: Related
-
-## reference/control-ui-warm-transcript-design.md
-
-- Route: /reference/control-ui-warm-transcript-design
-- Headings:
-  - H1: Earlier warm transcript display
-  - H2: Existing behavior and proposed change
-  - H2: Identity and revalidation
-  - H2: Privacy, bounds, and failure behavior
-  - H2: Implementation and proof
-  - H3: Measurement contract
-  - H3: October 24 measurements
 
 ## reference/credits.md
 
@@ -13938,78 +13743,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Updating the database
   - H2: Related
 
-## reference/full-release-validation.md
-
-- Route: /reference/full-release-validation
-- Headings:
-  - H2: Where each section moved
-  - H2: Related
-
-## reference/full-release-validation/continuation.md
-
-- Route: /reference/full-release-validation/continuation
-- Headings:
-  - H2: Continue failed child jobs
-  - H2: Reuse publication artifacts on a fresh dispatch
-  - H2: Pinned aggregate recovery
-  - H3: Cancel an owned validation tree
-  - H3: Automatic retries for declared flakes
-  - H3: Read publication observations
-  - H3: Post-merge continuation proof
-
-## reference/full-release-validation/dispatch.md
-
-- Route: /reference/full-release-validation/dispatch
-- Headings:
-  - H2: Check the hosted npm source and package build
-  - H2: Recover qualification tooling without changing the candidate
-  - H3: November 2026 plan-cache restoration incident
-  - H2: Exact frozen-target test omissions
-  - H2: Retain and reconcile the root request
-  - H2: Select coverage
-  - H3: Historical artifact and workload identity
-
-## reference/full-release-validation/evidence.md
-
-- Route: /reference/full-release-validation/evidence
-- Headings:
-  - H2: Evidence to keep
-  - H2: Changelog-only reuse
-  - H2: Stable-qualified beta to final
-  - H2: Bounded publication recovery
-  - H2: Release-tooling waivers
-  - H2: Receipt-backed aggregate recovery
-  - H3: Recover with a later waiver ledger
-  - H2: Workflow files
-
-## reference/full-release-validation/extended-stable.md
-
-- Route: /reference/full-release-validation/extended-stable
-- Headings:
-  - H2: Extended-stable validation
-
-## reference/full-release-validation/profiles.md
-
-- Route: /reference/full-release-validation/profiles
-- Headings:
-  - H2: Release profiles
-  - H2: Full-only additions
-  - H2: Focused reruns
-
-## reference/full-release-validation/release-checks.md
-
-- Route: /reference/full-release-validation/release-checks
-- Headings:
-  - H2: Release checks stages
-  - H2: Windows-node candidate lanes
-  - H2: Docker release-path chunks
-
-## reference/full-release-validation/stages.md
-
-- Route: /reference/full-release-validation/stages
-- Headings:
-  - H2: Top-level stages
-
 ## reference/memory-config.md
 
 - Route: /reference/memory-config
@@ -14086,38 +13819,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Session prefix stability
   - H2: Quick troubleshooting
   - H2: Related
-
-## reference/pull-request-review-flow.md
-
-- Route: /reference/pull-request-review-flow
-- Headings:
-  - H2: Simplification before publication
-  - H2: Local review before a PR
-  - H3: Set up a local reviewer
-  - H3: Report the actual review
-  - H2: Barnacle
-  - H2: ClawSweeper
-  - H2: Improve a PR during review
-  - H2: Maintainer review artifacts
-  - H2: When automation stays quiet
-  - H2: Troubleshooting
-  - H2: Forking the automation
-  - H2: Related
-
-## reference/release-performance-sweep.md
-
-- Route: /reference/release-performance-sweep
-- Headings:
-  - H2: Snapshot
-  - H2: What Changed In 5.28
-  - H2: Headline Numbers
-  - H3: Install footprint
-  - H3: npm package size
-  - H2: Historical agent turn summary
-  - H2: Source checks
-  - H2: Install footprint audit
-  - H3: Shrinkwrap boundary
-  - H2: Supply-chain interpretation
 
 ## reference/rich-output-protocol.md
 
@@ -14237,34 +13938,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Two persistence layers
   - H2: On-disk locations
-
-## reference/session-start-measurement.md
-
-- Route: /reference/session-start-measurement
-- Headings: none
-
-## reference/team-immutable-update-design.md
-
-- Route: /reference/team-immutable-update-design
-- Headings:
-  - H1: Team immutable update design
-  - H2: Implementation status
-  - H2: Problem and performance boundary
-  - H2: Existing owners on main
-  - H3: Installation, preparation, and activation
-  - H3: Lifecycle, migrations, recovery, and reporting
-  - H3: Controller disposition
-  - H2: Proposed contract
-  - H3: Detect and adopt an immutable installation
-  - H3: Prepare everything possible while the previous Gateway serves
-  - H3: Drain, migrate when required, and activate
-  - H3: Keep recovery independent of the database being recovered
-  - H3: Give Doctor budgets that describe the work
-  - H3: Service definition
-  - H2: Migrate the current controller without two writers
-  - H2: Proof matrix and rollout slices
-  - H3: Three proposed PRs
-  - H2: Review decisions and evidence gaps
 
 ## reference/templates/AGENTS.dev.md
 
@@ -15840,42 +15513,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Recommended blocked destinations
   - H2: Limits
   - H2: Related
-
-## specs/codex-supervision.md
-
-- Route: /specs/codex-supervision
-- Headings:
-  - H1: Codex supervision
-  - H2: Goal
-  - H2: Product boundary
-  - H2: Ownership
-  - H2: Catalog flow
-  - H2: Operator CLI boundary
-  - H2: OpenClaw message forks
-  - H2: Local continuation
-  - H2: Archive behavior
-  - H2: Active thread safety
-  - H2: Paired-node boundary
-  - H2: Permissions
-  - H2: Compatibility
-  - H2: Future work
-  - H2: Acceptance tests
-  - H2: Related
-
-## specs/native-local-personal-identity.md
-
-- Route: /specs/native-local-personal-identity
-- Headings:
-  - H1: Native local personal identity proposal
-  - H2: Outcome
-  - H2: User problem and intended outcome
-  - H2: Existing ownership and related work
-  - H2: Proposed journey
-  - H2: Trust and security requirements
-  - H2: Decisions requested from Core
-  - H2: Proposed implementation PR sequence
-  - H2: Acceptance evidence required
-  - H2: Alternatives and guidance
 
 ## start/bootstrapping.md
 
@@ -17640,19 +17277,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Feedback and support
   - H2: Related
 
-## web/control-ui/asset-delivery.md
-
-- Route: /web/control-ui/asset-delivery
-- Headings:
-  - H2: Current delivery owners
-  - H2: Compression measurement
-  - H2: Route delivery hints
-  - H2: Service-worker navigation
-  - H2: HTTP multiplexing
-  - H3: Direct HTTP/2 design boundary
-  - H2: Fonts
-  - H2: App-shell fallback
-
 ## web/control-ui/chat.md
 
 - Route: /web/control-ui/chat
@@ -17853,32 +17477,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Activity tab
   - H3: Run inspector
   - H2: Meetings page
-
-## web/dashboard-architecture.md
-
-- Route: /web/dashboard-architecture
-- Headings:
-  - H2: Vision
-  - H2: Concepts
-  - H2: UX flows
-  - H2: Interaction tiers
-  - H2: Widget model and hosting
-  - H3: Widgets host content; MCP apps are one content kind
-  - H3: Website widgets
-  - H3: Browser dashboards
-  - H3: Native data reports
-  - H3: Plugin capability declarations
-  - H3: Authenticated GitHub reads
-  - H3: Modeled residual: WebRTC data channels
-  - H3: Transcript display: one widget card
-  - H3: Server-sourced widgets (pinned MCP apps)
-  - H3: WorkBoard integration
-  - H2: Layout: fluid grid
-  - H2: Data model (per-agent DB)
-  - H2: Protocol surface
-  - H2: Agent tools
-  - H2: What this replaces
-  - H2: Current boundaries
 
 ## web/dashboard.md
 

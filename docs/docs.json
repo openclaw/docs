@@ -328,27 +328,27 @@
     },
     {
       "source": "/help/gpt54-codex-agentic-parity",
-      "destination": "/agent-runtime-architecture"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/agent-runtime-architecture.md"
     },
     {
       "source": "/help/gpt54-codex-agentic-parity-maintainers",
-      "destination": "/agent-runtime-architecture"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/agent-runtime-architecture.md"
     },
     {
       "source": "/help/gpt55-codex-agentic-parity",
-      "destination": "/agent-runtime-architecture"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/agent-runtime-architecture.md"
     },
     {
       "source": "/help/gpt55-codex-agentic-parity-maintainers",
-      "destination": "/agent-runtime-architecture"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/agent-runtime-architecture.md"
     },
     {
       "source": "/pi",
-      "destination": "/agent-runtime-architecture"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/agent-runtime-architecture.md"
     },
     {
       "source": "/pi-dev",
-      "destination": "/openclaw-agent-runtime"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/openclaw-agent-runtime.md"
     },
     {
       "source": "/providers/modelstudio",
@@ -384,7 +384,7 @@
     },
     {
       "source": "/specs/claw-supervisor",
-      "destination": "/specs/codex-supervision"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/specs/codex-supervision.md"
     },
     {
       "source": "/gateway/admin-http-rpc",
@@ -604,7 +604,7 @@
     },
     {
       "source": "/RELEASING",
-      "destination": "/reference/RELEASING"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/RELEASING.md"
     },
     {
       "source": "/agent",
@@ -860,7 +860,7 @@
     },
     {
       "source": "/mac/dev-setup",
-      "destination": "/platforms/mac/dev-setup"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/platforms/mac/dev-setup.md"
     },
     {
       "source": "/mac/health",
@@ -888,7 +888,7 @@
     },
     {
       "source": "/mac/release",
-      "destination": "/reference/RELEASING"
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/RELEASING.md"
     },
     {
       "source": "/mac/remote",
@@ -1705,6 +1705,138 @@
     {
       "source": "/channels/telegram/troubleshooting",
       "destination": "/channels/troubleshooting-teams-slack-telegram#telegram"
+    },
+    {
+      "source": "/reference/RELEASING",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/RELEASING.md"
+    },
+    {
+      "source": "/reference/full-release-validation",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation.md"
+    },
+    {
+      "source": "/reference/full-release-validation/continuation",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/continuation.md"
+    },
+    {
+      "source": "/reference/full-release-validation/dispatch",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/dispatch.md"
+    },
+    {
+      "source": "/reference/full-release-validation/evidence",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/evidence.md"
+    },
+    {
+      "source": "/reference/full-release-validation/extended-stable",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/extended-stable.md"
+    },
+    {
+      "source": "/reference/full-release-validation/profiles",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/profiles.md"
+    },
+    {
+      "source": "/reference/full-release-validation/release-checks",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/release-checks.md"
+    },
+    {
+      "source": "/reference/full-release-validation/stages",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/full-release-validation/stages.md"
+    },
+    {
+      "source": "/reference/pull-request-review-flow",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/pull-request-review-flow.md"
+    },
+    {
+      "source": "/reference/release-performance-sweep",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/release-performance-sweep.md"
+    },
+    {
+      "source": "/agent-runtime-architecture",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/agent-runtime-architecture.md"
+    },
+    {
+      "source": "/architecture/writer-admission-authority",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/architecture/writer-admission-authority.md"
+    },
+    {
+      "source": "/concepts/runtime-profiles",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/concepts/runtime-profiles.md"
+    },
+    {
+      "source": "/concepts/subagent-yield-handoff",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/concepts/subagent-yield-handoff.md"
+    },
+    {
+      "source": "/install/standalone-aot-actions",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/install/standalone-aot-actions.md"
+    },
+    {
+      "source": "/install/updating/implementation-background",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/install/updating/implementation-background.md"
+    },
+    {
+      "source": "/openclaw-agent-runtime",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/openclaw-agent-runtime.md"
+    },
+    {
+      "source": "/plugins/research-adapters",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/plugins/research-adapters.md"
+    },
+    {
+      "source": "/refactor/conversation-transcript-ownership",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/refactor/conversation-transcript-ownership.md"
+    },
+    {
+      "source": "/refactor/cron-worker-owned",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/refactor/cron-worker-owned.md"
+    },
+    {
+      "source": "/refactor/transcript-event-bytes",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/refactor/transcript-event-bytes.md"
+    },
+    {
+      "source": "/reference/control-ui-warm-transcript-design",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/control-ui-warm-transcript-design.md"
+    },
+    {
+      "source": "/reference/session-start-measurement",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/session-start-measurement.md"
+    },
+    {
+      "source": "/reference/team-immutable-update-design",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/reference/team-immutable-update-design.md"
+    },
+    {
+      "source": "/specs/codex-supervision",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/specs/codex-supervision.md"
+    },
+    {
+      "source": "/specs/native-local-personal-identity",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/specs/native-local-personal-identity.md"
+    },
+    {
+      "source": "/web/control-ui/asset-delivery",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/web/control-ui/asset-delivery.md"
+    },
+    {
+      "source": "/web/dashboard-architecture",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/web/dashboard-architecture.md"
+    },
+    {
+      "source": "/channels/qa-channel",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/channels/qa-channel.md"
+    },
+    {
+      "source": "/platforms/mac/dev-setup",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/platforms/mac/dev-setup.md"
+    },
+    {
+      "source": "/platforms/mac/openclaw-id-sign-in-testing",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/platforms/mac/openclaw-id-sign-in-testing.md"
+    },
+    {
+      "source": "/platforms/mobile-store-release-readiness",
+      "destination": "https://github.com/openclaw/openclaw/blob/main/contributing/platforms/mobile-store-release-readiness.md"
     }
   ],
   "navigation": {
@@ -2165,8 +2297,7 @@
                         ]
                       },
                       "plugins/codex-native-plugins",
-                      "plugins/codex-supervision",
-                      "specs/codex-supervision"
+                      "plugins/codex-supervision"
                     ]
                   },
                   "plugins/copilot",
@@ -2769,7 +2900,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "platforms/mac/dev-setup",
                       "platforms/mac/menu-bar",
                       "platforms/mac/icon",
                       "platforms/mac/permissions",
@@ -3158,7 +3288,6 @@
                   "web/notifications",
                   "web/dashboard",
                   "web/dashboards",
-                  "web/dashboard-architecture",
                   "web/urls",
                   "web/webchat",
                   "web/tui",
@@ -3561,8 +3690,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "agent-runtime-architecture",
-                  "openclaw-agent-runtime",
                   "reference/openclaw-ai",
                   "reference/token-use",
                   "reference/api-usage-costs",
@@ -3612,8 +3739,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "reference/credits",
-                  "reference/pull-request-review-flow"
+                  "reference/credits"
                 ]
               }
             ]
@@ -3680,21 +3806,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "reference/RELEASING",
-                  "reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "reference/full-release-validation/dispatch",
-                      "reference/full-release-validation/continuation",
-                      "reference/full-release-validation/extended-stable",
-                      "reference/full-release-validation/stages",
-                      "reference/full-release-validation/release-checks",
-                      "reference/full-release-validation/profiles",
-                      "reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "reference/release-performance-sweep",
                   "gateway/security/dependency-locking"
                 ]
               }
@@ -4287,8 +4398,7 @@
                         ]
                       },
                       "zh-CN/plugins/codex-native-plugins",
-                      "zh-CN/plugins/codex-supervision",
-                      "zh-CN/specs/codex-supervision"
+                      "zh-CN/plugins/codex-supervision"
                     ]
                   },
                   "zh-CN/plugins/copilot",
@@ -4857,7 +4967,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "zh-CN/platforms/mac/dev-setup",
                       "zh-CN/platforms/mac/menu-bar",
                       "zh-CN/platforms/mac/icon",
                       "zh-CN/platforms/mac/permissions",
@@ -5246,7 +5355,6 @@
                   "zh-CN/web/notifications",
                   "zh-CN/web/dashboard",
                   "zh-CN/web/dashboards",
-                  "zh-CN/web/dashboard-architecture",
                   "zh-CN/web/urls",
                   "zh-CN/web/webchat",
                   "zh-CN/web/tui",
@@ -5649,8 +5757,6 @@
               {
                 "group": "技术参考",
                 "pages": [
-                  "zh-CN/agent-runtime-architecture",
-                  "zh-CN/openclaw-agent-runtime",
                   "zh-CN/reference/openclaw-ai",
                   "zh-CN/reference/token-use",
                   "zh-CN/reference/api-usage-costs",
@@ -5700,8 +5806,7 @@
               {
                 "group": "项目",
                 "pages": [
-                  "zh-CN/reference/credits",
-                  "zh-CN/reference/pull-request-review-flow"
+                  "zh-CN/reference/credits"
                 ]
               }
             ]
@@ -5766,23 +5871,8 @@
                 ]
               },
               {
-                "group": "发布流程",
+                "group": "Release process",
                 "pages": [
-                  "zh-CN/reference/RELEASING",
-                  "zh-CN/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "zh-CN/reference/full-release-validation/dispatch",
-                      "zh-CN/reference/full-release-validation/continuation",
-                      "zh-CN/reference/full-release-validation/extended-stable",
-                      "zh-CN/reference/full-release-validation/stages",
-                      "zh-CN/reference/full-release-validation/release-checks",
-                      "zh-CN/reference/full-release-validation/profiles",
-                      "zh-CN/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "zh-CN/reference/release-performance-sweep",
                   "zh-CN/gateway/security/dependency-locking"
                 ]
               }
@@ -6375,8 +6465,7 @@
                         ]
                       },
                       "zh-TW/plugins/codex-native-plugins",
-                      "zh-TW/plugins/codex-supervision",
-                      "zh-TW/specs/codex-supervision"
+                      "zh-TW/plugins/codex-supervision"
                     ]
                   },
                   "zh-TW/plugins/copilot",
@@ -6945,7 +7034,6 @@
                   {
                     "group": "設定",
                     "pages": [
-                      "zh-TW/platforms/mac/dev-setup",
                       "zh-TW/platforms/mac/menu-bar",
                       "zh-TW/platforms/mac/icon",
                       "zh-TW/platforms/mac/permissions",
@@ -7334,7 +7422,6 @@
                   "zh-TW/web/notifications",
                   "zh-TW/web/dashboard",
                   "zh-TW/web/dashboards",
-                  "zh-TW/web/dashboard-architecture",
                   "zh-TW/web/urls",
                   "zh-TW/web/webchat",
                   "zh-TW/web/tui",
@@ -7737,8 +7824,6 @@
               {
                 "group": "技術參考",
                 "pages": [
-                  "zh-TW/agent-runtime-architecture",
-                  "zh-TW/openclaw-agent-runtime",
                   "zh-TW/reference/openclaw-ai",
                   "zh-TW/reference/token-use",
                   "zh-TW/reference/api-usage-costs",
@@ -7788,8 +7873,7 @@
               {
                 "group": "專案與貢獻",
                 "pages": [
-                  "zh-TW/reference/credits",
-                  "zh-TW/reference/pull-request-review-flow"
+                  "zh-TW/reference/credits"
                 ]
               }
             ]
@@ -7856,21 +7940,6 @@
               {
                 "group": "發布流程",
                 "pages": [
-                  "zh-TW/reference/RELEASING",
-                  "zh-TW/reference/full-release-validation",
-                  {
-                    "group": "完整版本驗證",
-                    "pages": [
-                      "zh-TW/reference/full-release-validation/dispatch",
-                      "zh-TW/reference/full-release-validation/continuation",
-                      "zh-TW/reference/full-release-validation/extended-stable",
-                      "zh-TW/reference/full-release-validation/stages",
-                      "zh-TW/reference/full-release-validation/release-checks",
-                      "zh-TW/reference/full-release-validation/profiles",
-                      "zh-TW/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "zh-TW/reference/release-performance-sweep",
                   "zh-TW/gateway/security/dependency-locking"
                 ]
               }
@@ -8463,8 +8532,7 @@
                         ]
                       },
                       "ja-JP/plugins/codex-native-plugins",
-                      "ja-JP/plugins/codex-supervision",
-                      "ja-JP/specs/codex-supervision"
+                      "ja-JP/plugins/codex-supervision"
                     ]
                   },
                   "ja-JP/plugins/copilot",
@@ -9033,7 +9101,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "ja-JP/platforms/mac/dev-setup",
                       "ja-JP/platforms/mac/menu-bar",
                       "ja-JP/platforms/mac/icon",
                       "ja-JP/platforms/mac/permissions",
@@ -9422,7 +9489,6 @@
                   "ja-JP/web/notifications",
                   "ja-JP/web/dashboard",
                   "ja-JP/web/dashboards",
-                  "ja-JP/web/dashboard-architecture",
                   "ja-JP/web/urls",
                   "ja-JP/web/webchat",
                   "ja-JP/web/tui",
@@ -9825,8 +9891,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "ja-JP/agent-runtime-architecture",
-                  "ja-JP/openclaw-agent-runtime",
                   "ja-JP/reference/openclaw-ai",
                   "ja-JP/reference/token-use",
                   "ja-JP/reference/api-usage-costs",
@@ -9876,8 +9940,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "ja-JP/reference/credits",
-                  "ja-JP/reference/pull-request-review-flow"
+                  "ja-JP/reference/credits"
                 ]
               }
             ]
@@ -9944,21 +10007,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "ja-JP/reference/RELEASING",
-                  "ja-JP/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "ja-JP/reference/full-release-validation/dispatch",
-                      "ja-JP/reference/full-release-validation/continuation",
-                      "ja-JP/reference/full-release-validation/extended-stable",
-                      "ja-JP/reference/full-release-validation/stages",
-                      "ja-JP/reference/full-release-validation/release-checks",
-                      "ja-JP/reference/full-release-validation/profiles",
-                      "ja-JP/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "ja-JP/reference/release-performance-sweep",
                   "ja-JP/gateway/security/dependency-locking"
                 ]
               }
@@ -10551,8 +10599,7 @@
                         ]
                       },
                       "es/plugins/codex-native-plugins",
-                      "es/plugins/codex-supervision",
-                      "es/specs/codex-supervision"
+                      "es/plugins/codex-supervision"
                     ]
                   },
                   "es/plugins/copilot",
@@ -11121,7 +11168,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "es/platforms/mac/dev-setup",
                       "es/platforms/mac/menu-bar",
                       "es/platforms/mac/icon",
                       "es/platforms/mac/permissions",
@@ -11510,7 +11556,6 @@
                   "es/web/notifications",
                   "es/web/dashboard",
                   "es/web/dashboards",
-                  "es/web/dashboard-architecture",
                   "es/web/urls",
                   "es/web/webchat",
                   "es/web/tui",
@@ -11913,8 +11958,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "es/agent-runtime-architecture",
-                  "es/openclaw-agent-runtime",
                   "es/reference/openclaw-ai",
                   "es/reference/token-use",
                   "es/reference/api-usage-costs",
@@ -11964,8 +12007,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "es/reference/credits",
-                  "es/reference/pull-request-review-flow"
+                  "es/reference/credits"
                 ]
               }
             ]
@@ -12032,21 +12074,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "es/reference/RELEASING",
-                  "es/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "es/reference/full-release-validation/dispatch",
-                      "es/reference/full-release-validation/continuation",
-                      "es/reference/full-release-validation/extended-stable",
-                      "es/reference/full-release-validation/stages",
-                      "es/reference/full-release-validation/release-checks",
-                      "es/reference/full-release-validation/profiles",
-                      "es/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "es/reference/release-performance-sweep",
                   "es/gateway/security/dependency-locking"
                 ]
               }
@@ -12639,8 +12666,7 @@
                         ]
                       },
                       "pt-BR/plugins/codex-native-plugins",
-                      "pt-BR/plugins/codex-supervision",
-                      "pt-BR/specs/codex-supervision"
+                      "pt-BR/plugins/codex-supervision"
                     ]
                   },
                   "pt-BR/plugins/copilot",
@@ -13209,7 +13235,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "pt-BR/platforms/mac/dev-setup",
                       "pt-BR/platforms/mac/menu-bar",
                       "pt-BR/platforms/mac/icon",
                       "pt-BR/platforms/mac/permissions",
@@ -13598,7 +13623,6 @@
                   "pt-BR/web/notifications",
                   "pt-BR/web/dashboard",
                   "pt-BR/web/dashboards",
-                  "pt-BR/web/dashboard-architecture",
                   "pt-BR/web/urls",
                   "pt-BR/web/webchat",
                   "pt-BR/web/tui",
@@ -14001,8 +14025,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "pt-BR/agent-runtime-architecture",
-                  "pt-BR/openclaw-agent-runtime",
                   "pt-BR/reference/openclaw-ai",
                   "pt-BR/reference/token-use",
                   "pt-BR/reference/api-usage-costs",
@@ -14052,8 +14074,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "pt-BR/reference/credits",
-                  "pt-BR/reference/pull-request-review-flow"
+                  "pt-BR/reference/credits"
                 ]
               }
             ]
@@ -14120,21 +14141,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "pt-BR/reference/RELEASING",
-                  "pt-BR/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "pt-BR/reference/full-release-validation/dispatch",
-                      "pt-BR/reference/full-release-validation/continuation",
-                      "pt-BR/reference/full-release-validation/extended-stable",
-                      "pt-BR/reference/full-release-validation/stages",
-                      "pt-BR/reference/full-release-validation/release-checks",
-                      "pt-BR/reference/full-release-validation/profiles",
-                      "pt-BR/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "pt-BR/reference/release-performance-sweep",
                   "pt-BR/gateway/security/dependency-locking"
                 ]
               }
@@ -14727,8 +14733,7 @@
                         ]
                       },
                       "ko/plugins/codex-native-plugins",
-                      "ko/plugins/codex-supervision",
-                      "ko/specs/codex-supervision"
+                      "ko/plugins/codex-supervision"
                     ]
                   },
                   "ko/plugins/copilot",
@@ -15297,7 +15302,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "ko/platforms/mac/dev-setup",
                       "ko/platforms/mac/menu-bar",
                       "ko/platforms/mac/icon",
                       "ko/platforms/mac/permissions",
@@ -15686,7 +15690,6 @@
                   "ko/web/notifications",
                   "ko/web/dashboard",
                   "ko/web/dashboards",
-                  "ko/web/dashboard-architecture",
                   "ko/web/urls",
                   "ko/web/webchat",
                   "ko/web/tui",
@@ -16089,8 +16092,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "ko/agent-runtime-architecture",
-                  "ko/openclaw-agent-runtime",
                   "ko/reference/openclaw-ai",
                   "ko/reference/token-use",
                   "ko/reference/api-usage-costs",
@@ -16140,8 +16141,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "ko/reference/credits",
-                  "ko/reference/pull-request-review-flow"
+                  "ko/reference/credits"
                 ]
               }
             ]
@@ -16208,21 +16208,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "ko/reference/RELEASING",
-                  "ko/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "ko/reference/full-release-validation/dispatch",
-                      "ko/reference/full-release-validation/continuation",
-                      "ko/reference/full-release-validation/extended-stable",
-                      "ko/reference/full-release-validation/stages",
-                      "ko/reference/full-release-validation/release-checks",
-                      "ko/reference/full-release-validation/profiles",
-                      "ko/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "ko/reference/release-performance-sweep",
                   "ko/gateway/security/dependency-locking"
                 ]
               }
@@ -16815,8 +16800,7 @@
                         ]
                       },
                       "de/plugins/codex-native-plugins",
-                      "de/plugins/codex-supervision",
-                      "de/specs/codex-supervision"
+                      "de/plugins/codex-supervision"
                     ]
                   },
                   "de/plugins/copilot",
@@ -17385,7 +17369,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "de/platforms/mac/dev-setup",
                       "de/platforms/mac/menu-bar",
                       "de/platforms/mac/icon",
                       "de/platforms/mac/permissions",
@@ -17774,7 +17757,6 @@
                   "de/web/notifications",
                   "de/web/dashboard",
                   "de/web/dashboards",
-                  "de/web/dashboard-architecture",
                   "de/web/urls",
                   "de/web/webchat",
                   "de/web/tui",
@@ -18177,8 +18159,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "de/agent-runtime-architecture",
-                  "de/openclaw-agent-runtime",
                   "de/reference/openclaw-ai",
                   "de/reference/token-use",
                   "de/reference/api-usage-costs",
@@ -18228,8 +18208,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "de/reference/credits",
-                  "de/reference/pull-request-review-flow"
+                  "de/reference/credits"
                 ]
               }
             ]
@@ -18296,21 +18275,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "de/reference/RELEASING",
-                  "de/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "de/reference/full-release-validation/dispatch",
-                      "de/reference/full-release-validation/continuation",
-                      "de/reference/full-release-validation/extended-stable",
-                      "de/reference/full-release-validation/stages",
-                      "de/reference/full-release-validation/release-checks",
-                      "de/reference/full-release-validation/profiles",
-                      "de/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "de/reference/release-performance-sweep",
                   "de/gateway/security/dependency-locking"
                 ]
               }
@@ -18903,8 +18867,7 @@
                         ]
                       },
                       "fr/plugins/codex-native-plugins",
-                      "fr/plugins/codex-supervision",
-                      "fr/specs/codex-supervision"
+                      "fr/plugins/codex-supervision"
                     ]
                   },
                   "fr/plugins/copilot",
@@ -19473,7 +19436,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "fr/platforms/mac/dev-setup",
                       "fr/platforms/mac/menu-bar",
                       "fr/platforms/mac/icon",
                       "fr/platforms/mac/permissions",
@@ -19862,7 +19824,6 @@
                   "fr/web/notifications",
                   "fr/web/dashboard",
                   "fr/web/dashboards",
-                  "fr/web/dashboard-architecture",
                   "fr/web/urls",
                   "fr/web/webchat",
                   "fr/web/tui",
@@ -20265,8 +20226,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "fr/agent-runtime-architecture",
-                  "fr/openclaw-agent-runtime",
                   "fr/reference/openclaw-ai",
                   "fr/reference/token-use",
                   "fr/reference/api-usage-costs",
@@ -20316,8 +20275,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "fr/reference/credits",
-                  "fr/reference/pull-request-review-flow"
+                  "fr/reference/credits"
                 ]
               }
             ]
@@ -20384,21 +20342,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "fr/reference/RELEASING",
-                  "fr/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "fr/reference/full-release-validation/dispatch",
-                      "fr/reference/full-release-validation/continuation",
-                      "fr/reference/full-release-validation/extended-stable",
-                      "fr/reference/full-release-validation/stages",
-                      "fr/reference/full-release-validation/release-checks",
-                      "fr/reference/full-release-validation/profiles",
-                      "fr/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "fr/reference/release-performance-sweep",
                   "fr/gateway/security/dependency-locking"
                 ]
               }
@@ -20991,8 +20934,7 @@
                         ]
                       },
                       "hi/plugins/codex-native-plugins",
-                      "hi/plugins/codex-supervision",
-                      "hi/specs/codex-supervision"
+                      "hi/plugins/codex-supervision"
                     ]
                   },
                   "hi/plugins/copilot",
@@ -21561,7 +21503,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "hi/platforms/mac/dev-setup",
                       "hi/platforms/mac/menu-bar",
                       "hi/platforms/mac/icon",
                       "hi/platforms/mac/permissions",
@@ -21950,7 +21891,6 @@
                   "hi/web/notifications",
                   "hi/web/dashboard",
                   "hi/web/dashboards",
-                  "hi/web/dashboard-architecture",
                   "hi/web/urls",
                   "hi/web/webchat",
                   "hi/web/tui",
@@ -22353,8 +22293,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "hi/agent-runtime-architecture",
-                  "hi/openclaw-agent-runtime",
                   "hi/reference/openclaw-ai",
                   "hi/reference/token-use",
                   "hi/reference/api-usage-costs",
@@ -22404,8 +22342,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "hi/reference/credits",
-                  "hi/reference/pull-request-review-flow"
+                  "hi/reference/credits"
                 ]
               }
             ]
@@ -22472,21 +22409,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "hi/reference/RELEASING",
-                  "hi/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "hi/reference/full-release-validation/dispatch",
-                      "hi/reference/full-release-validation/continuation",
-                      "hi/reference/full-release-validation/extended-stable",
-                      "hi/reference/full-release-validation/stages",
-                      "hi/reference/full-release-validation/release-checks",
-                      "hi/reference/full-release-validation/profiles",
-                      "hi/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "hi/reference/release-performance-sweep",
                   "hi/gateway/security/dependency-locking"
                 ]
               }
@@ -23079,8 +23001,7 @@
                         ]
                       },
                       "ar/plugins/codex-native-plugins",
-                      "ar/plugins/codex-supervision",
-                      "ar/specs/codex-supervision"
+                      "ar/plugins/codex-supervision"
                     ]
                   },
                   "ar/plugins/copilot",
@@ -23649,7 +23570,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "ar/platforms/mac/dev-setup",
                       "ar/platforms/mac/menu-bar",
                       "ar/platforms/mac/icon",
                       "ar/platforms/mac/permissions",
@@ -24038,7 +23958,6 @@
                   "ar/web/notifications",
                   "ar/web/dashboard",
                   "ar/web/dashboards",
-                  "ar/web/dashboard-architecture",
                   "ar/web/urls",
                   "ar/web/webchat",
                   "ar/web/tui",
@@ -24441,8 +24360,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "ar/agent-runtime-architecture",
-                  "ar/openclaw-agent-runtime",
                   "ar/reference/openclaw-ai",
                   "ar/reference/token-use",
                   "ar/reference/api-usage-costs",
@@ -24492,8 +24409,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "ar/reference/credits",
-                  "ar/reference/pull-request-review-flow"
+                  "ar/reference/credits"
                 ]
               }
             ]
@@ -24560,21 +24476,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "ar/reference/RELEASING",
-                  "ar/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "ar/reference/full-release-validation/dispatch",
-                      "ar/reference/full-release-validation/continuation",
-                      "ar/reference/full-release-validation/extended-stable",
-                      "ar/reference/full-release-validation/stages",
-                      "ar/reference/full-release-validation/release-checks",
-                      "ar/reference/full-release-validation/profiles",
-                      "ar/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "ar/reference/release-performance-sweep",
                   "ar/gateway/security/dependency-locking"
                 ]
               }
@@ -25167,8 +25068,7 @@
                         ]
                       },
                       "it/plugins/codex-native-plugins",
-                      "it/plugins/codex-supervision",
-                      "it/specs/codex-supervision"
+                      "it/plugins/codex-supervision"
                     ]
                   },
                   "it/plugins/copilot",
@@ -25737,7 +25637,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "it/platforms/mac/dev-setup",
                       "it/platforms/mac/menu-bar",
                       "it/platforms/mac/icon",
                       "it/platforms/mac/permissions",
@@ -26126,7 +26025,6 @@
                   "it/web/notifications",
                   "it/web/dashboard",
                   "it/web/dashboards",
-                  "it/web/dashboard-architecture",
                   "it/web/urls",
                   "it/web/webchat",
                   "it/web/tui",
@@ -26529,8 +26427,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "it/agent-runtime-architecture",
-                  "it/openclaw-agent-runtime",
                   "it/reference/openclaw-ai",
                   "it/reference/token-use",
                   "it/reference/api-usage-costs",
@@ -26580,8 +26476,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "it/reference/credits",
-                  "it/reference/pull-request-review-flow"
+                  "it/reference/credits"
                 ]
               }
             ]
@@ -26648,21 +26543,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "it/reference/RELEASING",
-                  "it/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "it/reference/full-release-validation/dispatch",
-                      "it/reference/full-release-validation/continuation",
-                      "it/reference/full-release-validation/extended-stable",
-                      "it/reference/full-release-validation/stages",
-                      "it/reference/full-release-validation/release-checks",
-                      "it/reference/full-release-validation/profiles",
-                      "it/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "it/reference/release-performance-sweep",
                   "it/gateway/security/dependency-locking"
                 ]
               }
@@ -27255,8 +27135,7 @@
                         ]
                       },
                       "vi/plugins/codex-native-plugins",
-                      "vi/plugins/codex-supervision",
-                      "vi/specs/codex-supervision"
+                      "vi/plugins/codex-supervision"
                     ]
                   },
                   "vi/plugins/copilot",
@@ -27825,7 +27704,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "vi/platforms/mac/dev-setup",
                       "vi/platforms/mac/menu-bar",
                       "vi/platforms/mac/icon",
                       "vi/platforms/mac/permissions",
@@ -28214,7 +28092,6 @@
                   "vi/web/notifications",
                   "vi/web/dashboard",
                   "vi/web/dashboards",
-                  "vi/web/dashboard-architecture",
                   "vi/web/urls",
                   "vi/web/webchat",
                   "vi/web/tui",
@@ -28617,8 +28494,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "vi/agent-runtime-architecture",
-                  "vi/openclaw-agent-runtime",
                   "vi/reference/openclaw-ai",
                   "vi/reference/token-use",
                   "vi/reference/api-usage-costs",
@@ -28668,8 +28543,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "vi/reference/credits",
-                  "vi/reference/pull-request-review-flow"
+                  "vi/reference/credits"
                 ]
               }
             ]
@@ -28736,21 +28610,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "vi/reference/RELEASING",
-                  "vi/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "vi/reference/full-release-validation/dispatch",
-                      "vi/reference/full-release-validation/continuation",
-                      "vi/reference/full-release-validation/extended-stable",
-                      "vi/reference/full-release-validation/stages",
-                      "vi/reference/full-release-validation/release-checks",
-                      "vi/reference/full-release-validation/profiles",
-                      "vi/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "vi/reference/release-performance-sweep",
                   "vi/gateway/security/dependency-locking"
                 ]
               }
@@ -29343,8 +29202,7 @@
                         ]
                       },
                       "nl/plugins/codex-native-plugins",
-                      "nl/plugins/codex-supervision",
-                      "nl/specs/codex-supervision"
+                      "nl/plugins/codex-supervision"
                     ]
                   },
                   "nl/plugins/copilot",
@@ -29913,7 +29771,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "nl/platforms/mac/dev-setup",
                       "nl/platforms/mac/menu-bar",
                       "nl/platforms/mac/icon",
                       "nl/platforms/mac/permissions",
@@ -30302,7 +30159,6 @@
                   "nl/web/notifications",
                   "nl/web/dashboard",
                   "nl/web/dashboards",
-                  "nl/web/dashboard-architecture",
                   "nl/web/urls",
                   "nl/web/webchat",
                   "nl/web/tui",
@@ -30705,8 +30561,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "nl/agent-runtime-architecture",
-                  "nl/openclaw-agent-runtime",
                   "nl/reference/openclaw-ai",
                   "nl/reference/token-use",
                   "nl/reference/api-usage-costs",
@@ -30756,8 +30610,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "nl/reference/credits",
-                  "nl/reference/pull-request-review-flow"
+                  "nl/reference/credits"
                 ]
               }
             ]
@@ -30824,21 +30677,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "nl/reference/RELEASING",
-                  "nl/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "nl/reference/full-release-validation/dispatch",
-                      "nl/reference/full-release-validation/continuation",
-                      "nl/reference/full-release-validation/extended-stable",
-                      "nl/reference/full-release-validation/stages",
-                      "nl/reference/full-release-validation/release-checks",
-                      "nl/reference/full-release-validation/profiles",
-                      "nl/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "nl/reference/release-performance-sweep",
                   "nl/gateway/security/dependency-locking"
                 ]
               }
@@ -31431,8 +31269,7 @@
                         ]
                       },
                       "fa/plugins/codex-native-plugins",
-                      "fa/plugins/codex-supervision",
-                      "fa/specs/codex-supervision"
+                      "fa/plugins/codex-supervision"
                     ]
                   },
                   "fa/plugins/copilot",
@@ -32001,7 +31838,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "fa/platforms/mac/dev-setup",
                       "fa/platforms/mac/menu-bar",
                       "fa/platforms/mac/icon",
                       "fa/platforms/mac/permissions",
@@ -32390,7 +32226,6 @@
                   "fa/web/notifications",
                   "fa/web/dashboard",
                   "fa/web/dashboards",
-                  "fa/web/dashboard-architecture",
                   "fa/web/urls",
                   "fa/web/webchat",
                   "fa/web/tui",
@@ -32793,8 +32628,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "fa/agent-runtime-architecture",
-                  "fa/openclaw-agent-runtime",
                   "fa/reference/openclaw-ai",
                   "fa/reference/token-use",
                   "fa/reference/api-usage-costs",
@@ -32844,8 +32677,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "fa/reference/credits",
-                  "fa/reference/pull-request-review-flow"
+                  "fa/reference/credits"
                 ]
               }
             ]
@@ -32912,21 +32744,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "fa/reference/RELEASING",
-                  "fa/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "fa/reference/full-release-validation/dispatch",
-                      "fa/reference/full-release-validation/continuation",
-                      "fa/reference/full-release-validation/extended-stable",
-                      "fa/reference/full-release-validation/stages",
-                      "fa/reference/full-release-validation/release-checks",
-                      "fa/reference/full-release-validation/profiles",
-                      "fa/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "fa/reference/release-performance-sweep",
                   "fa/gateway/security/dependency-locking"
                 ]
               }
@@ -33519,8 +33336,7 @@
                         ]
                       },
                       "tr/plugins/codex-native-plugins",
-                      "tr/plugins/codex-supervision",
-                      "tr/specs/codex-supervision"
+                      "tr/plugins/codex-supervision"
                     ]
                   },
                   "tr/plugins/copilot",
@@ -34087,9 +33903,8 @@
                 "group": "macOS eşlikçi uygulaması",
                 "pages": [
                   {
-                    "group": "Kurulum",
+                    "group": "Setup",
                     "pages": [
-                      "tr/platforms/mac/dev-setup",
                       "tr/platforms/mac/menu-bar",
                       "tr/platforms/mac/icon",
                       "tr/platforms/mac/permissions",
@@ -34478,7 +34293,6 @@
                   "tr/web/notifications",
                   "tr/web/dashboard",
                   "tr/web/dashboards",
-                  "tr/web/dashboard-architecture",
                   "tr/web/urls",
                   "tr/web/webchat",
                   "tr/web/tui",
@@ -34881,8 +34695,6 @@
               {
                 "group": "Teknik başvuru",
                 "pages": [
-                  "tr/agent-runtime-architecture",
-                  "tr/openclaw-agent-runtime",
                   "tr/reference/openclaw-ai",
                   "tr/reference/token-use",
                   "tr/reference/api-usage-costs",
@@ -34932,8 +34744,7 @@
               {
                 "group": "Proje ve katkıda bulunma",
                 "pages": [
-                  "tr/reference/credits",
-                  "tr/reference/pull-request-review-flow"
+                  "tr/reference/credits"
                 ]
               }
             ]
@@ -34998,23 +34809,8 @@
                 ]
               },
               {
-                "group": "Sürüm süreci",
+                "group": "Release process",
                 "pages": [
-                  "tr/reference/RELEASING",
-                  "tr/reference/full-release-validation",
-                  {
-                    "group": "Tam sürüm doğrulaması",
-                    "pages": [
-                      "tr/reference/full-release-validation/dispatch",
-                      "tr/reference/full-release-validation/continuation",
-                      "tr/reference/full-release-validation/extended-stable",
-                      "tr/reference/full-release-validation/stages",
-                      "tr/reference/full-release-validation/release-checks",
-                      "tr/reference/full-release-validation/profiles",
-                      "tr/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "tr/reference/release-performance-sweep",
                   "tr/gateway/security/dependency-locking"
                 ]
               }
@@ -35607,8 +35403,7 @@
                         ]
                       },
                       "uk/plugins/codex-native-plugins",
-                      "uk/plugins/codex-supervision",
-                      "uk/specs/codex-supervision"
+                      "uk/plugins/codex-supervision"
                     ]
                   },
                   "uk/plugins/copilot",
@@ -36177,7 +35972,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "uk/platforms/mac/dev-setup",
                       "uk/platforms/mac/menu-bar",
                       "uk/platforms/mac/icon",
                       "uk/platforms/mac/permissions",
@@ -36566,7 +36360,6 @@
                   "uk/web/notifications",
                   "uk/web/dashboard",
                   "uk/web/dashboards",
-                  "uk/web/dashboard-architecture",
                   "uk/web/urls",
                   "uk/web/webchat",
                   "uk/web/tui",
@@ -36969,8 +36762,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "uk/agent-runtime-architecture",
-                  "uk/openclaw-agent-runtime",
                   "uk/reference/openclaw-ai",
                   "uk/reference/token-use",
                   "uk/reference/api-usage-costs",
@@ -37020,8 +36811,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "uk/reference/credits",
-                  "uk/reference/pull-request-review-flow"
+                  "uk/reference/credits"
                 ]
               }
             ]
@@ -37088,21 +36878,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "uk/reference/RELEASING",
-                  "uk/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "uk/reference/full-release-validation/dispatch",
-                      "uk/reference/full-release-validation/continuation",
-                      "uk/reference/full-release-validation/extended-stable",
-                      "uk/reference/full-release-validation/stages",
-                      "uk/reference/full-release-validation/release-checks",
-                      "uk/reference/full-release-validation/profiles",
-                      "uk/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "uk/reference/release-performance-sweep",
                   "uk/gateway/security/dependency-locking"
                 ]
               }
@@ -37695,8 +37470,7 @@
                         ]
                       },
                       "id/plugins/codex-native-plugins",
-                      "id/plugins/codex-supervision",
-                      "id/specs/codex-supervision"
+                      "id/plugins/codex-supervision"
                     ]
                   },
                   "id/plugins/copilot",
@@ -38265,7 +38039,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "id/platforms/mac/dev-setup",
                       "id/platforms/mac/menu-bar",
                       "id/platforms/mac/icon",
                       "id/platforms/mac/permissions",
@@ -38654,7 +38427,6 @@
                   "id/web/notifications",
                   "id/web/dashboard",
                   "id/web/dashboards",
-                  "id/web/dashboard-architecture",
                   "id/web/urls",
                   "id/web/webchat",
                   "id/web/tui",
@@ -39057,8 +38829,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "id/agent-runtime-architecture",
-                  "id/openclaw-agent-runtime",
                   "id/reference/openclaw-ai",
                   "id/reference/token-use",
                   "id/reference/api-usage-costs",
@@ -39108,8 +38878,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "id/reference/credits",
-                  "id/reference/pull-request-review-flow"
+                  "id/reference/credits"
                 ]
               }
             ]
@@ -39176,21 +38945,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "id/reference/RELEASING",
-                  "id/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "id/reference/full-release-validation/dispatch",
-                      "id/reference/full-release-validation/continuation",
-                      "id/reference/full-release-validation/extended-stable",
-                      "id/reference/full-release-validation/stages",
-                      "id/reference/full-release-validation/release-checks",
-                      "id/reference/full-release-validation/profiles",
-                      "id/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "id/reference/release-performance-sweep",
                   "id/gateway/security/dependency-locking"
                 ]
               }
@@ -39783,8 +39537,7 @@
                         ]
                       },
                       "pl/plugins/codex-native-plugins",
-                      "pl/plugins/codex-supervision",
-                      "pl/specs/codex-supervision"
+                      "pl/plugins/codex-supervision"
                     ]
                   },
                   "pl/plugins/copilot",
@@ -40353,7 +40106,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "pl/platforms/mac/dev-setup",
                       "pl/platforms/mac/menu-bar",
                       "pl/platforms/mac/icon",
                       "pl/platforms/mac/permissions",
@@ -40742,7 +40494,6 @@
                   "pl/web/notifications",
                   "pl/web/dashboard",
                   "pl/web/dashboards",
-                  "pl/web/dashboard-architecture",
                   "pl/web/urls",
                   "pl/web/webchat",
                   "pl/web/tui",
@@ -41145,8 +40896,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "pl/agent-runtime-architecture",
-                  "pl/openclaw-agent-runtime",
                   "pl/reference/openclaw-ai",
                   "pl/reference/token-use",
                   "pl/reference/api-usage-costs",
@@ -41196,8 +40945,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "pl/reference/credits",
-                  "pl/reference/pull-request-review-flow"
+                  "pl/reference/credits"
                 ]
               }
             ]
@@ -41264,21 +41012,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "pl/reference/RELEASING",
-                  "pl/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "pl/reference/full-release-validation/dispatch",
-                      "pl/reference/full-release-validation/continuation",
-                      "pl/reference/full-release-validation/extended-stable",
-                      "pl/reference/full-release-validation/stages",
-                      "pl/reference/full-release-validation/release-checks",
-                      "pl/reference/full-release-validation/profiles",
-                      "pl/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "pl/reference/release-performance-sweep",
                   "pl/gateway/security/dependency-locking"
                 ]
               }
@@ -41871,8 +41604,7 @@
                         ]
                       },
                       "th/plugins/codex-native-plugins",
-                      "th/plugins/codex-supervision",
-                      "th/specs/codex-supervision"
+                      "th/plugins/codex-supervision"
                     ]
                   },
                   "th/plugins/copilot",
@@ -42441,7 +42173,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "th/platforms/mac/dev-setup",
                       "th/platforms/mac/menu-bar",
                       "th/platforms/mac/icon",
                       "th/platforms/mac/permissions",
@@ -42830,7 +42561,6 @@
                   "th/web/notifications",
                   "th/web/dashboard",
                   "th/web/dashboards",
-                  "th/web/dashboard-architecture",
                   "th/web/urls",
                   "th/web/webchat",
                   "th/web/tui",
@@ -43233,8 +42963,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "th/agent-runtime-architecture",
-                  "th/openclaw-agent-runtime",
                   "th/reference/openclaw-ai",
                   "th/reference/token-use",
                   "th/reference/api-usage-costs",
@@ -43284,8 +43012,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "th/reference/credits",
-                  "th/reference/pull-request-review-flow"
+                  "th/reference/credits"
                 ]
               }
             ]
@@ -43352,21 +43079,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "th/reference/RELEASING",
-                  "th/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "th/reference/full-release-validation/dispatch",
-                      "th/reference/full-release-validation/continuation",
-                      "th/reference/full-release-validation/extended-stable",
-                      "th/reference/full-release-validation/stages",
-                      "th/reference/full-release-validation/release-checks",
-                      "th/reference/full-release-validation/profiles",
-                      "th/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "th/reference/release-performance-sweep",
                   "th/gateway/security/dependency-locking"
                 ]
               }
@@ -43959,8 +43671,7 @@
                         ]
                       },
                       "ru/plugins/codex-native-plugins",
-                      "ru/plugins/codex-supervision",
-                      "ru/specs/codex-supervision"
+                      "ru/plugins/codex-supervision"
                     ]
                   },
                   "ru/plugins/copilot",
@@ -44529,7 +44240,6 @@
                   {
                     "group": "Setup",
                     "pages": [
-                      "ru/platforms/mac/dev-setup",
                       "ru/platforms/mac/menu-bar",
                       "ru/platforms/mac/icon",
                       "ru/platforms/mac/permissions",
@@ -44918,7 +44628,6 @@
                   "ru/web/notifications",
                   "ru/web/dashboard",
                   "ru/web/dashboards",
-                  "ru/web/dashboard-architecture",
                   "ru/web/urls",
                   "ru/web/webchat",
                   "ru/web/tui",
@@ -45321,8 +45030,6 @@
               {
                 "group": "Technical reference",
                 "pages": [
-                  "ru/agent-runtime-architecture",
-                  "ru/openclaw-agent-runtime",
                   "ru/reference/openclaw-ai",
                   "ru/reference/token-use",
                   "ru/reference/api-usage-costs",
@@ -45372,8 +45079,7 @@
               {
                 "group": "Project and contributing",
                 "pages": [
-                  "ru/reference/credits",
-                  "ru/reference/pull-request-review-flow"
+                  "ru/reference/credits"
                 ]
               }
             ]
@@ -45440,21 +45146,6 @@
               {
                 "group": "Release process",
                 "pages": [
-                  "ru/reference/RELEASING",
-                  "ru/reference/full-release-validation",
-                  {
-                    "group": "Full release validation",
-                    "pages": [
-                      "ru/reference/full-release-validation/dispatch",
-                      "ru/reference/full-release-validation/continuation",
-                      "ru/reference/full-release-validation/extended-stable",
-                      "ru/reference/full-release-validation/stages",
-                      "ru/reference/full-release-validation/release-checks",
-                      "ru/reference/full-release-validation/profiles",
-                      "ru/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "ru/reference/release-performance-sweep",
                   "ru/gateway/security/dependency-locking"
                 ]
               }
@@ -46047,8 +45738,7 @@
                         ]
                       },
                       "sv/plugins/codex-native-plugins",
-                      "sv/plugins/codex-supervision",
-                      "sv/specs/codex-supervision"
+                      "sv/plugins/codex-supervision"
                     ]
                   },
                   "sv/plugins/copilot",
@@ -46615,9 +46305,8 @@
                 "group": "macOS-kompanjonapp",
                 "pages": [
                   {
-                    "group": "Konfiguration",
+                    "group": "Setup",
                     "pages": [
-                      "sv/platforms/mac/dev-setup",
                       "sv/platforms/mac/menu-bar",
                       "sv/platforms/mac/icon",
                       "sv/platforms/mac/permissions",
@@ -47006,7 +46695,6 @@
                   "sv/web/notifications",
                   "sv/web/dashboard",
                   "sv/web/dashboards",
-                  "sv/web/dashboard-architecture",
                   "sv/web/urls",
                   "sv/web/webchat",
                   "sv/web/tui",
@@ -47409,8 +47097,6 @@
               {
                 "group": "Teknisk referens",
                 "pages": [
-                  "sv/agent-runtime-architecture",
-                  "sv/openclaw-agent-runtime",
                   "sv/reference/openclaw-ai",
                   "sv/reference/token-use",
                   "sv/reference/api-usage-costs",
@@ -47460,8 +47146,7 @@
               {
                 "group": "Projekt och bidrag",
                 "pages": [
-                  "sv/reference/credits",
-                  "sv/reference/pull-request-review-flow"
+                  "sv/reference/credits"
                 ]
               }
             ]
@@ -47526,23 +47211,8 @@
                 ]
               },
               {
-                "group": "Utgivningsprocess",
+                "group": "Release process",
                 "pages": [
-                  "sv/reference/RELEASING",
-                  "sv/reference/full-release-validation",
-                  {
-                    "group": "Fullständig utgåvevalidering",
-                    "pages": [
-                      "sv/reference/full-release-validation/dispatch",
-                      "sv/reference/full-release-validation/continuation",
-                      "sv/reference/full-release-validation/extended-stable",
-                      "sv/reference/full-release-validation/stages",
-                      "sv/reference/full-release-validation/release-checks",
-                      "sv/reference/full-release-validation/profiles",
-                      "sv/reference/full-release-validation/evidence"
-                    ]
-                  },
-                  "sv/reference/release-performance-sweep",
                   "sv/gateway/security/dependency-locking"
                 ]
               }
