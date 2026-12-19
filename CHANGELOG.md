@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Harden Markdown rendering with markdown-it 15.1.0 and refresh Highlight.js and Lucide. Thanks @dependabot!
+
 - Refresh Lucide and pinned CodeQL/Codex actions within the two-day cooldown; sync design guidance while retaining the installed Carapace runtime. Thanks @dependabot!
 
 - Refresh Lucide, Playwright, Glimm, and pinned Node setup actions within the two-day cooldown; preserve diagonal page transitions with Glimm's native direction API. Thanks @dependabot!
