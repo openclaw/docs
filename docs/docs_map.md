@@ -3526,6 +3526,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/managed-worktrees
 - Headings:
+  - H2: Temporary files
+  - H2: Start a session in a worktree
   - H2: Existing folders on devices
   - H2: Sandboxed sessions
   - H2: Choose where worktrees are stored
@@ -3534,11 +3536,24 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Repository source profiles
   - H2: Layout and names
   - H2: Capacity and disk space
+  - H3: Partial clones
+  - H3: Timeouts
+  - H3: Git maintenance
+  - H4: Repositories a sandbox can write
+  - H4: Object store safety
   - H2: Provision ignored files
   - H2: Run repository setup
   - H2: Session worktrees
+  - H3: Start from the apps
+  - H3: Ownership and parameters
+  - H3: Reset, archive, and delete
+  - H3: Restore a removed workspace
   - H2: Troubleshoot creation
   - H2: Snapshots, cleanup, and restore
+  - H3: Cleanup rules
+  - H3: Preserved worktrees
+  - H3: Interrupted removal
+  - H3: Restore
   - H2: Retire an already removed snapshot early
   - H2: Exact-state detached retirement
   - H2: CLI
@@ -16029,6 +16044,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Host memory protection
   - H2: Host I/O isolation
   - H2: Parameters
+  - H2: Behavior
+  - H3: Host selection
+  - H3: Shell and environment
+  - H3: Git in shared clones
+  - H3: Secrets and identity
+  - H3: Commands exec rejects
+  - H3: Long-running work and output
   - H2: Config
   - H3: Modes
   - H3: Inline eval (strictInlineEval)
