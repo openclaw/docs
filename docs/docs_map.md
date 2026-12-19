@@ -5810,6 +5810,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Handshake
   - H3: Hello response
+  - H3: Reusing hello feature lists on reconnect
   - H3: Attachment limits
   - H3: Connection lifecycle and credentials
   - H3: Worker role and closed protocol
