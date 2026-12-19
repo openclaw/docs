@@ -7686,6 +7686,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Allowlist the commands
   - H2: Point exec at the node
+  - H2: SSH machines
   - H2: Channel and subagent context
   - H2: Invoking commands
   - H2: Codex sessions on a node
@@ -16028,6 +16029,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Modes
   - H3: Inline eval (strictInlineEval)
   - H3: PATH handling
+  - H3: Device binding
+  - H3: Saved SSH machines
   - H3: macOS Local Network access
   - H3: Python environments (uv)
   - H2: Session overrides (/exec)
