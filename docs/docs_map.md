@@ -8166,6 +8166,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Remote mode
   - H2: Related
 
+## platforms/mac/switch-to-npm.md
+
+- Route: /platforms/mac/switch-to-npm
+- Headings:
+  - H2: Handoff steps
+  - H2: Permissions and rollback
+  - H2: Related
+
 ## platforms/mac/voice-overlay.md
 
 - Route: /platforms/mac/voice-overlay

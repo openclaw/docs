@@ -3151,6 +3151,7 @@
                     "group": "Runtime",
                     "pages": [
                       "platforms/mac/bundled-gateway",
+                      "platforms/mac/switch-to-npm",
                       "platforms/mac/health",
                       "platforms/mac/logging",
                       "platforms/mac/xpc"
@@ -5167,6 +5168,7 @@
                     "group": "Runtime",
                     "pages": [
                       "zh-CN/platforms/mac/bundled-gateway",
+                      "zh-CN/platforms/mac/switch-to-npm",
                       "zh-CN/platforms/mac/health",
                       "zh-CN/platforms/mac/logging",
                       "zh-CN/platforms/mac/xpc"
@@ -7183,6 +7185,7 @@
                     "group": "執行環境",
                     "pages": [
                       "zh-TW/platforms/mac/bundled-gateway",
+                      "zh-TW/platforms/mac/switch-to-npm",
                       "zh-TW/platforms/mac/health",
                       "zh-TW/platforms/mac/logging",
                       "zh-TW/platforms/mac/xpc"
@@ -9199,6 +9202,7 @@
                     "group": "Runtime",
                     "pages": [
                       "ja-JP/platforms/mac/bundled-gateway",
+                      "ja-JP/platforms/mac/switch-to-npm",
                       "ja-JP/platforms/mac/health",
                       "ja-JP/platforms/mac/logging",
                       "ja-JP/platforms/mac/xpc"
@@ -11215,6 +11219,7 @@
                     "group": "Runtime",
                     "pages": [
                       "es/platforms/mac/bundled-gateway",
+                      "es/platforms/mac/switch-to-npm",
                       "es/platforms/mac/health",
                       "es/platforms/mac/logging",
                       "es/platforms/mac/xpc"
@@ -13231,6 +13236,7 @@
                     "group": "Runtime",
                     "pages": [
                       "pt-BR/platforms/mac/bundled-gateway",
+                      "pt-BR/platforms/mac/switch-to-npm",
                       "pt-BR/platforms/mac/health",
                       "pt-BR/platforms/mac/logging",
                       "pt-BR/platforms/mac/xpc"
@@ -15247,6 +15253,7 @@
                     "group": "Runtime",
                     "pages": [
                       "ko/platforms/mac/bundled-gateway",
+                      "ko/platforms/mac/switch-to-npm",
                       "ko/platforms/mac/health",
                       "ko/platforms/mac/logging",
                       "ko/platforms/mac/xpc"
@@ -17263,6 +17270,7 @@
                     "group": "Runtime",
                     "pages": [
                       "de/platforms/mac/bundled-gateway",
+                      "de/platforms/mac/switch-to-npm",
                       "de/platforms/mac/health",
                       "de/platforms/mac/logging",
                       "de/platforms/mac/xpc"
@@ -19279,6 +19287,7 @@
                     "group": "Runtime",
                     "pages": [
                       "fr/platforms/mac/bundled-gateway",
+                      "fr/platforms/mac/switch-to-npm",
                       "fr/platforms/mac/health",
                       "fr/platforms/mac/logging",
                       "fr/platforms/mac/xpc"
@@ -21295,6 +21304,7 @@
                     "group": "Runtime",
                     "pages": [
                       "hi/platforms/mac/bundled-gateway",
+                      "hi/platforms/mac/switch-to-npm",
                       "hi/platforms/mac/health",
                       "hi/platforms/mac/logging",
                       "hi/platforms/mac/xpc"
@@ -23311,6 +23321,7 @@
                     "group": "Runtime",
                     "pages": [
                       "ar/platforms/mac/bundled-gateway",
+                      "ar/platforms/mac/switch-to-npm",
                       "ar/platforms/mac/health",
                       "ar/platforms/mac/logging",
                       "ar/platforms/mac/xpc"
@@ -25327,6 +25338,7 @@
                     "group": "Runtime",
                     "pages": [
                       "it/platforms/mac/bundled-gateway",
+                      "it/platforms/mac/switch-to-npm",
                       "it/platforms/mac/health",
                       "it/platforms/mac/logging",
                       "it/platforms/mac/xpc"
@@ -27343,6 +27355,7 @@
                     "group": "Runtime",
                     "pages": [
                       "vi/platforms/mac/bundled-gateway",
+                      "vi/platforms/mac/switch-to-npm",
                       "vi/platforms/mac/health",
                       "vi/platforms/mac/logging",
                       "vi/platforms/mac/xpc"
@@ -29359,6 +29372,7 @@
                     "group": "Runtime",
                     "pages": [
                       "nl/platforms/mac/bundled-gateway",
+                      "nl/platforms/mac/switch-to-npm",
                       "nl/platforms/mac/health",
                       "nl/platforms/mac/logging",
                       "nl/platforms/mac/xpc"
@@ -31375,6 +31389,7 @@
                     "group": "Runtime",
                     "pages": [
                       "fa/platforms/mac/bundled-gateway",
+                      "fa/platforms/mac/switch-to-npm",
                       "fa/platforms/mac/health",
                       "fa/platforms/mac/logging",
                       "fa/platforms/mac/xpc"
@@ -33391,6 +33406,7 @@
                     "group": "Çalışma zamanı",
                     "pages": [
                       "tr/platforms/mac/bundled-gateway",
+                      "tr/platforms/mac/switch-to-npm",
                       "tr/platforms/mac/health",
                       "tr/platforms/mac/logging",
                       "tr/platforms/mac/xpc"
@@ -35407,6 +35423,7 @@
                     "group": "Runtime",
                     "pages": [
                       "uk/platforms/mac/bundled-gateway",
+                      "uk/platforms/mac/switch-to-npm",
                       "uk/platforms/mac/health",
                       "uk/platforms/mac/logging",
                       "uk/platforms/mac/xpc"
@@ -37423,6 +37440,7 @@
                     "group": "Runtime",
                     "pages": [
                       "id/platforms/mac/bundled-gateway",
+                      "id/platforms/mac/switch-to-npm",
                       "id/platforms/mac/health",
                       "id/platforms/mac/logging",
                       "id/platforms/mac/xpc"
@@ -39439,6 +39457,7 @@
                     "group": "Runtime",
                     "pages": [
                       "pl/platforms/mac/bundled-gateway",
+                      "pl/platforms/mac/switch-to-npm",
                       "pl/platforms/mac/health",
                       "pl/platforms/mac/logging",
                       "pl/platforms/mac/xpc"
@@ -41455,6 +41474,7 @@
                     "group": "Runtime",
                     "pages": [
                       "th/platforms/mac/bundled-gateway",
+                      "th/platforms/mac/switch-to-npm",
                       "th/platforms/mac/health",
                       "th/platforms/mac/logging",
                       "th/platforms/mac/xpc"
@@ -43471,6 +43491,7 @@
                     "group": "Runtime",
                     "pages": [
                       "ru/platforms/mac/bundled-gateway",
+                      "ru/platforms/mac/switch-to-npm",
                       "ru/platforms/mac/health",
                       "ru/platforms/mac/logging",
                       "ru/platforms/mac/xpc"
@@ -45487,6 +45508,7 @@
                     "group": "Körmiljö",
                     "pages": [
                       "sv/platforms/mac/bundled-gateway",
+                      "sv/platforms/mac/switch-to-npm",
                       "sv/platforms/mac/health",
                       "sv/platforms/mac/logging",
                       "sv/platforms/mac/xpc"
