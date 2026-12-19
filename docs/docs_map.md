@@ -4602,16 +4602,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/cloud-workers/native-inference
 - Headings:
   - H1: Worker-local inference
-  - H2: Deployment and credential trust contract
-  - H2: Provision the node
   - H2: Select the placement on the Gateway
-  - H3: Make the dedicated worker mandatory
-  - H3: Create and dispatch with worker proxy authentication
   - H2: Troubleshooting
   - H2: Upgrade and downgrade
-  - H2: Behavior and limits
-  - H2: Observe model calls
-  - H2: Verification
 
 ## gateway/cloud-workers/per-project-default-profiles.md
 
@@ -4645,7 +4638,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Synchronize workspace files
   - H3: Deliver skills to the worker
   - H3: Accept a completed turn
-  - H3: Retain idle workers
   - H3: Quiescence and platform compatibility
   - H3: Publish worker changes
   - H3: Resolve conflicts and queued follow-ups
