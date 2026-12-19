@@ -9958,6 +9958,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Configure
   - H2: Model-run timeout
   - H2: Conversation tool feedback
+  - H2: Control UI
+  - H2: Direct CLI tools
 
 ## plugins/reference/cua-computer.md
 
