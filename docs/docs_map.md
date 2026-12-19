@@ -9721,6 +9721,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Distribution
   - H2: Surface
+  - H2: Configuration
   - H2: Pi native sessions
   - H2: Related docs
 
