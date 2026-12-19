@@ -2253,6 +2253,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Reset all remote access
   - H2: Move to new keys
   - H2: Unlink
+  - H3: Unlink a v1 claw
   - H2: Publish
 
 ## cli/index.md
