@@ -6333,6 +6333,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Deployment and host trust
   - H2: Secrets on disk
   - H3: Credential storage map
+  - H3: OpenClaw ID identity keys
   - H3: File permissions
   - H3: Workspace .env files
   - H3: Logs and transcripts
