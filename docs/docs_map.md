@@ -11308,6 +11308,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /plugins/sdk-migration
 - Headings:
+  - H2: Audio input in provider plugins
   - H2: Memory flush model selection
   - H2: Prompt hook history is read-only
   - H2: MCP result compatibility window
@@ -16987,6 +16988,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Composer capability menu
   - H3: Model picker
   - H3: Context breakdown
+  - H3: Send a recording
   - H3: Voice dictation
   - H3: Talk mode
   - H2: Transcript
