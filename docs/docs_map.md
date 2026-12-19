@@ -2923,6 +2923,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Read transcripts in the Control UI
   - H2: Commands
   - H2: Output
+  - H2: Tool parameters
   - H2: Tool selectors
   - H3: Reading notes from any session
   - H3: Selecting a capture
@@ -8335,6 +8336,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Files and storage
   - H3: Forwarding controls
   - H3: MCP connections
+  - H3: Hosted network policy
   - H3: Self-hosted execution
   - H4: One executor per session
   - H4: 1. Prepare the execution host
