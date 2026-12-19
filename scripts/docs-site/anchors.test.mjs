@@ -199,14 +199,14 @@ test("fragment navigation opens nested details on load, clicks, PJAX and history
     await page.getByRole("link", { name: "same page" }).click();
     await opened("a%2Fb");
     await page.getByRole("link", { name: "to two" }).click();
-    await page.waitForFunction(() => location.pathname === "/two");
+    await page.waitForFunction(() => location.pathname === "/two" && document.title === "/two");
     await opened("deep");
     assert.equal(await page.locator(".toc a.active").getAttribute("href"), "#deep");
     await page.goBack();
-    await page.waitForFunction(() => location.pathname === "/one");
+    await page.waitForFunction(() => location.pathname === "/one" && document.title === "/one");
     await opened("a%2Fb");
     await page.goForward();
-    await page.waitForFunction(() => location.pathname === "/two");
+    await page.waitForFunction(() => location.pathname === "/two" && document.title === "/two");
     await opened("deep");
     await page.getByRole("link", { name: "external", exact: true }).click();
     await page.waitForURL("https://external.example/two#deep");
