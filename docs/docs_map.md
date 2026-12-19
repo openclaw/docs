@@ -4945,6 +4945,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Multi-instance isolation
   - H3: gateway.tls
   - H3: gateway.reload
+  - H2: OpenClaw ID protocol
   - H2: gateway.resources.profile
   - H3: Lean startup
   - H3: Lean worker heap
