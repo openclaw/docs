@@ -2250,6 +2250,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H1: openclaw id
   - H2: Common options
   - H2: Status
+  - H2: Reset all remote access
   - H2: Move to new keys
   - H2: Unlink
   - H2: Publish
