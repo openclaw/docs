@@ -16939,6 +16939,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /web/control-ui
 - Headings:
   - H2: Open it
+  - H2: Gateway health notifications
   - H2: Serving settings
   - H3: Read-only configuration
   - H2: Browser requirements
