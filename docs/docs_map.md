@@ -1211,6 +1211,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /channels/slack
 - Headings:
   - H2: What each page covers
+  - H2: Interaction permissions
   - H2: Huddles
   - H2: Where each section moved
   - H2: Configuration reference
