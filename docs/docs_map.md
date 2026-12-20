@@ -7823,6 +7823,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Where each section moved
   - H2: Voice directives in replies
   - H2: Config (`~/.openclaw/openclaw.json`)
+  - H3: Gemini Live Duplex 1
   - H2: Notes
   - H2: Related
 
