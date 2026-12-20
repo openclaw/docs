@@ -7672,6 +7672,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /nodes
 - Headings:
+  - H2: Disable paired nodes
   - H2: Node pages
   - H2: Where each section moved
 
