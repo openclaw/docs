@@ -9008,6 +9008,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Packaged Settings presentations
   - H4: Setting IDs
   - H3: Bundle boundaries
+  - H3: Remember a page and view
   - H2: Approve an agent-built artifact
 
 ## plugins/geolocation.md
