@@ -5304,6 +5304,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Retention policy
   - H3: Deferred compaction checkpoints
   - H3: Retired inputs
+  - H3: Google removed adaptive thinking migration
   - H3: Session settings
   - H2: Schema publication during a 2026.9.2 update
   - H2: Native Codex recovery after Tasks removal
