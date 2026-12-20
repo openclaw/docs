@@ -5812,6 +5812,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Model calls
   - H3: Runtime identity
   - H3: Gateway RPC timing
+  - H3: Control UI interaction timing
   - H3: Request attribution
   - H3: WebSocket events
   - H3: Worktree preparation
