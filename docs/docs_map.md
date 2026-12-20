@@ -2097,6 +2097,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /cli/doctor/sqlite-maintenance
 - Headings:
+  - H2: Outdated worker instructions
   - H2: Shared state SQLite compaction
   - H2: Session SQLite migration
   - H3: How Doctor handles retained legacy files
