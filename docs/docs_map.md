@@ -15893,6 +15893,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Sandboxed agents and the host browser
   - H2: Browser panel in the Control UI
   - H2: Browser handoff
+  - H3: When your agent asks you to sign in
   - H3: When to use it
   - H3: Taking and releasing control
   - H3: What happens while you have control
