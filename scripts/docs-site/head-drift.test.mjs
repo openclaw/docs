@@ -58,9 +58,10 @@ function gitFixture(t) {
   const state = { latest: "", count: "0", apiFailure: false, dispatchFailure: false };
   const saveState = () => fs.writeFileSync(statePath, JSON.stringify(state));
   fs.writeFileSync(callsPath, "");
+  // An extensionless executable inherits the package type when TMPDIR is inside a checkout.
   fs.writeFileSync(path.join(bin, "gh"), `#!${process.execPath}
-const assert = require("node:assert/strict");
-const fs = require("node:fs");
+const assert = process.getBuiltinModule("node:assert/strict");
+const fs = process.getBuiltinModule("node:fs");
 const state = JSON.parse(fs.readFileSync(${JSON.stringify(statePath)}, "utf8"));
 const args = process.argv.slice(2);
 fs.appendFileSync(${JSON.stringify(callsPath)}, JSON.stringify(args) + "\\n");

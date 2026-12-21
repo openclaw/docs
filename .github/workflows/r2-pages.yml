@@ -117,7 +117,7 @@ jobs:
 
           if [ "${scope}" = "auto" ]; then
             scope="full"
-            if [ "${EVENT_NAME}" = "push" ] && [ -n "${BEFORE_SHA}" ] && ! printf '%s' "${BEFORE_SHA}" | grep -Eq '^0+$'; then
+            if [[ "$EVENT_NAME" == push && -n "$BEFORE_SHA" && ! "$BEFORE_SHA" =~ ^0+$ ]]; then
               git fetch --quiet --no-tags --depth=1 origin "${BEFORE_SHA}" || true
               changed="$(git diff --name-only "${BEFORE_SHA}" "${AFTER_SHA}" || git diff-tree --no-commit-id --name-only -r "${AFTER_SHA}")"
               printf '%s\n' "${changed}" | sed '/^$/d' > /tmp/openclaw-docs-changed.txt
@@ -381,7 +381,7 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
         run: |
-          npx wrangler@4.156.2 deploy --config wrangler.toml \
+          npx wrangler@4.176.0 deploy --config wrangler.toml \
             --tag "${GITHUB_SHA::12}" \
             --message "openclaw/docs ${GITHUB_SHA}"
 

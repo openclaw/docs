@@ -1997,7 +1997,9 @@ for (const space of ["", " ", "\t", "\n", "\r\n", "\u00a0"]) {
                 (repo / ".openclaw-sync/docs-i18n-fr-s0of1.txt").write_text(
                     str(source) + "\n", encoding="utf-8"
                 )
+                (runner / "python").symlink_to(sys.executable)
                 values = {
+                    "PATH": f"{runner}{os.pathsep}{os.environ['PATH']}",
                     "I18N_SCRIPT_DIR": str(SCRIPT_DIR),
                     "OPENCLAW_DOCS_I18N_LOG_REJECTED_BODY": "0",
                     "inputs.locale": "fr",
