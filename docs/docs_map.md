@@ -12289,10 +12289,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Usage and cost tracking
   - H2: Models
-  - H2: Thinking defaults (Claude 5.5, 5, 4.8, and 4.6)
+  - H2: Thinking defaults
   - H3: Tool calls and retained thinking
   - H2: Live model discovery
-  - H2: Safety refusal fallback (Claude Opus, Sonnet 5.5, and Fable)
+  - H2: Safety refusal fallback
   - H2: Prompt caching
   - H2: Claude sessions across computers
   - H2: Advanced configuration
