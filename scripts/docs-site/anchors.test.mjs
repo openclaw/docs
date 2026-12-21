@@ -27,6 +27,7 @@ test("component indentation does not swallow the following section", async () =>
 test("published component anchors survive slugify upgrades", async () => {
   const cases = [
     ["APIUsage", "سلوك إعادة المحاولة", ["param-apiusage", "slwk-ieadt-almhawlt"]],
+    ["Raft", "يُغلق الجسر فورًا", ["param-raft", "yughlq-aljsr-fwra"]],
     ["APISection fooBar APIs DNS2API", "ու ՈՒ Ու aŒb aœb aƏb aəb ẞ", ["param-api-section-foo-bar-apis-dns-2-api", "vo-vo-vo-a-b-a-b-a-b-a-b-ss"]],
     ["a𝓀b a𝕆b aⓒb aⓓb", "Conway’s Law — DON’T", ["param-ahb-a-nb-a-b-b-a-c-b", "conways-law-dont"]],
     ["ŌōfooBar", "before−after before⁓after", ["param-oofoo-bar", "before-after-before-after"]],
