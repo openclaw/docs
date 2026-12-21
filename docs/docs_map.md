@@ -1072,6 +1072,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Inbound file shares
   - H2: Outbound attachments
   - H2: Silent sends
+  - H2: Starting an agent turn in another room
   - H2: Configuration reference (Nextcloud Talk)
   - H2: Related
 
