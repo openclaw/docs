@@ -7613,6 +7613,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /nodes/computer-use
 - Headings:
+  - H2: Show the desktop on a phone
   - H2: Requirements
   - H2: Gateway desktop
   - H2: The computer agent tool
@@ -16624,6 +16625,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/screen
 - Headings:
   - H2: Actions
+  - H2: Native desktop presentation
   - H2: Routing and security
   - H2: Related
 
