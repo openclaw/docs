@@ -683,6 +683,24 @@ async function checkMermaidContent(page) {
   }
 }
 
+function measureCardGrids(viewport) {
+  function countColumns(grid) {
+    const cards = [...grid.querySelectorAll(":scope > .oc-card")];
+    const firstTop = cards[0]?.getBoundingClientRect().top ?? 0;
+    return cards.filter((card) => Math.abs(card.getBoundingClientRect().top - firstTop) < 2).length;
+  }
+  if (viewport === "mobile") return [...document.querySelectorAll(".oc-card-grid")].map(countColumns);
+
+  return Object.fromEntries([1, 2, 3, 4].map((cols) => {
+    const grids = [...document.querySelectorAll(`.oc-card-grid.oc-card-cols-${cols}`)];
+    return [cols, grids.map((grid) => ({
+      columns: countColumns(grid),
+      ...(viewport === "desktop" && { template: getComputedStyle(grid).gridTemplateColumns }),
+      width: grid.getBoundingClientRect().width,
+    }))];
+  }));
+}
+
 async function checkDesktop() {
   const page = await browser.newPage({ viewport: { width: 1440, height: 1000 } });
   await page.goto(`${base}/__elements`, { waitUntil: "networkidle" });
@@ -747,21 +765,7 @@ async function checkDesktop() {
   if (stepCodeSpacing.nextTag !== "P" || (stepCodeSpacing.gap ?? 0) < 14) {
     throw new Error(`step code block spacing failed: ${JSON.stringify(stepCodeSpacing)}`);
   }
-  const cardGrids = await page.evaluate(() => {
-    const countColumns = (grid) => {
-      const cards = [...grid.querySelectorAll(":scope > .oc-card")];
-      const firstTop = cards[0]?.getBoundingClientRect().top ?? 0;
-      return cards.filter((card) => Math.abs(card.getBoundingClientRect().top - firstTop) < 2).length;
-    };
-    return Object.fromEntries([1, 2, 3, 4].map((cols) => {
-      const grids = [...document.querySelectorAll(`.oc-card-grid.oc-card-cols-${cols}`)];
-      return [cols, grids.map((grid) => ({
-        columns: countColumns(grid),
-        template: getComputedStyle(grid).gridTemplateColumns,
-        width: grid.getBoundingClientRect().width,
-      }))];
-    }));
-  });
+  const cardGrids = await page.evaluate(measureCardGrids, "desktop");
   const expectedCardColumns = (requested, width) => {
     if (width <= 520) return 1;
     if (requested === 4 && width <= 720) return 2;
@@ -777,20 +781,7 @@ async function checkDesktop() {
   }
   await page.setViewportSize({ width: 1900, height: 1000 });
   await page.goto(`${base}/__elements`, { waitUntil: "networkidle" });
-  const wideCardGrids = await page.evaluate(() => {
-    const countColumns = (grid) => {
-      const cards = [...grid.querySelectorAll(":scope > .oc-card")];
-      const firstTop = cards[0]?.getBoundingClientRect().top ?? 0;
-      return cards.filter((card) => Math.abs(card.getBoundingClientRect().top - firstTop) < 2).length;
-    };
-    return Object.fromEntries([1, 2, 3, 4].map((cols) => {
-      const grids = [...document.querySelectorAll(`.oc-card-grid.oc-card-cols-${cols}`)];
-      return [cols, grids.map((grid) => ({
-        columns: countColumns(grid),
-        width: grid.getBoundingClientRect().width,
-      }))];
-    }));
-  });
+  const wideCardGrids = await page.evaluate(measureCardGrids, "wide");
   if (wideCardGrids["1"]?.[0]?.columns !== 1
     || wideCardGrids["2"]?.[0]?.columns !== 2
     || wideCardGrids["3"]?.[0]?.columns !== 3
@@ -1367,15 +1358,7 @@ async function checkMobile() {
     throw new Error(`mobile visual geometry failed: ${JSON.stringify(geometry)}`);
   }
   await checkMobileToc(page);
-  const mobileCardColumns = await page.evaluate(() => {
-    const countColumns = (grid) => {
-      const cards = [...grid.querySelectorAll(":scope > .oc-card")];
-      const firstTop = cards[0]?.getBoundingClientRect().top ?? 0;
-      return cards.filter((card) => Math.abs(card.getBoundingClientRect().top - firstTop) < 2).length;
-    };
-    return [...document.querySelectorAll(".oc-card-grid")]
-      .map((grid) => countColumns(grid));
-  });
+  const mobileCardColumns = await page.evaluate(measureCardGrids, "mobile");
   if (!mobileCardColumns.length || mobileCardColumns.some((columns) => columns !== 1)) {
     throw new Error(`mobile card grids should collapse to one column: ${JSON.stringify(mobileCardColumns)}`);
   }

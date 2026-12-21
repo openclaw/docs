@@ -2,6 +2,7 @@
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
+import { relativeKey, walkSiteFiles } from "./document-files.mjs";
 import { omitDuplicateHtmlIndexes } from "./r2-html-aliases.mjs";
 
 const root = process.cwd();
@@ -18,11 +19,11 @@ if (!fs.existsSync(sourceDir)) throw new Error("dist/docs-site does not exist; r
 let entries = [];
 const aliases = [];
 let physicalFiles = 0;
-for (const file of walk(sourceDir)) {
+for (const file of walkSiteFiles(sourceDir)) {
   physicalFiles++;
-  const key = toKey(path.relative(sourceDir, file));
+  const key = relativeKey(sourceDir, file);
   if (key === "_headers") continue;
-  const entry = entryFor(key, file, key);
+  const entry = entryFor(key, file);
   entries.push(entry);
   if (key.endsWith("/index.html")) {
     // Aliases publish the same bytes and metadata under a second object key.
@@ -59,20 +60,19 @@ fs.writeFileSync(manifestPath, `${JSON.stringify(manifest, null, 2)}\n`);
 
 console.log(`r2 prepare ok: ${physicalFiles} files, ${aliases.length} slashless html aliases, ${entries.length} objects, ${deduplicated.omitted.length} duplicate nested html keys omitted`);
 
-function entryFor(key, file, sourceKey) {
+function entryFor(key, file) {
   const data = fs.readFileSync(file);
-  const metadataKey = sourceKey.endsWith("/index.html") ? sourceKey : key;
   return {
     key,
-    sourceKey,
-    file: toKey(path.relative(root, file)),
+    sourceKey: key,
+    file: relativeKey(root, file),
     size: data.byteLength,
     md5: crypto.createHash("md5").update(data).digest("hex"),
     sha256: crypto.createHash("sha256").update(data).digest("hex"),
-    contentType: contentTypeFor(metadataKey),
-    cacheControl: cacheControlFor(metadataKey),
-    ...(markdownRedirects[sourceKey] ? {
-      customMetadata: { "openclaw-markdown-target": markdownRedirects[sourceKey] },
+    contentType: contentTypeFor(key),
+    cacheControl: cacheControlFor(key),
+    ...(markdownRedirects[key] ? {
+      customMetadata: { "openclaw-markdown-target": markdownRedirects[key] },
     } : {}),
   };
 }
@@ -116,19 +116,4 @@ function cacheControlFor(key) {
     return "public, max-age=300, s-maxage=3600, stale-while-revalidate=86400";
   }
   return "public, max-age=31536000, immutable";
-}
-
-function* walk(dir) {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const fullPath = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      yield* walk(fullPath);
-    } else if (entry.isFile()) {
-      yield fullPath;
-    }
-  }
-}
-
-function toKey(value) {
-  return value.split(path.sep).join("/");
 }

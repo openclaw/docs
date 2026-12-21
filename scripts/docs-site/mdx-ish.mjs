@@ -661,7 +661,7 @@ function slug(value) {
   return String(value).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 }
 
-function escapeHtml(value) {
+export function escapeHtml(value) {
   return String(value)
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
@@ -669,6 +669,6 @@ function escapeHtml(value) {
     .replaceAll('"', "&quot;");
 }
 
-function escapeAttr(value) {
+export function escapeAttr(value) {
   return escapeHtml(value).replaceAll("'", "&#39;");
 }

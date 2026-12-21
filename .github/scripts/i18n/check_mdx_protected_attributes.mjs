@@ -8,8 +8,8 @@ import process from "node:process";
 import { createRequire } from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const PROTECTED_ATTRIBUTES = new Set(["className", "id", "path", "type", "default", "aria-hidden", "target", "rel"]);
-const JSX_TAG_START_RE = /[A-Za-z_$\p{ID_Start}/!?>]/u;
+export const PROTECTED_ATTRIBUTES = new Set(["className", "id", "path", "type", "default", "aria-hidden", "target", "rel"]);
+export const JSX_TAG_START_RE = /[A-Za-z_$\p{ID_Start}/!?>]/u;
 const MAX_ERRORS = 50;
 
 function commentExpression(construct) {
@@ -64,6 +64,12 @@ export function createTranslationProcessors(createProcessor) {
   };
 }
 
+export async function loadTranslationProcessors(moduleRoot) {
+  const require = createRequire(path.join(moduleRoot, "package.json"));
+  const { createProcessor } = await import(pathToFileURL(require.resolve("@mdx-js/mdx")).href);
+  return createTranslationProcessors(createProcessor);
+}
+
 function attributeSignature(attribute) {
   if (attribute.type === "mdxJsxExpressionAttribute") {
     return ["...", "expression", canonicalAst(attribute.data?.estree || attribute.value)];
@@ -74,7 +80,7 @@ function attributeSignature(attribute) {
   return [attribute.name, "expression", canonicalAst(attribute.value.data?.estree || attribute.value.value)];
 }
 
-function jsxName(node) {
+export function jsxName(node) {
   if (!node || typeof node !== "object") return "";
   if (node.type === "JSXIdentifier" || node.type === "Identifier") return node.name;
   if (node.type === "JSXMemberExpression") return `${jsxName(node.object)}.${jsxName(node.property)}`;
@@ -140,23 +146,18 @@ function normalizeAttributeOrder(attributes) {
   return normalized;
 }
 
-function literalMarkdownRanges(tree, source) {
-  const ranges = [];
+export function isLiteralMarkdown(markdownProcessor, source, offset) {
   function visit(node) {
-    if (!node || typeof node !== "object") return;
-    if ((node.type === "code" || node.type === "inlineCode") && Number.isInteger(node.position?.start?.offset)) {
-      ranges.push([node.position.start.offset, node.position.end.offset]);
+    if (!node || typeof node !== "object") return false;
+    const start = node.position?.start?.offset;
+    const end = node.position?.end?.offset;
+    if (offset >= start && offset < end) {
+      if (node.type === "code" || node.type === "inlineCode") return true;
+      if (node.type === "link" && source[start] === "<" && source[end - 1] === ">") return true;
     }
-    if (node.type === "link" && Number.isInteger(node.position?.start?.offset)) {
-      const raw = source.slice(node.position.start.offset, node.position.end.offset);
-      if (raw.startsWith("<") && raw.endsWith(">")) ranges.push([node.position.start.offset, node.position.end.offset]);
-    }
-    if (Array.isArray(node.children)) {
-      for (const child of node.children) visit(child);
-    }
+    return Array.isArray(node.children) && node.children.some(visit);
   }
-  visit(tree);
-  return ranges;
+  return visit(markdownProcessor.parse(source));
 }
 
 export function maskFrontmatter(value) {
@@ -185,10 +186,7 @@ export function parseMdx(processor, markdownProcessor, value) {
         const comment = prepared.slice(opening, closing + 3).replace(/[^\n]/gu, " ");
         prepared = prepared.slice(0, opening) + comment + prepared.slice(closing + 3);
       } else {
-        const literal = literalMarkdownRanges(markdownProcessor.parse(prepared), prepared).some(
-          ([start, end]) => opening >= start && opening < end,
-        );
-        if (!literal && JSX_TAG_START_RE.test(prepared[opening + 1] || "")) throw error;
+        if (!isLiteralMarkdown(markdownProcessor, prepared, opening) && JSX_TAG_START_RE.test(prepared[opening + 1] || "")) throw error;
         prepared = prepared.slice(0, opening) + "&lt;" + prepared.slice(opening + 1);
       }
     }
@@ -196,13 +194,13 @@ export function parseMdx(processor, markdownProcessor, value) {
   throw new Error("too many rejected non-MDX less-than tokens");
 }
 
-export function protectedAttributeSignatures(tree) {
+// Checking and repair must count nested JSX in the same order, including
+// elements without protected attributes.
+export function collectMdxElements(tree, describe) {
   const elements = [];
-  let sequence = 0;
-
-  function addElement(name, attributes, offset) {
-    if (!name) return;
-    elements.push({ name, attributes, offset: Number.isInteger(offset) ? offset : Number.MAX_SAFE_INTEGER, sequence: sequence++ });
+  function add(node) {
+    const element = describe(node);
+    if (element?.name) elements.push(element);
   }
 
   function visitEstree(node) {
@@ -211,10 +209,7 @@ export function protectedAttributeSignatures(tree) {
       return;
     }
     if (!node || typeof node !== "object") return;
-    if (node.type === "JSXElement") {
-      const opening = node.openingElement;
-      addElement(jsxName(opening.name), opening.attributes.map(estreeAttributeSignature).filter(Boolean), node.start);
-    }
+    if (node.type === "JSXElement") add(node);
     for (const [key, value] of Object.entries(node)) {
       if (["comments", "loc", "position", "range", "tokens"].includes(key)) continue;
       visitEstree(value);
@@ -224,7 +219,7 @@ export function protectedAttributeSignatures(tree) {
   function visitMdast(node) {
     if (!node || typeof node !== "object") return;
     if ((node.type === "mdxJsxFlowElement" || node.type === "mdxJsxTextElement") && typeof node.name === "string") {
-      addElement(node.name, node.attributes.map(attributeSignature).filter(Boolean), node.position?.start?.offset);
+      add(node);
       for (const attribute of node.attributes) {
         if (attribute?.value?.data?.estree) visitEstree(attribute.value.data.estree);
       }
@@ -236,15 +231,30 @@ export function protectedAttributeSignatures(tree) {
   }
 
   visitMdast(tree);
-  elements.sort((left, right) => left.offset - right.offset || left.sequence - right.sequence);
+  elements.sort((left, right) => left.offset - right.offset);
   const occurrences = new Map();
-  const signatures = [];
-
   for (const element of elements) {
-    const occurrence = occurrences.get(element.name) || 0;
-    occurrences.set(element.name, occurrence + 1);
+    element.occurrence = occurrences.get(element.name) || 0;
+    occurrences.set(element.name, element.occurrence + 1);
+  }
+  return elements;
+}
+
+export function protectedAttributeSignatures(tree) {
+  const elements = collectMdxElements(tree, (node) => {
+    const jsx = node.type === "JSXElement";
+    const opening = jsx ? node.openingElement : node;
+    const offset = jsx ? node.start : node.position?.start?.offset;
+    return {
+      name: jsx ? jsxName(opening.name) : node.name,
+      attributes: opening.attributes.map(jsx ? estreeAttributeSignature : attributeSignature).filter(Boolean),
+      offset: Number.isInteger(offset) ? offset : Number.MAX_SAFE_INTEGER,
+    };
+  });
+  const signatures = [];
+  for (const element of elements) {
     const attributes = normalizeAttributeOrder(element.attributes);
-    if (attributes.length > 0) signatures.push([element.name, occurrence, attributes]);
+    if (attributes.length > 0) signatures.push([element.name, element.occurrence, attributes]);
   }
   return signatures;
 }
@@ -319,9 +329,7 @@ async function checkTranslatedMdx(args) {
   }
 
   try {
-    const require = createRequire(path.join(workspace, "package.json"));
-    const { createProcessor } = await import(pathToFileURL(require.resolve("@mdx-js/mdx")).href);
-    const { markdownProcessor, processorForPath } = createTranslationProcessors(createProcessor);
+    const { markdownProcessor, processorForPath } = await loadTranslationProcessors(workspace);
     const docsRoot = path.join(workspace, "docs");
     const sources = new Set(fs.readFileSync(manifest, "utf8").split(/\r?\n/u).filter((line) => line.trim()));
     for (const source of sources) {
@@ -363,10 +371,7 @@ async function main() {
   if (process.argv.length > 2) return checkTranslatedMdx(parseArgs(process.argv.slice(2)));
   const input = await readInput();
   if (typeof input.moduleRoot !== "string" || !Array.isArray(input.documents)) throw new Error("invalid input");
-  const require = createRequire(path.join(input.moduleRoot, "package.json"));
-  const modulePath = require.resolve("@mdx-js/mdx");
-  const { createProcessor } = await import(pathToFileURL(modulePath).href);
-  const { markdownProcessor, processorForPath } = createTranslationProcessors(createProcessor);
+  const { markdownProcessor, processorForPath } = await loadTranslationProcessors(input.moduleRoot);
   const drifted = [];
 
   for (const document of input.documents) {

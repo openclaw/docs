@@ -3,43 +3,19 @@
 <!-- Keep README-owned media outside docs/**; docs/** is mirror output and sync prunes files absent from upstream source. -->
 ![OpenClaw Docs banner](.github/assets/readme-banner.jpg)
 
-Website UI, translations, and publishing for the OpenClaw docs site.
-
-English content and navigation are authored in [`openclaw/openclaw`](https://github.com/openclaw/openclaw), under `docs/`, and synced here. This repository owns the current website renderer, design, search, and hosting.
+Website UI, translations and publishing for [docs.openclaw.ai](https://docs.openclaw.ai).
 
 ## Support
 
 For official OpenClaw support, visit [community.openclaw.ai](https://community.openclaw.ai/). Use this repository's issues for reproducible problems with the docs website, renderer, translations, or publishing. Report security vulnerabilities through the project's private security reporting process, not the public support forum.
 
-## How it works
+## Editing and translation
 
-1. English docs are authored in `openclaw/openclaw`.
-2. `openclaw/openclaw/.github/workflows/docs-sync-publish.yml` mirrors the docs tree into this repo.
-3. This repo maintains the website UI and stores the synced docs tree plus generated locale output.
-4. `openclaw/docs/.github/workflows/translate-incremental.yml` debounces normal docs changes, while `translate-all.yml` handles weekly reconciliation or manual dispatch.
-5. `.github/workflows/r2-pages.yml` builds the full unpruned static site and uploads changed objects to Cloudflare R2.
-6. `.github/workflows/pages.yml` deploys the small Cloudflare Worker router that preserves clean URLs and markdown negotiation while reading docs from R2.
+Change the renderer, search, UI and hosting here. Edit English pages and navigation in [openclaw/openclaw](https://github.com/openclaw/openclaw/tree/main/docs). Its `docs-sync-publish.yml` workflow copies them here and records the source revision in `.openclaw-sync/source.json`. R2 Pages publishes the sync commit independently of translation. Locale pages under `docs/<locale>/` are generated.
 
-## Translation behavior
+**Translate Incremental** batches source changes. **Translate Full** reconciles the selected locales weekly or on demand. Both use `x-i18n.source_hash` to select missing or changed pages. The finalizer publishes successful shards together, even if another shard fails. See the [translation workflow](docs/.i18n/translation-workflow.md) for artifacts and page retirements.
 
-- Locale pages under `docs/<locale>/**` are generated output.
-- Each translated page stores `x-i18n.source_hash`.
-- The translate workflow computes a pending file list before calling the model.
-- If no English source hashes changed, the workflow skips the expensive translation step entirely.
-- If files changed, only the pending files are translated.
-- The workflow retries transient model-format failures.
-- Locale outputs are uploaded as artifacts first, then committed together by the finalizer.
-- Incremental and full translation use separate concurrency lanes, so small docs edits do not cancel weekly reconciliation.
-- The weekly scheduled run uses full reconciliation mode to repair missed or flaky locale updates.
-- To start a new locale with a bounded publish, run **Translate Full** from `main` after its source and publisher support land, with that locale and `canary_only=true`. The LINE canary also generates a missing homepage and getting-started page, validates the site, and publishes the language menus. Existing locales keep the single-page canary. Use `diagnostic_canary_only=true` for explicit non-publishing page samples.
-
-## Editing rules
-
-- Change the website UI, renderer, search, and hosting in this repo.
-- Do not treat this repo as the primary place for English doc edits.
-- Make English doc changes in `openclaw/openclaw`, then let sync copy them here.
-- Locale pages under `docs/<locale>/**` are generated output.
-- `.openclaw-sync/source.json` records which `openclaw/openclaw` commit this mirror was synced from.
+For a non-publishing sample, use `diagnostic_canary_only=true`. To onboard a locale after its source and publisher support land, run **Translate Full** from `main` with that locale and `canary_only=true`. The LINE canary also generates a missing homepage and getting-started page, validates the site and publishes the language menus. Existing locales keep the single-page canary.
 
 ## Static site build
 
@@ -53,7 +29,7 @@ For official OpenClaw support, visit [community.openclaw.ai](https://community.o
 - `npm run docs:r2:upload` uploads only changed R2 objects, reports cache hits/misses, and refuses to turn a broken remote manifest read into a full-tree reupload.
 - Manual R2 refreshes audit objects before upload; unchanged objects remain cache hits, and transient HEAD failures fall back to the signed manifest. `R2_UPLOAD_PUT_ALL=1` is the emergency escape hatch for intentionally rewriting every object.
 - `npm run docs:smoke` checks representative English and locale pages plus the Pagefind search bundle.
-- `npm run docs:check` runs both steps.
+- `npm run docs:check` builds the site, runs smoke and visual checks, and syntax-checks the LLM corpus script. `make docs-check` prepares the R2 manifest and smoke-tests the build.
 - Source indexing writes completion metadata and reports success only after the output stream finishes and its file closes successfully; write or close errors fail the build before those completion signals.
 - Mermaid fences and `<Mermaid>` blocks render in the browser with the pinned Pele runtime, using the docs theme tokens without re-rendering on theme changes. Source Markdown and the expanded-diagram controls are unchanged; diagram links and images stay disabled. Layout follows Pele rather than Mermaid.
 - The generated site includes the language picker and static full-text search via Pagefind.
@@ -70,10 +46,9 @@ remains an outer limit.
 
 ## Local checks
 
-CI uses Node 26. Install the locked dependencies with `npm ci`, then run
-`npm test` for the renderer and Worker checks and `npm run test:i18n` for the
-translation control plane. The lockfile includes the MDX checker and its `tsx`
-loader; translation tests need no separate dependency install.
+CI uses Node 26. Install the locked dependencies with `npm ci` and the browsers with `npx playwright install --with-deps chromium webkit`. Run `npm test` for the renderer and Worker checks and `npm run test:i18n` for the translation control plane. The lockfile includes the MDX checker and its `tsx` loader.
+
+To preview a page, run `npm run docs:build:preview -- --page start/getting-started` and then `make docs-serve`. You can repeat `--page`. The preview builds up to 30 English pages and links to the live site for unbuilt pages.
 
 Translation checks exclude leading YAML frontmatter from MDX parsing while
 preserving body validation and the original offsets needed for markup repairs.
@@ -103,10 +78,8 @@ preprocessing, tokens, IDs and links to both this renderer and the source
 These files are generated by source sync; never edit their mirror copies.
 Missing support files fail the build through their imports.
 
-MarkdownIt Anchor 10.0.0 preserves the canonical heading-ID contract from 9.2.1,
-including punctuation, percent bytes and duplicate suffixes. Each document gets a
-fresh parser environment so duplicate suffixes stay local to that document.
-TOC entries and copy controls use those IDs.
+MarkdownIt Anchor preserves punctuation, percent bytes and duplicate suffixes in heading IDs. Each document gets a fresh parser environment so duplicate suffixes stay local to that document. TOC entries and copy controls use those IDs.
+
 Published link aliases preserve existing section URLs. They are emitted only
 when unambiguous. Markdown headings and authored HTML
 or component IDs reserve their names first. A conflicting alias is omitted and
@@ -128,12 +101,6 @@ root-relative HTML page links, including directory index pages. Explicit root-re
 Fragment navigation checks literal percent-containing IDs first, then one URL
 decode, and opens every containing `details` element before scrolling. Heading
 aliases live inside their canonical heading; scrolling and TOC selection use that
-owner. The same
-behavior applies to initial loads, same-page links, PJAX and browser history.
+owner. The same behavior applies to initial loads, same-page links, PJAX and browser history.
 
-Rollout order: land the source parser, dependencies and support-sync changes;
-wait for their generated support files to reach this mirror; then roll out this
-renderer and its lockfile; activate the source shared anchor audit only after the
-deployed renderer emits the shared targets. Validate the combined tree with `npm test` and
-`make docs-check` before publication. A support-file-only change must trigger a
-full artifact build; scoped content refreshes include the complete sync closure.
+When changing the shared parser, land the source and support-sync changes first. Wait for the generated files to reach this mirror before updating the renderer and lockfile. Run `npm test` and `make docs-check` before publication. Enable the source anchor audit once the deployed renderer emits the shared targets. Support-file changes require a full build. Scoped content refreshes must include the synced support files.

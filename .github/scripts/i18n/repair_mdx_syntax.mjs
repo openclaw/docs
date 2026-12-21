@@ -6,11 +6,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
-import { createRequire } from "node:module";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 
-import { createTranslationProcessors, parseMdx } from "./check_mdx_protected_attributes.mjs";
-import { parseMdxForOffsets } from "./repair_mdx_protected_attributes.mjs";
+import { loadTranslationProcessors, parseMdx } from "./check_mdx_protected_attributes.mjs";
+import { parseMdxForOffsets, parseRepairArgs } from "./repair_mdx_protected_attributes.mjs";
 
 const MAX_PATCHES_PER_FILE = 64;
 
@@ -260,38 +259,14 @@ export function repairMdxSyntax(processor, markdownProcessor, source, translated
   throw new Error(`MDX syntax repair gave up after ${MAX_PATCHES_PER_FILE} patches; last parser error: ${lastError}`);
 }
 
-function parseArgs(argv) {
-  const values = {};
-  for (let index = 0; index < argv.length; index += 2) {
-    const key = argv[index];
-    const value = argv[index + 1];
-    if (!key?.startsWith("--") || value === undefined) throw new Error("invalid arguments");
-    values[key.slice(2)] = value;
-  }
-  if (!values.workspace || !values.locale || !values.manifest) throw new Error("workspace, locale, and manifest are required");
-  return values;
-}
-
-// The locale is joined into a writable path before any repository-relative
-// validation runs, so a value like ".." would let a repair write outside
-// docs/<locale>. Reject anything that is not one plain path segment.
-function assertSafeLocale(locale) {
-  if (!locale || locale === "." || locale === ".." || /[/\\\0]/u.test(locale)) {
-    throw new Error(`locale must be a single safe path segment: ${JSON.stringify(locale)}`);
-  }
-}
-
 async function main() {
-  const args = parseArgs(process.argv.slice(2));
-  assertSafeLocale(args.locale);
+  const args = parseRepairArgs(process.argv.slice(2));
   const workspace = fs.realpathSync(path.resolve(args.workspace));
   const docsRoot = fs.realpathSync(path.join(workspace, "docs"));
   const localeRoot = path.join(docsRoot, args.locale);
   const manifest = path.resolve(workspace, args.manifest);
   const moduleRoot = path.resolve(args["module-root"] || workspace);
-  const require = createRequire(path.join(moduleRoot, "package.json"));
-  const { createProcessor } = await import(pathToFileURL(require.resolve("@mdx-js/mdx")).href);
-  const { markdownProcessor, processorForPath } = createTranslationProcessors(createProcessor);
+  const { markdownProcessor, processorForPath } = await loadTranslationProcessors(moduleRoot);
   const repairs = [];
 
   for (const line of fs.readFileSync(manifest, "utf8").split(/\r?\n/u).filter(Boolean)) {

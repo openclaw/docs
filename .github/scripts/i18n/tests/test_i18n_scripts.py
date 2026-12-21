@@ -2744,6 +2744,8 @@ for (const space of ["", " ", "\t", "\n", "\r\n", "\u00a0"]) {
 <X title="English" id="fixed" {{...props}} data-label="English" rel={{next()}} />
 {{ready && <Y default={{1n}} label="English" />}}
 <Outer content={{<Inner id="inner" />}} id="outer" title="English" />
+<Inner title="No protected attributes" />
+<Inner id="last" title="Last" />
 <Z title="English" />
 \\`<Y default={{9n}} />\\`
 `;
@@ -2751,6 +2753,8 @@ for (const space of ["", " ", "\t", "\n", "\r\n", "\u00a0"]) {
 <X data-label="Français" rel={{other()}} {{...otherProps}} id="traduit" title="Français" />
 {{ready && <Y label="Français" default={{2n}} />}}
 <Outer title="Français" id="extérieur" content={{<Inner id="intérieur" />}} />
+<Inner title="Sans attributs protégés" />
+<Inner id="dernier" title="Dernier" />
 <Z title="Français" id="added" />
 \\`<Y default={{8n}} />\\`
 `;
@@ -2772,6 +2776,8 @@ for (const space of ["", " ", "\t", "\n", "\r\n", "\u00a0"]) {
         self.assertIn('data-label="Français"', output["result"]["value"])
         self.assertIn('label="Français"', output["result"]["value"])
         self.assertIn('content={<Inner id="inner" />}', output["result"]["value"])
+        self.assertIn('<Inner title="Sans attributs protégés" />', output["result"]["value"])
+        self.assertIn('<Inner id="last" title="Dernier" />', output["result"]["value"])
         self.assertIn('title="Français"', output["result"]["value"])
         self.assertIn('<Z title="Français" />', output["result"]["value"])
         self.assertIn('`<Y default={8n} />`', output["result"]["value"])

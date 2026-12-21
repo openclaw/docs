@@ -11,6 +11,18 @@ function generate(f, script) {
   return result;
 }
 
+test("search and R2 use the same nested paths but only R2 includes assets", (t) => {
+  const f = fixture(t);
+  write(f.root, "dist/docs-site/guide/nested/topic.md", "# Topic\n\nA paragraph.\n");
+  write(f.root, "dist/docs-site/assets/nested/readme.md", "# Asset\n");
+  generate(f, "search-index.mjs");
+  const search = JSON.parse(fs.readFileSync(path.join(f.root, "dist/docs-site/docs-search.json"), "utf8"));
+  assert.deepEqual(search.entries.map(({ url, snippet }) => [url, snippet]), [["/guide/nested/topic", "A paragraph."]]);
+  const files = new Map(f.prepare().entries.map(({ key, file }) => [key, file]));
+  assert.equal(files.get("guide/nested/topic.md"), "dist/docs-site/guide/nested/topic.md");
+  assert.equal(files.get("assets/nested/readme.md"), "dist/docs-site/assets/nested/readme.md");
+});
+
 test("search and corpus use the same YAML titles and summaries as pages", (t) => {
   const f = fixture(t, [], {
     "folded.md": '---\ntitle: >-\n  Friendly guide\nsummary: >-\n  A useful\n  summary.\n---\n# Fallback\n\nReadable body.\n',
