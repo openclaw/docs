@@ -3,51 +3,27 @@
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
-import { createRequire } from "node:module";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-import { createTranslationProcessors, maskFrontmatter, parseMdx, protectedAttributeSignatures } from "./check_mdx_protected_attributes.mjs";
-
-const PROTECTED_ATTRIBUTES = new Set(["className", "id", "path", "type", "default", "aria-hidden", "target", "rel"]);
-const JSX_TAG_START_RE = /[A-Za-z_$\p{ID_Start}/!?>]/u;
-
-function jsxName(node) {
-  if (!node || typeof node !== "object") return "";
-  if (node.type === "JSXIdentifier" || node.type === "Identifier") return node.name;
-  if (node.type === "JSXMemberExpression") return `${jsxName(node.object)}.${jsxName(node.property)}`;
-  if (node.type === "JSXNamespacedName") return `${jsxName(node.namespace)}:${jsxName(node.name)}`;
-  return "";
-}
+import {
+  collectMdxElements,
+  isLiteralMarkdown,
+  jsxName,
+  JSX_TAG_START_RE,
+  loadTranslationProcessors,
+  maskFrontmatter,
+  parseMdx,
+  PROTECTED_ATTRIBUTES,
+  protectedAttributeSignatures,
+} from "./check_mdx_protected_attributes.mjs";
 
 function closingStart(value, openingEnd) {
   if (value[openingEnd - 1] !== ">") throw new Error("parsed JSX opening element does not end with >");
   return value[openingEnd - 2] === "/" ? openingEnd - 2 : openingEnd - 1;
 }
 
-function literalMarkdownRanges(markdownProcessor, source) {
-  const ranges = [];
-  function visit(node) {
-    if (!node || typeof node !== "object") return;
-    if ((node.type === "code" || node.type === "inlineCode") && Number.isInteger(node.position?.start?.offset)) {
-      ranges.push([node.position.start.offset, node.position.end.offset]);
-    }
-    if (node.type === "link" && Number.isInteger(node.position?.start?.offset)) {
-      const raw = source.slice(node.position.start.offset, node.position.end.offset);
-      if (raw.startsWith("<") && raw.endsWith(">")) ranges.push([node.position.start.offset, node.position.end.offset]);
-    }
-    if (Array.isArray(node.children)) {
-      for (const child of node.children) visit(child);
-    }
-  }
-  visit(markdownProcessor.parse(source));
-  return ranges;
-}
-
 function blankPreservingNewlines(value) {
-  // No `u` flag: matching per UTF-16 code unit (surrogate pairs become two
-  // spaces) keeps the masked string length-equal so parser offsets map back
-  // onto the original document. With `u`, an astral character would collapse
-  // to one space and shift every later diagnostic offset.
+  // Match UTF-16 code units so an astral character occupies two parser offsets.
   return value.replace(/[^\n]/g, " ");
 }
 
@@ -65,40 +41,23 @@ function replaceWithOffsetMap(prepared, offsets, start, end, replacement) {
   };
 }
 
-function parseMdxForOffsets(processor, markdownProcessor, value) {
-  // Exported for repair_mdx_syntax.mjs: diagnostics come back with maskOffsets
-  // (prepared→original offset map) and maskedSource so callers can map error
-  // positions back onto the untouched document.
+export function parseMdxForOffsets(processor, markdownProcessor, value) {
   let prepared = maskFrontmatter(value);
   let offsets = Array.from({ length: value.length + 1 }, (_, index) => index);
   for (let attempt = 0; attempt < 1000; attempt += 1) {
     try {
       return { tree: processor.parse(prepared), offsets };
     } catch (error) {
-      // mdast-level diagnostics carry a Position (place.start/end) rather
-      // than a micromark Point; accept both so their offsets reach the
-      // masking logic below.
+      // The syntax repairer needs the offset map even for a rejected document.
+      error.maskOffsets = offsets;
+      error.maskedSource = prepared;
       const offset = error.place?.start?.offset ?? error.place?.offset;
-      if (!Number.isInteger(offset)) {
-        // Every escape from this loop must carry the current mask state so
-        // callers can map diagnostic offsets back onto the real document.
-        error.maskOffsets = offsets;
-        error.maskedSource = prepared;
-        throw error;
-      }
+      if (!Number.isInteger(offset)) throw error;
       const opening = prepared.lastIndexOf("<", offset);
-      if (opening < 0 || prepared.slice(opening, offset).includes(">")) {
-        error.maskOffsets = offsets;
-        error.maskedSource = prepared;
-        throw error;
-      }
+      if (opening < 0 || prepared.slice(opening, offset).includes(">")) throw error;
       if (prepared.startsWith("<!--", opening)) {
         const closing = prepared.indexOf("-->", opening + 4);
-        if (closing < 0) {
-          error.maskOffsets = offsets;
-          error.maskedSource = prepared;
-          throw error;
-        }
+        if (closing < 0) throw error;
         ({ prepared, offsets } = replaceWithOffsetMap(
           prepared,
           offsets,
@@ -109,105 +68,49 @@ function parseMdxForOffsets(processor, markdownProcessor, value) {
         continue;
       }
 
-      const literal = literalMarkdownRanges(markdownProcessor, prepared).some(
-        ([start, end]) => opening >= start && opening < end,
-      );
-      if (!literal && JSX_TAG_START_RE.test(prepared[opening + 1] || "")) {
-        error.maskOffsets = offsets;
-        error.maskedSource = prepared;
-        throw error;
-      }
+      if (!isLiteralMarkdown(markdownProcessor, prepared, opening) && JSX_TAG_START_RE.test(prepared[opening + 1] || "")) throw error;
       ({ prepared, offsets } = replaceWithOffsetMap(prepared, offsets, opening, opening + 1, "&lt;"));
     }
   }
   throw new Error("too many rejected non-MDX less-than tokens");
 }
 
-export { parseMdxForOffsets };
-
-function collectElements(parsed, value) {
-  const { tree, offsets } = parsed;
-  const elements = [];
-  let sequence = 0;
-
-  function originalOffset(offset) {
-    if (!Number.isInteger(offset) || offset < 0 || offset >= offsets.length) return undefined;
-    return offsets[offset];
-  }
-
-  function addElement(name, attributes, offset, nameEnd, openingEnd) {
-    if (!name || !Number.isInteger(offset) || !Number.isInteger(nameEnd) || !Number.isInteger(openingEnd)) return;
-    elements.push({ name, attributes, offset, nameEnd, openingEnd, sequence: sequence++ });
-  }
-
-  function visitEstree(node) {
-    if (Array.isArray(node)) {
-      for (const item of node) visitEstree(item);
-      return;
-    }
-    if (!node || typeof node !== "object") return;
+function collectElements({ tree, offsets }, value) {
+  return collectMdxElements(tree, (node) => {
     if (node.type === "JSXElement") {
       const opening = node.openingElement;
-      addElement(
-        jsxName(opening.name),
-        opening.attributes.map((attribute) => ({
+      const offset = offsets[node.start];
+      const nameEnd = offsets[opening.name.end];
+      const openingEnd = offsets[opening.end];
+      if (offset === undefined || nameEnd === undefined || openingEnd === undefined) return;
+      return {
+        name: jsxName(opening.name),
+        offset, nameEnd, openingEnd,
+        attributes: opening.attributes.map((attribute) => ({
           name: attribute.type === "JSXAttribute" ? jsxName(attribute.name) : "...",
           protected: attribute.type === "JSXSpreadAttribute" || PROTECTED_ATTRIBUTES.has(jsxName(attribute.name)),
-          raw: value.slice(originalOffset(attribute.start), originalOffset(attribute.end)),
+          raw: value.slice(offsets[attribute.start], offsets[attribute.end]),
         })),
-        originalOffset(node.start),
-        originalOffset(opening.name.end),
-        originalOffset(opening.end),
-      );
+      };
     }
-    for (const [key, child] of Object.entries(node)) {
-      if (["comments", "loc", "position", "range", "tokens"].includes(key)) continue;
-      visitEstree(child);
-    }
-  }
 
-  function visitMdast(node) {
-    if (!node || typeof node !== "object") return;
-    if ((node.type === "mdxJsxFlowElement" || node.type === "mdxJsxTextElement") && typeof node.name === "string") {
-      const start = originalOffset(node.position?.start?.offset);
-      const nameEnd = Number.isInteger(start) ? start + 1 + node.name.length : undefined;
-      const lastAttributeEnd = originalOffset(node.attributes.at(-1)?.position?.end?.offset);
-      const searchFrom = Number.isInteger(lastAttributeEnd) ? lastAttributeEnd : nameEnd;
-      const close = Number.isInteger(searchFrom) ? value.indexOf(">", searchFrom) : -1;
-      addElement(
-        node.name,
-        node.attributes.map((attribute) => ({
-          name: attribute.type === "mdxJsxAttribute" ? attribute.name : "...",
-          protected:
-            attribute.type === "mdxJsxExpressionAttribute" ||
-            (attribute.type === "mdxJsxAttribute" && PROTECTED_ATTRIBUTES.has(attribute.name)),
-          raw: value.slice(
-            originalOffset(attribute.position.start.offset),
-            originalOffset(attribute.position.end.offset),
-          ),
-        })),
-        start,
-        nameEnd,
-        close >= 0 ? close + 1 : undefined,
-      );
-      for (const attribute of node.attributes) {
-        if (attribute?.value?.data?.estree) visitEstree(attribute.value.data.estree);
-      }
-    }
-    if (node.data?.estree) visitEstree(node.data.estree);
-    if (Array.isArray(node.children)) {
-      for (const child of node.children) visitMdast(child);
-    }
-  }
-
-  visitMdast(tree);
-  elements.sort((left, right) => left.offset - right.offset || left.sequence - right.sequence);
-  const occurrences = new Map();
-  for (const element of elements) {
-    element.occurrence = occurrences.get(element.name) || 0;
-    occurrences.set(element.name, element.occurrence + 1);
-  }
-  return elements;
+    const offset = offsets[node.position?.start?.offset];
+    if (offset === undefined) return;
+    const nameEnd = offset + 1 + node.name.length;
+    const lastAttributeEnd = offsets[node.attributes.at(-1)?.position?.end?.offset];
+    const close = value.indexOf(">", lastAttributeEnd ?? nameEnd);
+    if (close < 0) return;
+    return {
+      name: node.name,
+      offset, nameEnd, openingEnd: close + 1,
+      attributes: node.attributes.map((attribute) => ({
+        name: attribute.type === "mdxJsxAttribute" ? attribute.name : "...",
+        protected: attribute.type === "mdxJsxExpressionAttribute" ||
+          (attribute.type === "mdxJsxAttribute" && PROTECTED_ATTRIBUTES.has(attribute.name)),
+        raw: value.slice(offsets[attribute.position.start.offset], offsets[attribute.position.end.offset]),
+      })),
+    };
+  });
 }
 
 function mergeAttributes(source, translated) {
@@ -282,7 +185,7 @@ export function repairProtectedAttributes(processor, markdownProcessor, source, 
   return { changed: value !== translated, value };
 }
 
-function parseArgs(argv) {
+export function parseRepairArgs(argv) {
   const values = {};
   for (let index = 0; index < argv.length; index += 2) {
     const key = argv[index];
@@ -291,28 +194,20 @@ function parseArgs(argv) {
     values[key.slice(2)] = value;
   }
   if (!values.workspace || !values.locale || !values.manifest) throw new Error("workspace, locale, and manifest are required");
+  const { locale } = values;
+  if (locale === "." || locale === ".." || /[/\\\0]/u.test(locale)) {
+    throw new Error(`locale must be a single safe path segment: ${JSON.stringify(locale)}`);
+  }
   return values;
 }
 
-// The locale is joined into a writable path before any repository-relative
-// validation runs, so a value like ".." would let a repair write outside
-// docs/<locale>. Reject anything that is not one plain path segment.
-function assertSafeLocale(locale) {
-  if (!locale || locale === "." || locale === ".." || /[/\\\0]/u.test(locale)) {
-    throw new Error(`locale must be a single safe path segment: ${JSON.stringify(locale)}`);
-  }
-}
-
 async function main() {
-  const args = parseArgs(process.argv.slice(2));
-  assertSafeLocale(args.locale);
+  const args = parseRepairArgs(process.argv.slice(2));
   const workspace = path.resolve(args.workspace);
   const docsRoot = path.join(workspace, "docs");
   const manifest = path.resolve(workspace, args.manifest);
   const moduleRoot = path.resolve(args["module-root"] || workspace);
-  const require = createRequire(path.join(moduleRoot, "package.json"));
-  const { createProcessor } = await import(pathToFileURL(require.resolve("@mdx-js/mdx")).href);
-  const { markdownProcessor, processorForPath } = createTranslationProcessors(createProcessor);
+  const { markdownProcessor, processorForPath } = await loadTranslationProcessors(moduleRoot);
   // Older pinned publisher snapshots predate translated section aliases.
   const anchorModule = path.join(workspace, "scripts/docs-site/translated-component-anchors.mjs");
   const preserveAnchors = fs.existsSync(anchorModule)

@@ -4,6 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { parseFrontmatter } from "../../.openclaw-sync/lib/docs-markdown.mjs";
 import { navigationLocaleToDir } from "./config.mjs";
+import { relativeKey, walkSiteFiles } from "./document-files.mjs";
 
 const root = process.cwd();
 const site = path.join(root, "dist", "docs-site");
@@ -18,8 +19,8 @@ if (!fs.existsSync(site)) {
 }
 
 const entries = [];
-for (const file of walk(site)) {
-  const rel = toKey(path.relative(site, file));
+for (const file of walkSiteFiles(site)) {
+  const rel = relativeKey(site, file);
   if (!rel.endsWith(".md")) continue;
   const parts = rel.split("/");
   const basename = path.basename(rel);
@@ -39,7 +40,7 @@ for (const file of walk(site)) {
   entries.push({
     title,
     url: route,
-    snippet: clip(normalizeSnippet(summary || firstParagraph(body)), 260),
+    snippet: clip(normalizeSnippet(summary), 260),
     search: clip(searchable, maxBodyChars),
   });
 }
@@ -56,17 +57,6 @@ fs.writeFileSync(outPath, json, "utf8");
 const bytes = Buffer.byteLength(json);
 const sha256 = crypto.createHash("sha256").update(json).digest("hex");
 console.log(`docs search index ok: ${entries.length} entries, ${Math.round(bytes / 1024)} KiB, sha256=${sha256.slice(0, 12)}`);
-
-function* walk(dir) {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const fullPath = path.join(dir, entry.name);
-    if (entry.isDirectory()) {
-      yield* walk(fullPath);
-    } else if (entry.isFile()) {
-      yield fullPath;
-    }
-  }
-}
 
 function headingTitle(body) {
   return /^#\s+(.+)$/m.exec(body)?.[1]?.trim() ?? "";
@@ -114,8 +104,4 @@ function normalizeSnippet(value) {
 function clip(value, max) {
   if (value.length <= max) return value;
   return `${value.slice(0, max - 3).trimEnd()}...`;
-}
-
-function toKey(value) {
-  return value.split(path.sep).join("/");
 }

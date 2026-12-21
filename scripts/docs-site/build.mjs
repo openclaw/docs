@@ -20,7 +20,7 @@ import { siteJs } from "./site-js.mjs";
 import { webVitalsAssetName, webVitalsRuntime } from "./web-vitals-runtime.mjs";
 import { peleAssetName, peleEntry, peleRuntime } from "./pele-runtime.mjs";
 import { chromeStringsForLocale } from "./chrome-strings.mjs";
-import { createMarkdownRenderer, renderMdxish, copyControlContent } from "./mdx-ish.mjs";
+import { createMarkdownRenderer, renderMdxish, copyControlContent, escapeHtml, escapeAttr } from "./mdx-ish.mjs";
 import { createRenderCache } from "./render-cache.mjs";
 import { editSourceUrlForPage, frontmatterSourcePath, readSourceMetadata } from "./edit-source.mjs";
 import { elementsFixture } from "./elements-fixture.mjs";
@@ -988,9 +988,9 @@ function walkPublicFiles(dir) {
   });
 }
 
-function copyDir(source, dest, options = {}) {
+function copyDir(source, dest) {
   if (!fs.existsSync(source)) return;
-  fs.cpSync(source, dest, { recursive: true, filter: options.filter });
+  fs.cpSync(source, dest, { recursive: true });
 }
 
 function firstPage(tab) {
@@ -1111,16 +1111,8 @@ function decodeHtmlEntities(value) {
   });
 }
 
-function escapeHtml(value) {
-  return String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
-}
-
-function escapeAttr(value) {
-  return escapeHtml(value).replaceAll("'", "&#39;");
-}
-
 function escapeXml(value) {
-  return String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;").replaceAll("'", "&apos;");
+  return escapeHtml(value).replaceAll("'", "&apos;");
 }
 
 function jsonScript(value) {
