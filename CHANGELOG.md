@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Development: use the tiny AWS Crabbox class and automatic root disk sizing for routine checks.
+
 - Refresh Markdown rendering, Lucide icons, Playwright, and build tools. Keep existing Arabic section links stable across dependency updates.
 
 - Harden Markdown rendering with markdown-it 15.1.0 and refresh Highlight.js and Lucide. Thanks @dependabot!
