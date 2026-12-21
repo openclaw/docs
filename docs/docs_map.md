@@ -14692,6 +14692,28 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Other QOL Improvements
   - H2: Other Bug Fixes
 
+## releases/2026.12.17.md
+
+- Route: /releases/2026.12.17
+- Headings:
+  - H1: OpenClaw v2026.12.17
+  - H2: Highlights
+  - H3: Ask a question without interrupting the main chat
+  - H3: Keep completed work when a model hits its limit
+  - H3: Keep unrelated notes when forgetting a session
+  - H2: Installation and Onboarding
+  - H2: Web UI
+  - H2: Updates and Maintenance
+  - H2: Messaging
+  - H2: Memory
+  - H2: Skills
+  - H2: Native Apps
+  - H2: Models and Providers
+  - H2: Automations and Scheduling
+  - H2: Plugins and Integrations
+  - H2: Security and Privacy
+  - H2: Other Bug Fixes
+
 ## releases/2026.12.2.md
 
 - Route: /releases/2026.12.2
