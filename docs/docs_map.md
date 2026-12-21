@@ -2357,6 +2357,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Stdio transport
   - H2: SSE / HTTP transport
   - H2: OAuth workflow
+  - H3: Control UI callback relay
   - H2: Streamable HTTP transport
 
 ## cli/memory.md
