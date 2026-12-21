@@ -16943,6 +16943,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Web chat UI
   - H2: Provider profiles
 
+## tools/tinyfish.md
+
+- Route: /tools/tinyfish
+- Headings:
+  - H2: Search without a key
+  - H2: Use an API key
+  - H2: Search options
+
 ## tools/tokenjuice.md
 
 - Route: /tools/tokenjuice

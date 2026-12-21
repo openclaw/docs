@@ -2855,7 +2855,8 @@
                       "tools/parallel-search",
                       "tools/perplexity-search",
                       "tools/searxng-search",
-                      "tools/tavily"
+                      "tools/tavily",
+                      "tools/tinyfish"
                     ]
                   }
                 ]
@@ -4908,7 +4909,8 @@
                       "zh-CN/tools/parallel-search",
                       "zh-CN/tools/perplexity-search",
                       "zh-CN/tools/searxng-search",
-                      "zh-CN/tools/tavily"
+                      "zh-CN/tools/tavily",
+                      "zh-CN/tools/tinyfish"
                     ]
                   }
                 ]
@@ -6927,7 +6929,8 @@
                       "zh-TW/tools/parallel-search",
                       "zh-TW/tools/perplexity-search",
                       "zh-TW/tools/searxng-search",
-                      "zh-TW/tools/tavily"
+                      "zh-TW/tools/tavily",
+                      "zh-TW/tools/tinyfish"
                     ]
                   }
                 ]
@@ -8946,7 +8949,8 @@
                       "ja-JP/tools/parallel-search",
                       "ja-JP/tools/perplexity-search",
                       "ja-JP/tools/searxng-search",
-                      "ja-JP/tools/tavily"
+                      "ja-JP/tools/tavily",
+                      "ja-JP/tools/tinyfish"
                     ]
                   }
                 ]
@@ -10965,7 +10969,8 @@
                       "es/tools/parallel-search",
                       "es/tools/perplexity-search",
                       "es/tools/searxng-search",
-                      "es/tools/tavily"
+                      "es/tools/tavily",
+                      "es/tools/tinyfish"
                     ]
                   }
                 ]
@@ -12984,7 +12989,8 @@
                       "pt-BR/tools/parallel-search",
                       "pt-BR/tools/perplexity-search",
                       "pt-BR/tools/searxng-search",
-                      "pt-BR/tools/tavily"
+                      "pt-BR/tools/tavily",
+                      "pt-BR/tools/tinyfish"
                     ]
                   }
                 ]
@@ -15003,7 +15009,8 @@
                       "ko/tools/parallel-search",
                       "ko/tools/perplexity-search",
                       "ko/tools/searxng-search",
-                      "ko/tools/tavily"
+                      "ko/tools/tavily",
+                      "ko/tools/tinyfish"
                     ]
                   }
                 ]
@@ -17022,7 +17029,8 @@
                       "de/tools/parallel-search",
                       "de/tools/perplexity-search",
                       "de/tools/searxng-search",
-                      "de/tools/tavily"
+                      "de/tools/tavily",
+                      "de/tools/tinyfish"
                     ]
                   }
                 ]
@@ -19041,7 +19049,8 @@
                       "fr/tools/parallel-search",
                       "fr/tools/perplexity-search",
                       "fr/tools/searxng-search",
-                      "fr/tools/tavily"
+                      "fr/tools/tavily",
+                      "fr/tools/tinyfish"
                     ]
                   }
                 ]
@@ -21060,7 +21069,8 @@
                       "hi/tools/parallel-search",
                       "hi/tools/perplexity-search",
                       "hi/tools/searxng-search",
-                      "hi/tools/tavily"
+                      "hi/tools/tavily",
+                      "hi/tools/tinyfish"
                     ]
                   }
                 ]
@@ -23079,7 +23089,8 @@
                       "ar/tools/parallel-search",
                       "ar/tools/perplexity-search",
                       "ar/tools/searxng-search",
-                      "ar/tools/tavily"
+                      "ar/tools/tavily",
+                      "ar/tools/tinyfish"
                     ]
                   }
                 ]
@@ -25098,7 +25109,8 @@
                       "it/tools/parallel-search",
                       "it/tools/perplexity-search",
                       "it/tools/searxng-search",
-                      "it/tools/tavily"
+                      "it/tools/tavily",
+                      "it/tools/tinyfish"
                     ]
                   }
                 ]
@@ -27117,7 +27129,8 @@
                       "vi/tools/parallel-search",
                       "vi/tools/perplexity-search",
                       "vi/tools/searxng-search",
-                      "vi/tools/tavily"
+                      "vi/tools/tavily",
+                      "vi/tools/tinyfish"
                     ]
                   }
                 ]
@@ -29136,7 +29149,8 @@
                       "nl/tools/parallel-search",
                       "nl/tools/perplexity-search",
                       "nl/tools/searxng-search",
-                      "nl/tools/tavily"
+                      "nl/tools/tavily",
+                      "nl/tools/tinyfish"
                     ]
                   }
                 ]
@@ -31155,7 +31169,8 @@
                       "fa/tools/parallel-search",
                       "fa/tools/perplexity-search",
                       "fa/tools/searxng-search",
-                      "fa/tools/tavily"
+                      "fa/tools/tavily",
+                      "fa/tools/tinyfish"
                     ]
                   }
                 ]
@@ -33174,7 +33189,8 @@
                       "tr/tools/parallel-search",
                       "tr/tools/perplexity-search",
                       "tr/tools/searxng-search",
-                      "tr/tools/tavily"
+                      "tr/tools/tavily",
+                      "tr/tools/tinyfish"
                     ]
                   }
                 ]
@@ -35193,7 +35209,8 @@
                       "uk/tools/parallel-search",
                       "uk/tools/perplexity-search",
                       "uk/tools/searxng-search",
-                      "uk/tools/tavily"
+                      "uk/tools/tavily",
+                      "uk/tools/tinyfish"
                     ]
                   }
                 ]
@@ -37212,7 +37229,8 @@
                       "id/tools/parallel-search",
                       "id/tools/perplexity-search",
                       "id/tools/searxng-search",
-                      "id/tools/tavily"
+                      "id/tools/tavily",
+                      "id/tools/tinyfish"
                     ]
                   }
                 ]
@@ -39231,7 +39249,8 @@
                       "pl/tools/parallel-search",
                       "pl/tools/perplexity-search",
                       "pl/tools/searxng-search",
-                      "pl/tools/tavily"
+                      "pl/tools/tavily",
+                      "pl/tools/tinyfish"
                     ]
                   }
                 ]
@@ -41250,7 +41269,8 @@
                       "th/tools/parallel-search",
                       "th/tools/perplexity-search",
                       "th/tools/searxng-search",
-                      "th/tools/tavily"
+                      "th/tools/tavily",
+                      "th/tools/tinyfish"
                     ]
                   }
                 ]
@@ -43269,7 +43289,8 @@
                       "ru/tools/parallel-search",
                       "ru/tools/perplexity-search",
                       "ru/tools/searxng-search",
-                      "ru/tools/tavily"
+                      "ru/tools/tavily",
+                      "ru/tools/tinyfish"
                     ]
                   }
                 ]
@@ -45288,7 +45309,8 @@
                       "sv/tools/parallel-search",
                       "sv/tools/perplexity-search",
                       "sv/tools/searxng-search",
-                      "sv/tools/tavily"
+                      "sv/tools/tavily",
+                      "sv/tools/tinyfish"
                     ]
                   }
                 ]
