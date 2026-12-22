@@ -342,7 +342,7 @@ clawhub scan download @scope/demo --version 2.0.0 --kind plugin --output report.
 #### GitHub Actions
 
 ClawHub ships an official reusable workflow at
-[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/ab65ad9520e04a90db19d4157da581e5892fa0a6/.github/workflows/skill-publish.yml)
+[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/45a9eb596cbd7947646952c5cdfbcc5265ade054/.github/workflows/skill-publish.yml)
 for skill repos and catalog repos.
 
 Typical catalog setup:
@@ -803,6 +803,17 @@ clawhub package migration-status @openclaw/example-plugin
 clawhub publisher create opik --display-name "Opik"
 ```
 
+### `publisher stats <handle>`
+
+Show one page of **recorded downloads** for a personal publisher you own or an organization you belong to. Run `clawhub login` for the target registry first.
+
+```bash
+clawhub publisher stats example-studio --kind template --from 2025-05-01 --to 2025-05-07
+clawhub publisher stats example-studio --kind plugin --artifact @example-studio/notebook --json
+```
+
+Use `--limit` (1–10; default 5) and `--cursor` to continue. Dates are inclusive UTC calendar days, defaulting to the last seven complete days (maximum 30). The next-page hint prints the resolved `--from`, `--to`, and `--cursor`; omitting the dates on a continuation uses the same window. Missing download data is not a zero. Plugin source counts are labeled downloads, not completed installs. See [Publisher stats](/clawhub/http-api#publisher-stats) for the response and coverage rules.
+
 ### `package publish <source>`
 
 - Publishes a code plugin, bundle plugin, or built Template artifact via `POST /api/v1/packages`.
@@ -938,7 +949,7 @@ Notes:
 #### GitHub Actions
 
 ClawHub also ships an official reusable workflow at
-[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/ab65ad9520e04a90db19d4157da581e5892fa0a6/.github/workflows/package-publish.yml)
+[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/45a9eb596cbd7947646952c5cdfbcc5265ade054/.github/workflows/package-publish.yml)
 for plugin repos.
 
 Typical caller setup:
