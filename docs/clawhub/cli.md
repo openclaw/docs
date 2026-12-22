@@ -142,6 +142,20 @@ clawhub explore --owner @openclaw --limit 10
 clawhub explore --owner @openclaw --limit 10 --cursor '<nextCursor>' --json
 ```
 
+### `category-positions <kind> <category>`
+
+Shows positions in the default public browse order for one category. Choose `skill`, `plugin`, or `template` and a category slug for that kind:
+
+```sh
+clawhub category-positions skill automation
+clawhub category-positions plugin developer-tools --json
+clawhub category-positions template engineering
+```
+
+The command makes an anonymous `GET /api/v1/packages/-/category-positions` request, even when you are logged in. It prints the observation time, coverage, and each reported position beside its public reference. These are browse positions, not download ranks. Partial coverage can leave gaps or return no positions at all: an omitted listing has no reported position, and the number of returned items is not a category total.
+
+`--json` prints the response unchanged: `kind`, `category`, `asOf` (Unix milliseconds), `complete`, and `items` containing `ref` and `position`.
+
 ### `inspect @owner/slug`
 
 - Fetches skill metadata and version files without installing.
@@ -342,7 +356,7 @@ clawhub scan download @scope/demo --version 2.0.0 --kind plugin --output report.
 #### GitHub Actions
 
 ClawHub ships an official reusable workflow at
-[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/e84f2a9b3e8461f79b2922648861ea97a3b28889/.github/workflows/skill-publish.yml)
+[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/e9847b75847828a197b2e08a229ff35150a484ba/.github/workflows/skill-publish.yml)
 for skill repos and catalog repos.
 
 Typical catalog setup:
@@ -949,7 +963,7 @@ Notes:
 #### GitHub Actions
 
 ClawHub also ships an official reusable workflow at
-[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/e84f2a9b3e8461f79b2922648861ea97a3b28889/.github/workflows/package-publish.yml)
+[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/e9847b75847828a197b2e08a229ff35150a484ba/.github/workflows/package-publish.yml)
 for plugin repos.
 
 Typical caller setup:
