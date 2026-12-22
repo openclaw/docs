@@ -3183,10 +3183,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/worker
 - Headings:
   - H1: openclaw worker
-  - H2: Connection errors
-  - H2: What a worker can access
-  - H2: Cleanup warnings
-  - H2: Related
 
 ## concepts/active-memory.md
 
