@@ -31,6 +31,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import collections
 import json
 import os
@@ -396,7 +397,7 @@ Examples:
     )
     parser.add_argument("--workspace", default=os.environ.get("GITHUB_WORKSPACE", "."), type=Path)
     parser.add_argument("--openclaw-sync-dir", default=".openclaw-sync", type=Path)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

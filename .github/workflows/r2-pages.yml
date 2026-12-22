@@ -92,25 +92,24 @@ jobs:
           AFTER_SHA: ${{ github.sha }}
           BEFORE_SHA: ${{ github.event.before || '' }}
           EVENT_NAME: ${{ github.event_name }}
-          REQUESTED_SCOPE: ${{ inputs.artifact_scope || 'auto' }}
+          REQUESTED_SCOPE: ${{ github.event_name == 'push' && 'auto' || inputs.artifact_scope }}
           REQUESTED_LOCALE: ${{ inputs.locale || '' }}
           REQUESTED_PAGE_PATH: ${{ inputs.page_path || '' }}
         run: |
           set -euo pipefail
 
           scope="${REQUESTED_SCOPE}"
-          if [ -z "${scope}" ]; then scope="auto"; fi
           case "${scope}" in
             auto|full|shell|locale|page) ;;
             *) echo "Invalid artifact scope: ${scope}" >&2; exit 1 ;;
           esac
           if [ "${scope}" = "locale" ] || [ "${scope}" = "page" ]; then
-            if [ -z "${REQUESTED_LOCALE}" ]; then
+            if [[ ! "${REQUESTED_LOCALE}" =~ [^[:space:]] ]]; then
               echo "locale is required for ${scope} artifact scope" >&2
               exit 1
             fi
           fi
-          if [ "${scope}" = "page" ] && [ -z "${REQUESTED_PAGE_PATH}" ]; then
+          if [[ "${scope}" = "page" && ! "${REQUESTED_PAGE_PATH}" =~ [^[:space:]] ]]; then
             echo "page_path is required for page artifact scope" >&2
             exit 1
           fi

@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Check the community invitation in Chromium and WebKit.");
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import http from "node:http";

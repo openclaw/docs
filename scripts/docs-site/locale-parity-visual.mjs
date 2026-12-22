@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Check translated layouts in the browser.");
 // Twenty locale/theme/viewport audits. Use an existing full build, per-locale
 // bounded previews, or DOCS_LOCALE_VISUAL_ORIGIN for live deployment proof.
 import fs from 'node:fs';

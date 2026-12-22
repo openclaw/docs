@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Generate search data for the built site.");
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";

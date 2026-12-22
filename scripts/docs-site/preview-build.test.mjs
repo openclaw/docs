@@ -53,6 +53,7 @@ test("requested pages outside navigation fit inside the 30-page preview, includi
   const sidebar = html.match(/<aside class="sidebar">([\s\S]*?)<\/aside>/)[1];
   assert.doesNotMatch(sidebar, /sidebar-support|>Support<\/a>/, 'no duplicate sidebar support button');
   assert.equal([...sidebar.slice(sidebar.indexOf('<nav class="docs-sections"')).matchAll(/class="nav-link/g)].length, 35);
+  assert.match(sidebar, /href="\/start\/onboarding"/);
   assert.match(sidebar, /href="\/guide\/page-0"/);
   assert.match(sidebar, /href="https:\/\/docs\.openclaw\.ai\/guide\/page-34" data-preview-live/);
   assert.doesNotMatch(html, /aria-label="Local preview"/);
@@ -171,4 +172,23 @@ test("preview output cannot erase tracked files or escape through symlinked ance
   execFileSync("git", ["-C", f.root, "add", ".cache/tracked/keep.txt"]);
   assert.throws(() => resolvePreviewPaths(f.root, args(path.join(f.root, ".cache/tracked"))), /tracked files/);
   assert.equal(fs.readFileSync(path.join(f.root, ".cache/tracked/keep.txt"), "utf8"), "Tracked file");
+});
+
+test("blank preview options do not widen the build or select the homepage", (t) => {
+  const f = previewFixture(t);
+  for (const flag of ["--page", "--source-root", "--output-dir"]) {
+    for (const args of [[flag], [flag, ""], [flag, "   "], [flag + "="]]) {
+      const result = f.build(args);
+      assert.notEqual(result.status, 0);
+      assert.ok(result.stderr.includes(flag), result.stderr);
+    }
+  }
+  for (const name of ["DOCS_SITE_PREVIEW_LOCALE", "DOCS_SITE_PREVIEW_MAX_PAGES", "DOCS_SITE_PREVIEW_PAGES_PER_GROUP"]) {
+    for (const value of ["", " "]) {
+      const result = f.build([], { [name]: value });
+      assert.notEqual(result.status, 0);
+      assert.ok(result.stderr.includes(name), result.stderr);
+    }
+  }
+  assert.equal(fs.existsSync(f.site), false);
 });

@@ -25,6 +25,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -111,7 +112,7 @@ Examples:
     parser.add_argument("--workflow", default=".github/workflows/translate-all.yml", type=Path)
     parser.add_argument("--max-batch-size", default=3, type=int)
     parser.add_argument("--max-active-workers", default=12, type=int)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

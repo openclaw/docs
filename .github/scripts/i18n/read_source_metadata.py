@@ -27,6 +27,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 from dataclasses import dataclass
@@ -79,7 +80,7 @@ Examples:
 """,
     )
     parser.add_argument("--source-json", default=".openclaw-sync/source.json", type=Path)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

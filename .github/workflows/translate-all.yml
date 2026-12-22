@@ -201,7 +201,10 @@ jobs:
           RESUME_ARTIFACT_IDS: ${{ steps.resume.outputs.resume_artifact_ids }}
         run: |
           set -euo pipefail
-          args=(--mode full --title "Translate Full" --resume-publish-ref "${RESUME_PUBLISH_REF}")
+          args=(--mode full --title "Translate Full")
+          if [ -n "${RESUME_PUBLISH_REF}" ]; then
+            args+=(--resume-publish-ref "${RESUME_PUBLISH_REF}")
+          fi
           if [ -n "${RESUME_RUN_ID}" ]; then
             args+=(--resume-artifacts-root "${RUNNER_TEMP}/resume-artifacts")
           fi
@@ -228,7 +231,7 @@ jobs:
       - name: Build full locale plan
         id: plan
         env:
-          TARGET_LOCALE: ${{ inputs.target_locale || 'all' }}
+          TARGET_LOCALE: ${{ github.event_name == 'schedule' && 'all' || inputs.target_locale }}
           SOURCE_SHA: ${{ steps.prepare.outputs.source_sha }}
           RESUME_RUN_ID: ${{ inputs.resume_run_id || '' }}
         run: |

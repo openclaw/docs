@@ -25,6 +25,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import re
 import shutil
@@ -112,7 +113,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--previous-artifact-ids", default="")
     parser.add_argument("--current-root", required=True, type=Path)
     parser.add_argument("--output-root", required=True, type=Path)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

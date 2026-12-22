@@ -37,6 +37,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import html
 import json
 import os
@@ -262,7 +263,7 @@ Examples:
     parser.add_argument("--workflow", default="r2-pages.yml")
     parser.add_argument("--ref", default="main")
     parser.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""))
-    parser.add_argument("--artifact-scope", default="full")
+    parser.add_argument("--artifact-scope", choices=["auto", "full", "shell", "locale", "page"], default="full")
     parser.add_argument("--locale", default="")
     parser.add_argument("--page-path", default="")
     parser.add_argument("--force-upload", default=True, action=argparse.BooleanOptionalAction)
@@ -272,13 +273,17 @@ Examples:
     parser.add_argument("--dispatch-attempts", default=3, type=int)
     parser.add_argument("--timeout-seconds", default=3600, type=int)
     parser.add_argument("--poll-seconds", default=10, type=int)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:
     args = parse_args()
-    if not args.repo:
+    if not args.repo.strip():
         raise SystemExit("missing repository: pass --repo or set GITHUB_REPOSITORY")
+    if args.artifact_scope in {"locale", "page"} and not args.locale:
+        raise SystemExit("--locale is required for locale and page scopes")
+    if args.artifact_scope == "page" and not args.page_path:
+        raise SystemExit("--page-path is required for page scope")
     if args.timeout_seconds < 1:
         raise SystemExit("timeout-seconds must be >= 1")
     if args.poll_seconds < 1:

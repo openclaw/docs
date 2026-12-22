@@ -304,6 +304,10 @@ async function main() {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {
+  if (process.argv.includes("--help")) {
+    console.log("Usage: repair_mdx_syntax.mjs --workspace DIR --locale CODE --manifest FILE [--module-root DIR]");
+    process.exit(0);
+  }
   main().catch((error) => {
     process.stderr.write(`${error.stack || error.message || error}\n`);
     process.exitCode = 1;

@@ -28,6 +28,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 import urllib.error
@@ -171,7 +172,7 @@ Examples:
     parser.add_argument("--timeout-seconds", default=30, type=int)
     parser.add_argument("--status-code", type=int, help="Test-only HTTP status to classify instead of calling the provider.")
     parser.add_argument("--response-file", type=Path, help="Test-only provider response body for --status-code.")
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

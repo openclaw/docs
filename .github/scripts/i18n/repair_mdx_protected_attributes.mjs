@@ -190,7 +190,10 @@ export function parseRepairArgs(argv) {
   for (let index = 0; index < argv.length; index += 2) {
     const key = argv[index];
     const value = argv[index + 1];
-    if (!key?.startsWith("--") || value === undefined) throw new Error("invalid arguments");
+    if (!["--workspace", "--locale", "--manifest", "--module-root"].includes(key) || Object.hasOwn(values, key.slice(2))) {
+      throw new Error(`unknown or duplicate option: ${key}`);
+    }
+    if (!value?.trim() || value.startsWith("--")) throw new Error(`${key} requires a value`);
     values[key.slice(2)] = value;
   }
   if (!values.workspace || !values.locale || !values.manifest) throw new Error("workspace, locale, and manifest are required");
@@ -247,6 +250,10 @@ async function main() {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {
+  if (process.argv.includes("--help")) {
+    console.log("Usage: repair_mdx_protected_attributes.mjs --workspace DIR --locale CODE --manifest FILE [--module-root DIR]");
+    process.exit(0);
+  }
   main().catch((error) => {
     process.stderr.write(`${error.stack || error.message || error}\n`);
     process.exitCode = 1;

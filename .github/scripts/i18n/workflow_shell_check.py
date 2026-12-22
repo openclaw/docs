@@ -24,6 +24,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import re
 import shutil
 import subprocess
@@ -115,7 +116,7 @@ Examples:
     parser.add_argument("--workflows-dir", default=".github/workflows", type=Path)
     parser.add_argument("--out-dir", default=".openclaw-sync/workflow-shell-check", type=Path)
     parser.add_argument("--check-bash", action="store_true")
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

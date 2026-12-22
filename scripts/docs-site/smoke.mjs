@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Check the built documentation.");
 import { docsNotFoundHtml } from "../../workers/not-found.ts";
 import fs from "node:fs";
 import path from "node:path";

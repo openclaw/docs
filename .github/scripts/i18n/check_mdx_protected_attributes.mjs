@@ -272,7 +272,7 @@ function parseArgs(argv) {
     const flag = argv[index];
     const value = argv[index + 1];
     if (!flags.includes(flag) || Object.hasOwn(args, flag)) throw new Error(`unknown or duplicate option: ${flag}`);
-    if (!value || value.startsWith("-")) throw new Error(`${flag} requires a value`);
+    if (!value?.trim() || value.startsWith("-")) throw new Error(`${flag} requires a value`);
     args[flag] = value;
   }
   for (const flag of flags) {
@@ -393,6 +393,10 @@ async function main() {
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === path.resolve(fileURLToPath(import.meta.url))) {
+  if (process.argv.includes("--help")) {
+    console.log("Usage: check_mdx_protected_attributes.mjs [--workspace DIR --locale CODE --manifest FILE --json-out FILE]");
+    process.exit(0);
+  }
   main().catch((error) => {
     process.stderr.write(`${error.stack || error.message || error}\n`);
     process.exitCode = 1;

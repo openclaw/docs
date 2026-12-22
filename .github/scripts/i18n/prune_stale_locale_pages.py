@@ -24,6 +24,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import os
 from pathlib import Path, PureWindowsPath
 
@@ -114,7 +115,7 @@ Examples:
     parser.add_argument("--docs-root", default="docs", type=Path)
     parser.add_argument("--locale", default=os.environ.get("LOCALE", ""))
     parser.add_argument("--source-path", action="append", help="Only prune this absent English source's counterpart; repeat for multiple paths.")
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

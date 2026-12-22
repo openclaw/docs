@@ -50,6 +50,10 @@ CI uses Node 26. Install the locked dependencies with `npm ci` and the browsers 
 
 To preview a page, run `npm run docs:build:preview -- --page start/getting-started` and then `make docs-serve`. You can repeat `--page`. The preview builds up to 30 English pages and links to the live site for unbuilt pages.
 
+Append `-- --help` to a docs script to see its usage without building, writing files or uploading. Use `--page /` for the homepage. Omit unused selectors. Blank page names, locale targets, paths and upload scopes are errors. A named source checkout must exist. For a preview from another checkout, pass absolute `--source-root` and `--output-dir` paths together.
+
+For R2, omit `R2_UPLOAD_SCOPE` only for an unfiltered upload. Set it to `locale` with `R2_UPLOAD_LOCALE`, or to `page` with both `R2_UPLOAD_LOCALE` and `R2_UPLOAD_PAGE_PATH`. The workflow leaves the locale and page fields empty when the selected scope does not use them.
+
 Translation checks exclude leading YAML frontmatter from MDX parsing while
 preserving body validation and the original offsets needed for markup repairs.
 For `.md` pages, braces in prose remain literal Markdown text. Component tags,

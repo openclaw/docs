@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Normalize the Pagefind output.");
 import fs from "node:fs";
 import path from "node:path";
 import { pagefindAssetDir, pagefindVersion } from "./pagefind-assets.mjs";

@@ -24,6 +24,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 from pathlib import Path
@@ -97,7 +98,7 @@ Examples:
     parser.add_argument("--docs-root", default="docs", type=Path)
     parser.add_argument("--target-docs-per-shard", default=DEFAULT_TARGET_DOCS_PER_SHARD, type=int)
     parser.add_argument("--max-shards", default=DEFAULT_MAX_SHARDS, type=int)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

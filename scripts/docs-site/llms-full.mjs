@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage, setting } from "./cli.mjs";
+checkUsage("Build the English LLM corpus and its upload manifest.");
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -9,9 +11,7 @@ import { walkDocs } from "./document-files.mjs";
 import { ignoredDocFiles, localeLabels } from "./config.mjs";
 
 const root = process.cwd();
-const sourceRoot = process.env.DOCS_SOURCE_REPO_DIR
-  ? path.resolve(root, process.env.DOCS_SOURCE_REPO_DIR)
-  : root;
+const sourceRoot = path.resolve(root, setting("DOCS_SOURCE_REPO_DIR", "."));
 const docsDir = path.join(sourceRoot, "docs");
 const outputDir = path.join(root, "dist", "docs-llms-full");
 const manifestPath = path.join(root, "dist", "docs-llms-full-manifest.json");

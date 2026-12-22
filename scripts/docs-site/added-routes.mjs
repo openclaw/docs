@@ -3,6 +3,7 @@
 import fs from "node:fs";
 import { fileURLToPath } from "node:url";
 import { ignoredDocDirs, ignoredDocFiles } from "./config.mjs";
+import { checkUsage } from "./cli.mjs";
 
 export function routesFromAddedDocsPaths(paths) {
   const routes = new Set();
@@ -20,6 +21,7 @@ export function routesFromAddedDocsPaths(paths) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  checkUsage("Read added docs paths from stdin and print sampled live routes.");
   const value = process.env.MAX_ROUTES ?? "100";
   const cap = Number(value);
   if (!/^\d+$/.test(value) || !Number.isSafeInteger(cap)) {
