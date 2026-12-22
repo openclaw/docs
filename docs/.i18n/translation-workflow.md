@@ -4,8 +4,6 @@ Internal note for the docs publish pipeline. This file is under `docs/.i18n`, wh
 
 ## Goals
 
-Omit unused CLI options instead of passing empty strings. For full planning, use `--target-locale all` to select every locale or pass one locale code. Scheduled runs select all locales. An explicitly blank locale never selects the full set.
-
 - English docs deploy quickly after every source docs sync.
 - Locale translation does not run for every hot `main` commit.
 - Translation work is debounced so a burst of docs commits becomes one translation wave.
