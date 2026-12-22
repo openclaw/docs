@@ -10917,6 +10917,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Surface
   - H2: Related docs
 
+## plugins/reference/stencil.md
+
+- Route: /plugins/reference/stencil
+- Headings:
+  - H2: Distribution
+  - H2: Surface
+  - H2: Related docs
+
 ## plugins/reference/stepfun.md
 
 - Route: /plugins/reference/stepfun
@@ -13329,6 +13337,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Model discovery (implicit provider)
   - H2: Explicit configuration (manual models)
   - H2: Advanced configuration
+  - H2: Related
+
+## providers/stencil.md
+
+- Route: /providers/stencil
+- Headings:
+  - H2: Set up
+  - H2: Models
+  - H2: Thinking levels
+  - H2: Models limited to the omp CLI
+  - H2: Usage
   - H2: Related
 
 ## providers/stepfun.md
