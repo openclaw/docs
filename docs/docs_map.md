@@ -15999,6 +15999,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Upgrades from the retired tab copilot
   - H2: Status and removal
   - H2: Advanced manual pairing
+  - H2: Relay authentication migration
   - H2: External CDP clients
   - H2: Permissions
   - H2: Native bootstrap security
