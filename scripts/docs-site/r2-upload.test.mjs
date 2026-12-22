@@ -481,6 +481,16 @@ globalThis.fetch = async (input, init) => {
 
 test("blank selectors never default to a full upload or a different manifest", (t) => {
   const f = uploadFixture(t);
+  for (const selector of ["R2_UPLOAD_LOCALE", "R2_UPLOAD_PAGE_PATH"]) {
+    for (const value of ["", "  ", "de"]) {
+      const result = dryUpload(f.root, f.local, f.old, { [selector]: value });
+      assert.notEqual(result.status, 0, selector + " without an explicit scope");
+      assert.match(result.stderr, /R2_UPLOAD_SCOPE/);
+      assert.doesNotMatch(result.stdout, /upload plan/);
+    }
+  }
+  const full = dryUpload(f.root, f.local, f.old, { R2_UPLOAD_SCOPE: "all", R2_UPLOAD_LOCALE: "", R2_UPLOAD_PAGE_PATH: "" });
+  assert.equal(full.status, 0, full.stderr);
   const explicit = dryUpload(f.root, f.local, f.old, {
     OPENCLAW_R2_S3_ENDPOINT: "https://fixture.invalid", CLOUDFLARE_ACCOUNT_ID: "",
   });

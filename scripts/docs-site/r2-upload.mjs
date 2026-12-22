@@ -28,7 +28,8 @@ const putAll = process.env.R2_UPLOAD_PUT_ALL === "1";
 const dryRun = process.env.R2_UPLOAD_DRY_RUN === "1";
 const remoteManifestPath = setting("R2_UPLOAD_REMOTE_MANIFEST_PATH", "");
 const uploadScope = setting("R2_UPLOAD_SCOPE", "all");
-if (process.env.R2_UPLOAD_SCOPE === undefined && (process.env.R2_UPLOAD_LOCALE || process.env.R2_UPLOAD_PAGE_PATH)) {
+if (process.env.R2_UPLOAD_SCOPE === undefined &&
+    (process.env.R2_UPLOAD_LOCALE !== undefined || process.env.R2_UPLOAD_PAGE_PATH !== undefined)) {
   throw new Error("Set R2_UPLOAD_SCOPE when selecting an upload locale or page");
 }
 if (!["all", "shell", "locale", "page"].includes(uploadScope)) {
