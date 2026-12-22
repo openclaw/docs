@@ -12305,6 +12305,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Twilio call recording
   - H3: Twilio voicemail detection tuning
   - H2: Session scope
+  - H3: Shared session for inbound realtime consults
 
 ## plugins/voice-call/realtime-and-streaming.md
 
