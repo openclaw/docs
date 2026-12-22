@@ -17567,6 +17567,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: What you see
   - H2: Agents and sessions
   - H2: Sending and delivery
+  - H2: Sending while the agent works
   - H2: Pickers and overlays
   - H2: Questions
   - H2: Keyboard shortcuts
