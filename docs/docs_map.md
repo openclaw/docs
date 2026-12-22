@@ -3224,8 +3224,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/active-memory
 - Headings:
-  - H2: Where each section moved
-  - H2: Related pages
+  - H2: Find your page
+  - H2: Related
 
 ## concepts/active-memory/advanced-options.md
 
@@ -3239,6 +3239,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/active-memory/configuration
 - Headings:
   - H2: Configuration
+  - H3: Main keys
+  - H3: Tuning keys
 
 ## concepts/active-memory/enabling.md
 
@@ -3303,10 +3305,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Route an account to an agent
   - H2: Match a specific conversation
   - H2: Match fields and precedence
-  - H2: Common mistakes
-  - H3: Omitting accountId to mean every account
-  - H3: Binding to an unknown agent
-  - H3: Treating bindings as access control
   - H2: Related
 
 ## concepts/agent-loop.md
@@ -3339,6 +3337,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Codex surfaces
   - H2: Runtime ownership
   - H2: Runtime selection
+  - H3: OpenAI models
+  - H3: Claude CLI
   - H2: GitHub Copilot agent runtime
   - H2: Muse Code agent runtime
   - H2: Compatibility contract
@@ -3357,7 +3357,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Git backup (recommended, private)
   - H2: Do not commit secrets
   - H2: Moving the workspace to a new machine
-  - H2: Advanced notes
   - H2: Related
 
 ## concepts/agent.md
@@ -3368,7 +3367,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Bootstrap files (injected)
   - H2: Built-in tools
   - H2: Skills
-  - H2: Runtime boundaries
   - H2: Sessions
   - H2: Steering while streaming
   - H2: Model refs
@@ -3391,14 +3389,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Overview
   - H2: Components and flows
-  - H3: Gateway (daemon)
-  - H3: Clients (mac app / CLI / web admin)
-  - H3: Nodes (macOS / iOS / Android / headless)
-  - H3: WebChat
   - H2: Connection lifecycle (single client)
   - H2: Wire protocol (summary)
   - H2: Pairing and local trust
-  - H2: Protocol typing and codegen
   - H2: Remote access
   - H2: Operations snapshot
   - H3: Timed work and shutdown
@@ -3446,7 +3439,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Configuration reference
   - H3: Plugin and engine IDs
   - H2: Relationship to compaction and memory
-  - H2: Tips
   - H2: Related
 
 ## concepts/context.md
@@ -3454,12 +3446,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/context
 - Headings:
   - H2: Quick start (inspect context)
+  - H3: In the Control UI
   - H2: Example output
   - H3: /context
   - H3: /context list
   - H3: /context detail
   - H3: /context map
-  - H2: What counts toward the context window
   - H2: How OpenClaw builds the system prompt
   - H2: Injected workspace files (Project Context)
   - H2: Skills: injected vs loaded on-demand
@@ -3467,7 +3459,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Commands, directives, and "inline shortcuts"
   - H2: Sessions, compaction, and pruning (what persists)
   - H3: Runtime context and provider roles
-  - H2: What /context actually reports
   - H2: Related
 
 ## concepts/decision-models.md
@@ -3483,14 +3474,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Interpret scores and probabilities
   - H2: Limits and unavailable results
   - H2: Provide models from a plugin
-  - H2: Contract ownership
-  - H2: Native provider live verification
+  - H2: Related
 
 ## concepts/delegate-architecture.md
 
 - Route: /concepts/delegate-architecture
 - Headings:
-  - H2: What is a delegate
   - H2: Why delegates
   - H2: Capability tiers
   - H3: Tier 1: Read-Only + Draft
@@ -3509,7 +3498,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: 3. Bind the delegate to channels
   - H3: 4. Add credentials to the delegate agent
   - H2: Example: organizational assistant
-  - H2: Scaling pattern
   - H2: Related
 
 ## concepts/experimental-features.md
@@ -3624,25 +3612,22 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: slack-desktop-smoke
   - H2: Evidence manifest
   - H2: GitHub automation
-  - H3: Telegram proof is a separate QA entrypoint
-  - H3: Selected proof inside a ClawSweeper review
+  - H3: Ask for proof in a review
+  - H3: Telegram
   - H2: Machines and secrets
   - H2: Run outcomes
   - H2: Adding a scenario
-  - H2: Open questions
+  - H2: Related
 
 ## concepts/markdown-formatting.md
 
 - Route: /concepts/markdown-formatting
 - Headings:
-  - H2: Pipeline
-  - H2: IR example
   - H2: Table handling
-  - H2: Chunking rules
-  - H2: Link policy
   - H2: Spoilers
   - H2: Collapsible details
   - H2: Adding or updating a channel formatter
+  - H3: IR example
   - H2: Common gotchas
   - H2: Related
 
@@ -3650,18 +3635,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/memory-architecture
 - Headings:
-  - H2: Design principles
   - H2: The tier model
   - H2: Provenance: every memory knows where it came from
   - H2: Trust boundaries and limits
-  - H2: The write path
   - H2: Recall: two lanes
   - H3: Lane 1: always on, zero model calls
   - H3: Lane 2: escalation
   - H2: Project-scoped memory
   - H2: The user model
   - H2: Standing intents: prospective memory
-  - H2: The security model
   - H2: Configuration map
   - H2: Related
 
@@ -3670,7 +3652,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/memory-builtin
 - Headings:
   - H2: What it provides
-  - H2: When to use
   - H2: Getting started
   - H2: Supported embedding providers
   - H2: How indexing works
@@ -3690,7 +3671,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Configuration
   - H2: Migrating existing memory
-  - H2: How it works
   - H2: Honcho vs builtin memory
   - H2: CLI commands
   - H2: Further reading
@@ -3701,10 +3681,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/memory-provenance
 - Headings:
   - H2: Preview and forget a session
-  - H2: What lineage is recorded
-  - H2: Admission: keeping sources out of memory
-  - H3: The admission boundary
-  - H2: Deletion: purging what a session produced
+  - H2: Which memories can be traced
+  - H2: Keep sources out of memory
+  - H2: What forgetting removes
   - H3: Purged sessions stay purged
   - H2: What deletion does not cover
   - H2: Purging a person or a source end to end
@@ -3718,13 +3697,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Quick start
   - H2: Supported providers
+  - H3: When the provider is missing or fails
   - H2: How search works
-  - H2: Rule-based trigger recall
+  - H2: Automatic recall by trigger phrase
   - H2: Improving search quality
   - H3: Recency decay
   - H3: MMR (diversity)
   - H2: Multimodal memory
   - H2: Session memory search
+  - H2: PostgreSQL
   - H2: Troubleshooting
   - H2: Related
 
@@ -3757,10 +3738,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Inbound dedupe
   - H2: Inbound debouncing
   - H2: Sessions and devices
-  - H2: Prompt bodies and history context
-  - H2: Tool result metadata
+  - H2: Group history the agent sees
+  - H3: Text fields for channel plugins
   - H2: Queueing and followups
-  - H2: Channel run ownership
   - H2: Streaming, chunking, and batching
   - H2: Reasoning visibility and tokens
   - H2: Prefixes, threading, and replies
@@ -3772,11 +3752,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/model-failover
 - Headings:
-  - H2: Runtime flow
   - H2: Automatic cyber-policy escalation
   - H2: Selection source policy
   - H2: Auth storage (keys + OAuth)
-  - H2: Profile IDs
   - H2: Rotation order
   - H3: Session stickiness (cache-friendly)
   - H3: OpenAI Codex subscription plus API-key backup
@@ -3789,18 +3767,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Which errors advance fallback
   - H3: Safety refusal failover
   - H3: Misalignment precautions
-  - H3: Cooldown skip vs check behavior
   - H2: Session overrides and live model switching
   - H3: History after a switch
   - H2: User-visible fallback notices
   - H2: Observability and failure summaries
-  - H2: Related config
+  - H2: Related
 
 ## concepts/model-providers.md
 
 - Route: /concepts/model-providers
 - Headings:
-  - H2: Where each section moved
+  - H2: Find a provider or topic
   - H2: CLI examples
   - H2: Related
 
@@ -3809,8 +3786,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/model-providers/control-ui-and-keys
 - Headings:
   - H2: Configure providers in the Control UI
-  - H2: Plugin-owned provider behavior
+  - H3: Defaults
   - H2: API key rotation
+  - H2: Related
 
 ## concepts/model-providers/custom-providers.md
 
@@ -3830,6 +3808,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: vLLM
   - H3: SGLang
   - H3: Local proxies (LM Studio, vLLM, LiteLLM, etc.)
+  - H3: Model fields and defaults
+  - H3: Requests to custom endpoints
+  - H4: Reasoning on custom endpoints
+  - H4: Timeouts
+  - H4: Private network access
+  - H2: Related
 
 ## concepts/model-providers/official-provider-plugins.md
 
@@ -3847,6 +3831,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Vercel AI Gateway
   - H3: Other bundled provider plugins
   - H4: Quirks worth knowing
+  - H2: Related
 
 ## concepts/model-providers/quick-rules.md
 
@@ -3885,16 +3870,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Paths
   - H3: Single-agent mode (default)
   - H2: Agent helper
-  - H3: Agent provenance
   - H2: Team preset
   - H2: Quick start
-  - H2: Multiple agents, multiple personas
+  - H2: Access between agents
   - H2: Per-agent Memory Wiki vaults
   - H2: Cross-agent memory search
   - H2: One WhatsApp number, multiple people (DM split)
   - H2: Routing rules
+  - H3: Upgrading an older multi-agent config
   - H2: Multiple accounts / phone numbers
-  - H2: Concepts
   - H2: Platform examples
   - H2: Common patterns
   - H2: Per-agent sandbox and tool configuration
@@ -3909,7 +3893,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: The three ownership layers
   - H2: Assigning an owner
   - H2: Per-person model accounts
-  - H3: Account concepts
   - H3: Adding an account
   - H3: Choosing an account for a chat
   - H3: CLI and Custodian
@@ -3924,20 +3907,20 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Invite someone new from a mention
   - H2: Mentions tab
   - H2: Agent-spawned sessions
-  - H2: Identity-scoped convenience state
+  - H2: Profiles on single-user Gateways
   - H2: Drafts
   - H2: Turn attribution
-  - H3: Restarted command output without requester custody
   - H2: Related
 
 ## concepts/oauth.md
 
 - Route: /concepts/oauth
 - Headings:
-  - H2: The token sink (why it exists)
+  - H2: Why you can get signed out
   - H2: Storage (where tokens live)
+  - H3: Upgrading older credential files
   - H2: Anthropic Claude CLI reuse
-  - H2: OAuth exchange (how login works)
+  - H2: Signing in
   - H3: Restarting sign-in in Models
   - H3: Anthropic setup-token
   - H3: OpenAI Codex (ChatGPT OAuth)
@@ -3952,7 +3935,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/parallel-specialist-lanes
 - Headings:
-  - H2: First principles
+  - H2: What slows agents down
   - H2: Recommended rollout
   - H3: Phase 1: lane contracts + background heavy work
   - H3: Phase 2: priority and concurrency controls
@@ -3965,7 +3948,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/personal-agent-benchmark-pack
 - Headings:
   - H2: Scenarios
-  - H2: Privacy Model
+  - H2: Run the pack
   - H2: Extending the pack
   - H2: Related
 
@@ -3976,19 +3959,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Ask the agent about presence
   - H2: Presence fields (what shows up)
   - H2: Who can see presence
-  - H2: Producers (where presence comes from)
-  - H3: 1) Gateway self entry
-  - H3: 2) WebSocket connect
-  - H4: Why ephemeral control-plane connections do not show up
-  - H3: 3) system-event beacons
-  - H3: 4) Node connects (role: node)
-  - H2: Connection rows and beacon deduplication
+  - H2: What gets a row
   - H2: Online and recent activity
-  - H2: TTL and bounded size
-  - H2: Remote/tunnel caveat (loopback IPs)
-  - H2: Consumers
-  - H3: Control UI Devices page
-  - H3: macOS Instances tab
   - H2: Debugging tips
   - H2: Related
 
@@ -3999,14 +3971,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Quick start
   - H2: What users see
   - H2: Choose a mode
+  - H2: Settings
   - H2: Configure labels
-  - H2: Control progress lines
+  - H2: The tool log
   - H3: Detail mode
-  - H3: Command/exec text
   - H3: Commentary lane
   - H3: Status headline
   - H3: Line limits
-  - H3: Show the tool log
+  - H3: Progress from your own tools
   - H2: Channel behavior
   - H2: Finalization
   - H2: Troubleshooting
@@ -4016,8 +3988,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/qa-e2e-automation
 - Headings:
-  - H2: Where each section moved
-  - H2: Related docs
+  - H2: Find a topic
+  - H2: Related
 
 ## concepts/qa-e2e-automation/channel-qa-reference.md
 
@@ -4068,10 +4040,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/qa-e2e-automation/qa-reporting
 - Headings:
   - H2: Reporting
-  - H3: Scheduled instances and retained observations
+  - H3: Find scenarios
+  - H3: Runtime parity results
+  - H3: Repeated and retried scenarios
   - H3: Explicit proof requirements
   - H3: Scorecard gap report
-  - H3: Evidence previews
+  - H3: Confidence and replay reports
   - H3: Character and style evaluation
 
 ## concepts/qa-e2e-automation/scenario-coverage.md
@@ -4079,6 +4053,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/qa-e2e-automation/scenario-coverage
 - Headings:
   - H2: Scenario coverage
+  - H2: Run in a disposable Linux VM
 
 ## concepts/qa-e2e-automation/slack-qa.md
 
@@ -4087,6 +4062,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Slack QA
   - H3: Agent E2E recipes
   - H3: Direct credential setup
+  - H3: Scenarios
   - H3: Setting up the Slack workspace
 
 ## concepts/qa-e2e-automation/whatsapp-and-credentials.md
@@ -4095,37 +4071,44 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: WhatsApp QA
   - H2: Convex credential pool
+  - H3: Failures and cleanup
+  - H3: Payload shapes
 
 ## concepts/queue-steering.md
 
 - Route: /concepts/queue-steering
 - Headings:
-  - H2: Runtime boundary
-  - H2: Tool launch boundaries
   - H2: Modes
-  - H2: Burst example
+  - H2: Runtime boundary
+  - H3: When a run cannot be steered
+  - H3: Runtime differences
+  - H3: In the Control UI
   - H2: Scope
+  - H3: Another person's turn
+  - H3: Steering from another channel or device
+  - H3: Automations and subagents
+  - H3: What steering never does
+  - H2: Message status for clients
   - H2: Canceling a pending steer
   - H2: Debounce
+  - H2: Troubleshoot steering
   - H2: Related
 
 ## concepts/queue.md
 
 - Route: /concepts/queue
 - Headings:
-  - H2: Why
-  - H2: How it works
-  - H2: Defaults
   - H2: Queue modes
+  - H2: Configure
   - H2: Queue options
-  - H2: Steer and streaming
-  - H2: Answering a pending question
-  - H2: Precedence
-  - H2: One-message followup
   - H2: Per-session overrides
-  - H2: Queued-turn cancellation
+  - H3: Precedence
+  - H2: One-message followup
+  - H2: Answering a pending question
+  - H2: Steer and streaming
+  - H2: Cancel queued messages
   - H2: Input durability
-  - H2: Lanes and scope
+  - H2: Concurrency limits
   - H2: Background work
   - H2: Troubleshooting
   - H2: Related
@@ -4143,17 +4126,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/retry
 - Headings:
-  - H2: Goals
-  - H2: Defaults
-  - H2: Behavior
-  - H3: Shared request retries
-  - H3: Model providers
-  - H3: Managed Git operations
+  - H2: Channel sends
   - H3: Discord
   - H3: Telegram
-  - H2: Configuration
-  - H2: Notes
   - H3: Durable outbound delivery
+  - H2: Model requests
+  - H3: What happens to finished work
+  - H2: Managed Git operations
+  - H2: Configuration
   - H2: Related
 
 ## concepts/session-attachment.md
@@ -4162,41 +4142,34 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: One Gateway, many clients
   - H2: Session URLs and short links
-  - H3: Gateway version requirement
   - H2: Choose how to continue
   - H3: Continue in the terminal
   - H3: Attach a coding harness
   - H2: Pair once per Gateway origin
-  - H2: Failure taxonomy
-  - H2: Related pages
+  - H2: Troubleshoot connections
+  - H2: Related
 
 ## concepts/session-controller.md
 
 - Route: /concepts/session-controller
 - Headings:
-  - H2: Implementation owners
-  - H2: Identity and ownership
-  - H2: Statechart
-  - H2: Inputs and custody
-  - H2: Queue policy
+  - H2: Queue modes and the next turn
   - H2: Stop semantics
-  - H2: Lifecycle mutations
-  - H2: Liveness and restart
-  - H2: Invariants and verification
+  - H2: Reset, delete, and compact
+  - H2: Blocked sessions
+  - H2: Related
 
 ## concepts/session-pruning.md
 
 - Route: /concepts/session-pruning
 - Headings:
-  - H2: Why it matters
+  - H2: Enable or disable
   - H2: How it works
   - H3: Direct Anthropic API-key requests
   - H3: Client-side pruning
   - H2: Image history
   - H2: Smart defaults
-  - H2: Enable or disable
   - H2: Pruning vs compaction
-  - H2: Further reading
   - H2: Related
 
 ## concepts/session-search.md
@@ -4204,20 +4177,20 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/session-search
 - Headings:
   - H1: Session search
-  - H2: Visibility and output
+  - H2: Agent search
+  - H2: Visibility
   - H2: Control UI search
-  - H2: Index lifecycle
-  - H2: Session search vs. memory search
+  - H2: Languages and databases
   - H2: Related
 
 ## concepts/session-state.md
 
 - Route: /concepts/session-state
 - Headings:
-  - H2: The signal log
-  - H2: Watchers
-  - H2: Notices: one, not many
+  - H2: Who gets notices
+  - H2: What is recorded
   - H2: Reconciling
+  - H2: Adopted sessions
   - H2: Storage and limits
   - H2: Related
 
@@ -4226,9 +4199,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/session-tool
 - Headings:
   - H2: Available tools
+  - H3: Acting for a person
   - H2: Creating an independent session
   - H3: Let one agent start sessions as you
   - H2: Listing and reading sessions
+  - H3: Read a transcript
   - H3: Reading recorded shell commands
   - H3: Reading file operations
   - H3: Finding activity across sparse pages
@@ -4236,8 +4211,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Sessions versus conversations
   - H2: Sending cross-session messages
   - H3: Communication preferences
+  - H3: Send a message
+  - H3: Read the result
+  - H3: Authority
+  - H3: Post in a channel and continue there
   - H2: Status and orchestration helpers
-  - H2: Session state changes
   - H2: Spawning sub-agents
   - H2: Visibility
   - H2: Related
@@ -4247,11 +4225,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /concepts/session
 - Headings:
   - H2: How messages are routed
-  - H2: Creators and assigned owners
-  - H2: Automatic session names
   - H2: DM isolation
-  - H2: Retired channel docking
   - H2: Group and room routing
+  - H2: Creators and assigned owners
   - H2: Incognito sessions
   - H2: Remember across conversations
   - H2: Session lifecycle
@@ -4293,41 +4269,44 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Choose encryption deliberately
   - H2: Share a location across installations
   - H2: Diagnose a location
+  - H2: Related
 
 ## concepts/streaming.md
 
 - Route: /concepts/streaming
 - Headings:
-  - H2: Control UI startup status
-  - H2: Block streaming (channel messages)
-  - H3: Text phases and final replies
-  - H3: Media delivery with block streaming
-  - H2: Chunking algorithm (low/high bounds)
-  - H2: Coalescing (merge streamed blocks)
-  - H2: Human-like pacing between blocks
-  - H2: "Stream chunks or everything"
+  - H2: Choose a setup
   - H2: Preview streaming modes
   - H3: Channel mapping
-  - H3: Legacy key migration
-  - H2: Runtime behavior
+  - H2: Channel behavior
   - H3: Telegram
   - H3: Discord
   - H3: Slack
   - H3: Mattermost
   - H3: Matrix
-  - H2: Tool-progress preview updates
+  - H2: Tool progress
   - H2: Progress draft rendering
   - H3: Commentary progress lane
+  - H2: Block streaming (channel messages)
+  - H3: How text is split
+  - H3: Merge small blocks
+  - H3: Pause between blocks
+  - H3: Media
+  - H2: Text phases and final replies
+  - H2: Control UI status
+  - H2: Legacy key migration
   - H2: Related
 
 ## concepts/system-prompt.md
 
 - Route: /concepts/system-prompt
 - Headings:
-  - H2: Structure
-  - H2: Prompt modes
-  - H2: Prompt snapshots
+  - H2: What the prompt contains
+  - H2: Settings that change the prompt
   - H2: Workspace bootstrap injection
+  - H3: Size limits
+  - H3: On the Codex harness
+  - H2: Subagent prompts
   - H2: Time handling
   - H2: Skills
   - H2: Documentation
@@ -4345,18 +4324,15 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /concepts/typebox
 - Headings:
-  - H2: Mental model (30 seconds)
-  - H2: Where the schemas live
-  - H2: Current pipeline
-  - H2: How the schemas are used at runtime
+  - H2: Frames
   - H2: Example frames
   - H2: Minimal client (Node.js)
-  - H2: Worked example: add a method end-to-end
-  - H2: Swift codegen behavior
   - H2: Versioning and compatibility
-  - H2: Schema patterns and conventions
-  - H2: Live schema JSON
-  - H2: When you change schemas
+  - H2: Schema conventions
+  - H2: JSON Schema
+  - H2: Where the schemas live
+  - H2: Add a method
+  - H2: Generate the models
   - H2: Related
 
 ## concepts/typing-indicators.md
@@ -4366,7 +4342,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Defaults
   - H2: Modes
   - H2: Configuration
-  - H2: Notes
+  - H2: Typing while subagents work
   - H2: Related
 
 ## concepts/usage-tracking.md
@@ -6965,7 +6941,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/ansible
 - Headings:
   - H2: Prerequisites
-  - H2: What you get
   - H2: Quick start
   - H2: What gets installed
   - H2: Post-install setup
@@ -6981,7 +6956,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /install/azure
 - Headings:
-  - H2: What you will do
   - H2: What you need
   - H2: Configure deployment
   - H2: Deploy Azure resources
@@ -7000,7 +6974,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Per-database snapshots
   - H3: Cold transcript backups
   - H2: Schedule backups
+  - H3: Check that backups run
   - H2: Copy backups offsite
+  - H3: Namespaces
   - H2: Versioned backups to a Git repository
   - H2: Continuous replication with Litestream
   - H2: Pull replication with sqlite3rsync
@@ -7074,7 +7050,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Updating
   - H2: Stop and resume the sandbox
   - H2: Troubleshooting
-  - H3: Gateway not running after sandbox restart
   - H3: Preview URL expired
   - H3: Sandbox auto-stopped
   - H3: Gateway port not reachable
@@ -7086,12 +7061,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/development-channels
 - Headings:
   - H2: Switching channels
+  - H3: Updating from a fork or another remote
   - H2: One-off version or tag targeting
   - H2: Dry run
   - H2: Plugins and channels
   - H2: Checking current status
-  - H2: Tagging best practices
-  - H2: macOS app availability
   - H2: Related
 
 ## install/digitalocean.md
@@ -7131,20 +7105,20 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Headless bootstrap
   - H3: Manual flow
   - H3: Upgrading container images
-  - H3: Windows-drive bind mounts
   - H3: Read-only container root
   - H3: Source-built images with selected plugins
   - H3: Observability
   - H3: Health checks
   - H2: Detailed topics
   - H2: Related
-  - H2: Build from an offline installed runtime
 
 ## install/docker/compose-operations.md
 
 - Route: /install/docker/compose-operations
 - Headings:
-  - H2: ClawDock migration
+  - H2: Compose commands
+  - H3: ClawDock migration
+  - H2: Common tasks and fixes
   - H2: CLI invocations against the Gateway
   - H2: Stop grace period
   - H2: Image contents and security scanning
@@ -7194,7 +7168,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/fly
 - Headings:
   - H2: What you need
-  - H2: Beginner quick path
+  - H2: Set up
   - H2: Troubleshooting
   - H3: "App is not listening on expected address"
   - H3: Health checks failing / connection refused
@@ -7206,11 +7180,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Updating
   - H3: Updating the machine command
   - H2: Private deployment (hardened)
-  - H3: When to use private deployment
   - H3: Setup
   - H3: Accessing a private deployment
   - H3: Webhooks with private deployment
-  - H3: Security tradeoffs
   - H2: Notes
   - H2: Cost
   - H2: Next steps
@@ -7280,24 +7252,24 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /install/installer
 - Headings:
-  - H2: Private Node recovery
-  - H3: Diagnostics on an unsupported Node
-  - H2: Source build toolchain
   - H2: Quick commands
   - H2: install.sh
   - H3: Flow (install.sh)
   - H3: Bun runtime
   - H3: Existing nvm installations
-  - H3: Source checkout detection
+  - H3: Git installs
   - H3: Examples (install.sh)
   - H2: install-cli.sh
   - H3: Flow (install-cli.sh)
+  - H3: FreeBSD
   - H3: Examples (install-cli.sh)
   - H2: install.ps1
   - H3: Flow (install.ps1)
   - H3: Examples (install.ps1)
   - H2: CI and automation
   - H2: Troubleshooting
+  - H2: Private Node recovery
+  - H3: Diagnostics on an unsupported Node
   - H2: Related
 
 ## install/jetson.md
@@ -7313,14 +7285,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /install/kubernetes
 - Headings:
-  - H2: Why not Helm
   - H2: What you need
   - H2: Quick start
   - H2: Local testing with Kind
-  - H2: Step by step
-  - H3: 1) Deploy
-  - H3: 2) Access the gateway
   - H2: What gets deployed
+  - H3: Health checks
   - H2: Customization
   - H3: Agent instructions
   - H3: Gateway config
@@ -7332,8 +7301,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Expose beyond port-forward
   - H2: Re-deploy
   - H2: Teardown
-  - H2: Architecture notes
-  - H2: File structure
   - H2: Related
 
 ## install/macos-vm.md
@@ -7344,7 +7311,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: macOS VM options
   - H3: Local VM on your Apple Silicon Mac (Lume)
   - H3: Hosted Mac providers (cloud)
-  - H2: Quick path (Lume, experienced users)
   - H2: What you need (Lume)
   - H2: 1) Install Lume
   - H2: 2) Create the macOS VM
@@ -7536,7 +7502,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Build the default JIT executable
   - H2: Choose a compilation mode
   - H3: Original TypeScript and compiler options
-  - H3: WebAssembly in AOT builds
   - H2: Matched JIT support build
   - H3: Build each target on its matching host
   - H2: Select embedded plugins
@@ -7545,10 +7510,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Update the complete artifact
   - H3: Desktop app artifacts
   - H3: Managed Gateway service
-  - H3: Artifact replacement
   - H2: Runtime contents and limits
   - H2: Qualify an artifact before packaging
-  - H3: Sandboxed Doctor on macOS
 
 ## install/uninstall.md
 
@@ -7601,10 +7564,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/updating/automatic-updates
 - Headings:
   - H2: Headless node updates
+  - H3: When a node update does not apply
   - H2: Auto-updater
   - H3: Choose an automatic-update schedule
   - H3: Update campaigns
   - H3: Owed plugin steps
+  - H3: Updates from the Control UI
+  - H3: Updates from the macOS app
+  - H2: Related
 
 ## install/updating/legacy-linux-profiles.md
 
@@ -7628,7 +7595,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Alternative: manual npm, pnpm, or bun
   - H3: Installed versions that need the manual procedure
   - H3: Package lifecycle and operator state
-  - H3: Stuck on 2026.9.3
   - H3: Advanced npm install topics
 
 ## install/upstash.md
@@ -15940,9 +15906,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Which page do I want?
   - H2: ACP agents documentation pages
   - H2: ACP versus sub-agents
-  - H2: How ACP runs Claude Code
-  - H2: acpx harness, plugin setup, and permissions
-  - H2: Where each section moved
   - H2: Related
 
 ## tools/acp-agents/bindings.md
@@ -15950,13 +15913,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/acp-agents/bindings
 - Headings:
   - H2: Bound sessions
-  - H3: Mental model
   - H3: Current-conversation binds
   - H2: Persistent channel bindings
   - H3: Binding model
   - H3: Runtime defaults per agent
   - H3: Example
   - H3: Behavior
+  - H2: Related
 
 ## tools/acp-agents/controls.md
 
@@ -15966,6 +15929,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Session owner and harness
   - H2: ACP controls
   - H3: Runtime options mapping
+  - H2: Related
 
 ## tools/acp-agents/delivery.md
 
@@ -15973,6 +15937,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Delivery model
   - H2: Sandbox compatibility
+  - H2: Related
 
 ## tools/acp-agents/quickstart.md
 
@@ -15980,12 +15945,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Does this work out of the box?
   - H2: Supported harness targets
+  - H2: Related
 
 ## tools/acp-agents/runbook.md
 
 - Route: /tools/acp-agents/runbook
 - Headings:
   - H2: Operator runbook
+  - H2: Related
 
 ## tools/acp-agents/sessions.md
 
@@ -15994,6 +15961,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Start ACP sessions
   - H3: `sessions_spawn` parameters
   - H2: Spawn bind and thread modes
+  - H2: Related
 
 ## tools/acp-agents/troubleshooting.md
 
@@ -16001,6 +15969,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Troubleshooting
   - H2: Oversized harness messages
+  - H2: Related
 
 ## tools/agent-send.md
 
@@ -16009,15 +15978,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Quick start
   - H2: Flags
   - H2: Behavior
-  - H2: Examples
   - H2: Related
 
 ## tools/apply-patch.md
 
 - Route: /tools/apply-patch
 - Headings:
-  - H2: Parameters
   - H2: Notes
+  - H3: Settings
   - H2: Example
   - H2: Related
 
@@ -16026,11 +15994,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/ask-user
 - Headings:
   - H2: Answer a question
+  - H3: Who can answer
   - H2: Required manual steps
-  - H2: Platform behavior
   - H2: Async questions
   - H2: Timeout and no answer
   - H2: Tool schema
+  - H3: Desktop steps
+  - H3: Gateway clients
   - H2: Model guidance
   - H2: Related
 
@@ -16040,6 +16010,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Enable
   - H2: Inputs and results
+  - H2: Related
 
 ## tools/brave-search.md
 
@@ -16073,13 +16044,17 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/browser
 - Headings:
   - H2: What you get
-  - H2: Where each section moved
   - H2: Related
 
 ## tools/browser/agent-tools.md
 
 - Route: /tools/browser/agent-tools
-- Headings: none
+- Headings:
+  - H2: Actions
+  - H2: Choose where the browser runs
+  - H2: Examples
+  - H2: Browser dashboards
+  - H2: Related
 
 ## tools/browser/chromium-browsers.md
 
@@ -16096,6 +16071,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Configuration
   - H3: Tab cleanup ownership
   - H3: Screenshot vision (text-only model support)
+  - H3: Ports and reachability
+  - H3: SSRF policy
+  - H3: Profile behavior
+  - H2: Related
 
 ## tools/browser/existing-session.md
 
@@ -16104,6 +16083,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Profiles (multi-browser)
   - H2: Existing session via Chrome DevTools MCP
   - H3: Custom Chrome MCP launch
+  - H3: Existing-session feature limitations
+  - H2: Related
 
 ## tools/browser/lightweight.md
 
@@ -16111,11 +16092,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H1: Lightweight browsers
   - H2: Kitesurf (experimental)
-  - H3: Compare engines
-  - H2: Browser plugin architecture
   - H2: Licensing and distribution
-  - H2: Alternatives reviewed
-  - H3: Obscura audit boundary
   - H2: Choose where the engine runs
   - H2: Docker with OpenClaw on the host
   - H2: Docker Compose with OpenClaw in a container
@@ -16123,11 +16100,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Configure an opt-in profile
   - H2: Session and capability limits
   - H2: Page classification and judge
-  - H2: Lightpanda 1.0.2 compatibility
   - H2: Verification and benchmarks
-  - H3: Chromium headless shell baseline
-  - H3: Native engine comparison
-  - H3: An externally managed engine
+  - H2: Related
 
 ## tools/browser/profiles.md
 
@@ -16138,12 +16112,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Passkeys in headless browsers
   - H3: Sandboxed agents and the host browser
   - H2: Browser panel in the Control UI
+  - H3: Chrome settings and passwords
   - H2: Browser handoff
   - H3: When your agent asks you to sign in
-  - H3: When to use it
   - H3: Taking and releasing control
   - H3: What happens while you have control
-  - H3: Chrome settings and passwords
+  - H2: Related
 
 ## tools/browser/remote.md
 
@@ -16157,6 +16131,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Browserbase
   - H3: Browser Use
   - H3: Notte
+  - H2: Related
 
 ## tools/browser/setup.md
 
@@ -16166,6 +16141,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Plugin control
   - H2: Agent guidance
   - H2: Missing browser command or tool
+  - H2: Related
 
 ## tools/browser/troubleshooting.md
 
@@ -16181,7 +16157,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Failed to start Chrome CDP on port 18800
   - H3: Other Linux launch failures
   - H3: Verify the browser works
-  - H3: Config reference
   - H2: WSL2 Gateway with Windows Chrome
   - H3: Layer 1: Chrome serves CDP on Windows
   - H3: Layer 2: WSL2 reaches the Windows endpoint
@@ -16196,11 +16171,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/btw
 - Headings:
   - H2: What it does
-  - H2: What it does not do
-  - H2: Delivery model
   - H2: Surface behavior
   - H2: Selection popup (Control UI)
-  - H2: When to use it
   - H2: Related
 
 ## tools/chrome-extension.md
@@ -16224,6 +16196,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Permissions
   - H2: Native bootstrap security
   - H2: Troubleshooting
+  - H2: Related
 
 ## tools/code-execution.md
 
@@ -16238,11 +16211,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/code-mode
 - Headings:
-  - H2: What it does
-  - H2: Creating sessions from Code Mode
-  - H2: Why use it
-  - H2: Technical tour
-  - H2: Where each section moved
+  - H2: When to use it
+  - H2: Pages
+  - H2: Things to know
+  - H2: OpenClaw Code Mode and Codex Code Mode
   - H2: Related
 
 ## tools/code-mode/configuration.md
@@ -16256,6 +16228,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Models shipped by more than one provider
   - H3: Choosing when to enable
   - H2: Activation
+  - H2: Related
 
 ## tools/code-mode/executors.md
 
@@ -16272,25 +16245,24 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/code-mode/guest-api
 - Headings:
   - H2: Guest runtime API
+  - H3: Call tools
+  - H3: Search the catalog
+  - H3: Use paired nodes
   - H2: File edits and multiline commands
   - H2: Reading skill companions
   - H2: Session store
   - H2: Reading paginated file data
+  - H2: Related
 
 ## tools/code-mode/internals.md
 
 - Route: /tools/code-mode/internals
 - Headings:
-  - H2: Runtime status
-  - H2: Scope
   - H2: Terms
   - H2: Nested tool execution
   - H2: Run and snapshot lifecycle
-  - H3: Session-store persistence
-  - H2: QuickJS-WASI runtime
-  - H2: Node runtime
-  - H2: TypeScript
   - H2: Security boundary
+  - H2: Related
 
 ## tools/code-mode/output.md
 
@@ -16301,6 +16273,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Input-dependent outputs
   - H2: Output API
   - H3: Data limits
+  - H2: Related
 
 ## tools/code-mode/quickstart.md
 
@@ -16313,6 +16286,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Recover from tool errors
   - H2: Verify the active surface
   - H2: Use Swarm for agent fan-out
+  - H2: Related
 
 ## tools/code-mode/tool-surface.md
 
@@ -16326,6 +16300,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Tool catalog
   - H2: Tool Search interaction
   - H2: Tool names and collisions
+  - H2: Related
 
 ## tools/code-mode/troubleshooting.md
 
@@ -16334,16 +16309,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Error codes
   - H2: Telemetry
   - H2: Debugging
+  - H2: Related
 
 ## tools/custodian-skills.md
 
 - Route: /tools/custodian-skills
 - Headings:
   - H2: Workflow contract
-  - H2: First wave
-  - H2: Roadmap catalog
-  - H3: Tier 2: common operations
-  - H3: Tier 3: advanced operations
+  - H2: Included skills
   - H2: Add an operator skill
   - H2: Related
 
@@ -16351,7 +16324,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/deep-research
 - Headings:
-  - H2: What Deep Research does
   - H2: How to use it
   - H2: What you get
   - H2: Choose an engine
@@ -16359,7 +16331,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Portable evidence and budgets
   - H2: Google managed research
   - H2: Recovery and cancellation
-  - H2: Qualification
+  - H2: Related
 
 ## tools/diffs.md
 
@@ -16390,7 +16362,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Setup
   - H2: Config
   - H2: Tool parameters
-  - H2: Notes
   - H2: Related
 
 ## tools/elevated.md
@@ -16426,7 +16397,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Where it applies
   - H3: Trust model
   - H3: macOS split
-  - H3: macOS IPC flow
   - H2: Inspecting the effective policy
   - H2: Settings and storage
   - H2: Policy knobs
@@ -16526,7 +16496,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Get an API key
   - H2: Config
   - H3: Request headers
-  - H2: How it works
   - H2: Supported parameters
   - H2: Model selection
   - H2: Base URL overrides
@@ -16537,12 +16506,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/goal
 - Headings:
   - H2: Quick start
-  - H2: What goals are for
   - H2: Command reference
   - H2: Statuses
   - H2: Token budgets
   - H2: Model tools
-  - H2: Goal context on every turn
   - H2: Automatic continuation
   - H2: Control UI
   - H3: Gateway requests and retries
@@ -16558,7 +16525,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Onboarding and configure
   - H2: Sign in or get an API key
   - H2: Config
-  - H2: How it works
   - H2: Supported parameters
   - H2: Base URL overrides
   - H2: Related
@@ -16590,8 +16556,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Built-in tool categories
   - H2: Plugin-provided tools
   - H2: Configure access and approvals
+  - H3: Send files with message
+  - H3: Save channel messages to a file
+  - H3: Inspect images
   - H2: Large tool results
-  - H2: Extend capabilities
   - H2: Troubleshoot missing tools
   - H2: Related
 
@@ -16622,8 +16590,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/lobster
 - Headings:
-  - H2: Why
-  - H2: How it works
   - H2: Enable
   - H2: Pattern: small CLI + JSON pipes + approvals
   - H2: JSON-only LLM steps (llm-task)
@@ -16638,7 +16604,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Approvals
   - H2: Safety
   - H2: Troubleshooting
-  - H2: Learn more
   - H2: Case study: community workflows
   - H2: Related
 
@@ -16663,8 +16628,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Interactive apps and plugin extensions
   - H2: Approvals
   - H2: Troubleshooting
-  - H3: A tool returns an error
-  - H3: JSON Schema validation
   - H3: The server appears in Settings but exposes no tools
   - H3: A stdio server does not start
   - H3: An HTTP server needs authorization
@@ -16717,17 +16680,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Quick start
   - H2: Supported providers
-  - H3: Capability matrix
   - H2: Tool parameters
   - H2: Async behavior
-  - H3: Task lifecycle
   - H2: Configuration
   - H3: Model selection
   - H3: Provider selection order
   - H2: Provider notes
-  - H2: Choosing the right path
-  - H2: Provider capability modes
-  - H2: Live tests
   - H2: Related
 
 ## tools/ollama-search.md
@@ -16750,9 +16708,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Config
   - H2: Base URL override
   - H2: Tool parameters
-  - H2: Notes
-  - H2: Related
   - H2: Decisions
+  - H2: Related
 
 ## tools/pdf.md
 
@@ -16787,14 +16744,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Install plugin
   - H2: Getting a Perplexity API key
-  - H2: OpenRouter compatibility
   - H2: Config examples
   - H3: Native Perplexity Search API
   - H3: OpenRouter / Sonar compatibility
   - H2: Where to set the key
   - H2: Tool parameters
-  - H3: Domain filter rules
-  - H2: Notes
   - H2: Related
 
 ## tools/plugin.md
@@ -16820,7 +16774,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/progress-card
 - Headings:
-  - H2: Adoption
   - H2: Update a card
   - H2: After an answer with unfinished steps
   - H2: Pause without marking work complete
@@ -16828,7 +16781,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Limits
   - H2: Clear a card
   - H2: Where the card appears
-  - H3: Embedded composer placements
   - H2: Refresh current work status
   - H2: Gateway requests
   - H2: Pin the card to the dashboard
@@ -17009,7 +16961,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Current session
   - H2: One message as a new turn
   - H2: Steer vs queue
-  - H2: Sub-agents
   - H2: ACP sessions
   - H2: Related
 
@@ -17019,7 +16970,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Delegate a task
   - H2: How sub-agents run
-  - H2: Where each section moved
+  - H3: Watch progress
+  - H2: Pages
+  - H2: Section links
   - H2: Related
 
 ## tools/subagents/announce.md
@@ -17104,7 +17057,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Tool: `sessions_yield`
   - H3: Waiting for an external message
   - H3: Pending children from earlier turns
-  - H3: Prompt context
   - H2: Tool: subagents
 
 ## tools/swarm.md
@@ -17163,10 +17115,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Verbose directives (/verbose or /v)
   - H2: Plugin trace directives (/trace)
   - H2: Reasoning visibility (/reasoning)
-  - H2: Related
   - H2: Heartbeats
   - H2: Web chat UI
   - H2: Provider profiles
+  - H2: Related
 
 ## tools/tinyfish.md
 
@@ -17183,7 +17135,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Enable the plugin
   - H2: What tokenjuice changes
   - H2: Verify it is working
-  - H2: Measure the complete task
   - H2: Disable the plugin
   - H2: Related
 
@@ -17206,8 +17157,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Execution policy
   - H2: Config
   - H2: Upgrading
-  - H2: Session activity
-  - H2: E2E validation
   - H2: Related
 
 ## tools/trajectory.md
@@ -17215,14 +17164,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/trajectory
 - Headings:
   - H2: Quick start
-  - H2: Bulk archives
   - H2: Access
-  - H2: What gets recorded
   - H2: Bundle files
+  - H2: What gets recorded
+  - H2: Privacy and limits
   - H2: Capture storage
   - H2: Disable capture
   - H2: Tune flush timeout
-  - H2: Privacy and limits
+  - H2: Bulk archives
   - H2: Troubleshooting
   - H2: Related
 
@@ -17230,8 +17179,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/tts
 - Headings:
-  - H2: Where each section moved
-  - H2: Component anchors
+  - H2: Section links
   - H2: Service links
   - H2: Related
 
@@ -17270,7 +17218,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/tts/output
 - Headings:
   - H2: Output formats
+  - H3: Conversion with ffmpeg
   - H2: Auto-TTS behavior
+  - H3: Long replies
 
 ## tools/tts/personas.md
 
@@ -17307,8 +17257,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Actions
   - H2: Model selection
   - H2: Provider notes
-  - H2: Provider capability modes
-  - H2: Live tests
   - H2: Related
 
 ## tools/web-fetch.md
@@ -17443,31 +17391,34 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Follow-ups while the agent is working
   - H2: Delivery and Gateway API
   - H2: Run transcripts
-  - H2: Desktop windows
+  - H2: Related
 
 ## web/control-ui/connect-and-pair.md
 
 - Route: /web/control-ui/connect-and-pair
 - Headings:
-  - H2: Reconnect after the Gateway secret changes
   - H2: Device pairing (first connection)
+  - H3: When a browser must pair again
+  - H3: Connections approved automatically
+  - H3: Get administrator access
+  - H3: Connection messages
   - H2: Pair a browser with a code
   - H2: Pair a mobile device
-  - H2: Runtime config endpoint
-  - H2: PWA install and web push
   - H2: Tailnet access (recommended)
   - H2: Insecure HTTP
+  - H2: PWA install and web push
+  - H2: Runtime config endpoint
   - H2: Blank Control UI page
+  - H2: Related
 
 ## web/control-ui/development.md
 
 - Route: /web/control-ui/development
 - Headings:
   - H2: Build and develop the UI
-  - H3: First paint
-  - H3: Measure cold HTTP delivery
-  - H2: Chat input ownership
-  - H2: Chat render scheduling
+  - H3: Run the dev server
+  - H3: Preview with synthetic data
+  - H3: Measure cold loads
   - H2: Talk live smoke test
   - H2: Debugging/testing: dev server + remote Gateway
 
@@ -17488,19 +17439,29 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Offline page reload
   - H2: Fresh visits during Gateway downtime
   - H3: Example: an existing Caddy proxy
-  - H2: Reloading a session link
+  - H2: Related
 
 ## web/control-ui/panels.md
 
 - Route: /web/control-ui/panels
 - Headings:
+  - H2: Chat side panel
   - H2: OpenClaw system care
   - H2: Home dock
   - H2: Plugin conversation docks
   - H2: Operator terminal
+  - H3: Open and use a terminal
+  - H3: Terminal lifetime
+  - H3: Agent access to terminals
+  - H3: Upload files to a terminal
+  - H3: Open Codex and Claude Code sessions
   - H3: Terminal fonts
   - H2: Browser panel
+  - H3: Mac tabs
+  - H3: Download a file
+  - H3: Send page context to the agent
   - H2: GitHub side panel
+  - H2: Related
 
 ## web/control-ui/security-model.md
 
@@ -17511,7 +17472,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Public transcript boundary
   - H2: Avatar route auth
   - H2: Assistant media route auth
+  - H3: Which local files a chat can show
+  - H3: Media tickets
   - H2: Approval links
+  - H2: Related
 
 ## web/control-ui/sessions-and-sidebar.md
 
@@ -17523,6 +17487,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Move an existing session
   - H2: New session names
   - H2: New-session preferences and recents
+  - H3: Work in a folder on a paired device
   - H2: Systems workspace
   - H2: Sidebar navigation
   - H3: Archive, snooze, and read state
@@ -17536,7 +17501,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: New session page
   - H3: Start a native coding CLI
   - H3: OpenClaw Chat workspace startup
-  - H3: GitHub read freshness
+  - H2: Related
 
 ## web/control-ui/settings.md
 
@@ -17581,6 +17546,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Activity tab
   - H3: Run inspector
   - H2: Meetings page
+  - H2: Related
 
 ## web/dashboard.md
 
@@ -17601,25 +17567,26 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Arrange your task
   - H2: Build a dashboard by asking
   - H2: The board
+  - H3: What your agent can do
   - H2: Show a website fullscreen
   - H2: Share a browser dashboard with your agent
   - H3: Session writer access
   - H2: What widgets are allowed to do
   - H2: MCP apps on the board
-  - H2: Retired widget formats
   - H2: Retired Workspaces
   - H2: Good to know
+  - H2: Related
 
 ## web/index.md
 
 - Route: /web
 - Headings:
-  - H2: Config (default-on)
   - H2: Webhooks
   - H2: Admin HTTP RPC
   - H2: Tailscale access
   - H2: Security notes
   - H2: Building the UI
+  - H2: Related
 
 ## web/lobster.md
 
@@ -17638,9 +17605,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/notifications
 - Headings:
-  - H2: Which surface you get
   - H2: Enable browser notifications
   - H3: Choose what reaches each device
+  - H3: Message detail
   - H3: Receive human mention alerts
   - H3: Use more than one Gateway on one phone
   - H2: Receive notifications in chat apps
@@ -17668,23 +17635,21 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Gateway mode
   - H3: Local mode
   - H2: What you see
-  - H2: Mental model: agents + sessions
-  - H2: Sending + delivery
-  - H2: Pickers + overlays
+  - H2: Agents and sessions
+  - H2: Sending and delivery
+  - H2: Pickers and overlays
   - H2: Questions
   - H2: Keyboard shortcuts
   - H2: Slash commands
   - H2: Local Chrome setup
   - H2: Local shell commands
   - H2: OpenClaw setup and repair helper
+  - H3: Repair config with your agent
   - H2: Tool output
   - H2: Image previews
   - H2: Terminal colors
-  - H2: History + streaming
-  - H2: Connection details
   - H2: Options
   - H2: Troubleshooting
-  - H2: Connection troubleshooting
   - H2: Related
 
 ## web/urls.md
@@ -17717,13 +17682,14 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /web/webchat
 - Headings:
-  - H2: What it is
   - H2: Quick start
-  - H2: How it works
-  - H3: Transcript and delivery model
+  - H2: Sending messages
+  - H3: Attachments
+  - H3: History
   - H2: Speech
   - H2: Human mention delivery
+  - H3: Mention API
   - H2: Control UI agents tools panel
-  - H2: Remote use
+  - H2: Client developers
   - H2: Configuration reference (WebChat)
   - H2: Related
