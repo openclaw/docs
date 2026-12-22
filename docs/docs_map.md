@@ -3019,11 +3019,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Before you upgrade
   - H3: Before updating: create a verified backup
   - H2: Recover a failed update
+  - H3: Triage a failure
   - H3: Recover in the Control UI
   - H3: CLI fallback
   - H3: If you are stuck
   - H3: Recover an older Linux user service
-  - H4: Restore the service after a failed reinstall
   - H3: Unattended repair on your own inference
   - H3: Interrupted during an update
   - H2: Rollback
@@ -3032,7 +3032,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Full-state recovery requires a backup
   - H3: Downgrade
   - H2: Reason codes
+  - H3: Another profile uses this installation
   - H2: Known failures
+  - H3: Older updaters that need the manual procedure
   - H3: Doctor cannot enter maintenance during finalization
   - H3: Node and global install permissions
   - H3: System-scope systemd services
@@ -3480,21 +3482,20 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Inspect, import, or reset
   - H3: Storage and privacy
   - H2: Decision assistance
-  - H3: Core consumer contract
   - H3: Conversational tool filtering
   - H2: OpenClaw ID remote access
-  - H3: Member roles
-  - H3: Managing remote access
+  - H3: Turn on remote access
   - H3: Sign in with OpenClaw ID
   - H3: Link OpenClaw ID to your profile
+  - H3: Member roles
+  - H4: Sandboxed members
+  - H3: Managing remote access
   - H3: Join a v2 claw
   - H3: Invite someone who already has a profile
   - H3: How the tunnel reaches the Gateway
-  - H3: Turn on remote access
   - H3: Owner alerts
   - H3: Membership
   - H2: Local model lean mode
-  - H2: Experimental does not mean hidden
   - H2: Related
 
 ## concepts/features.md
@@ -5050,11 +5051,25 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/config-tools/github-identity
 - Headings:
-  - H2: File an issue from a project conversation
-  - H2: Add a pull request assignee
-  - H2: Session GitHub App reader
   - H2: tools.github
+  - H3: Connect an account
+  - H3: Configuration
+  - H3: Check and repair
+  - H3: Which executions get the credential
+  - H3: GitHub reads
+  - H3: Session GitHub App reader
   - H2: Sandbox opt-in
+  - H2: Work with GitHub through `github_publish`
+  - H3: Who can do what
+  - H3: File an issue from a project conversation
+  - H3: Publish a pull request
+  - H3: Continue an existing PR
+  - H3: Edit a pull request
+  - H3: Add a pull request assignee
+  - H3: Request a review and upload evidence
+  - H3: Review and merge
+  - H3: Recover a publication
+  - H3: Workflow and CI changes
 
 ## gateway/config-tools/provider-examples.md
 
@@ -5937,11 +5952,32 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /gateway/protocol/rpc-session-control
 - Headings:
+  - H2: Send messages
+  - H3: Retry a send
+  - H3: Private command replies
+  - H3: Run failures
   - H2: Session control
-  - H3: Active-only human steering
-  - H3: Restricted Session Share writer transport
-  - H3: Chat input reconciliation
+  - H3: List sessions
+  - H3: Session row fields
+  - H3: Read sessions
+  - H3: Subscribe to changes
+  - H3: Create a session
   - H3: Existing folders on paired devices
+  - H3: Update a session
+  - H3: Session groups
+  - H3: Stop work
+  - H3: Reset, delete, and compact
+  - H3: Move a session
+  - H3: Session files
+  - H3: External session catalogs
+  - H3: GitHub publication methods
+  - H3: Activity recaps
+  - H2: Chat history
+  - H2: Chat input reconciliation
+  - H3: Steer queued input
+  - H3: Dismiss cancelled input
+  - H2: Active-only human steering
+  - H3: Restricted Session Share writer transport
   - H3: Restricted writer opt-in
 
 ## gateway/protocol/rpc-system-and-channels.md
@@ -7499,11 +7535,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Switch between npm and git installs
   - H2: Source-checkout servers (reference script)
+  - H3: Update a server with the script
   - H3: Git update fails at git-update-history
   - H2: Alternative: re-run the installer
   - H2: Homebrew formula installs
   - H2: System-package and image-based installs
   - H2: Alternative: manual npm, pnpm, or bun
+  - H3: Installed versions that need the manual procedure
   - H3: Package lifecycle and operator state
   - H3: Stuck on 2026.9.3
   - H3: Advanced npm install topics
@@ -8683,6 +8721,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: App-server transport
   - H3: Newer installed Codex
+  - H3: macOS desktop binary
+  - H3: Check a staged package
+  - H3: WebSocket
+  - H3: Shared state
+  - H3: Arguments
+  - H3: Service tiers and networking
   - H2: Environment overrides
 
 ## plugins/codex-harness/app-server.md
@@ -8690,6 +8734,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/app-server
 - Headings:
   - H2: App-server policy
+  - H3: Verified setup
+  - H3: Approval posture
   - H3: Native approval audit evidence
   - H2: Auth order
   - H3: Short isolated completions
@@ -8710,6 +8756,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/auth
 - Headings:
   - H2: Auth and environment isolation
+  - H3: Usage limits
+  - H3: Environment isolation
+  - H3: Import Codex credentials and assets
+  - H3: Manage native threads
   - H2: Custom providers with native command auth
   - H2: Upgrading from 2026.9.4 with Codex sign-in
 
@@ -8718,7 +8768,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/commands
 - Headings:
   - H2: Commands and diagnostics
+  - H3: Native review
+  - H3: Attach a thread
   - H3: Shared Fast mode and Codex fast mode
+  - H3: Report a problem
   - H3: Verify tool access before a Codex turn
   - H3: Inspect Codex threads locally
 
@@ -8727,12 +8780,18 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/compaction
 - Headings:
   - H2: Compaction and transcript mirror
+  - H3: Manual compaction
+  - H3: When automatic compaction runs
+  - H3: History in a new thread
+  - H3: What the transcript contains
 
 ## plugins/codex-harness/config-fields.md
 
 - Route: /plugins/codex-harness/config-fields
 - Headings:
   - H2: Config fields
+  - H3: App-server fields
+  - H3: Network proxy
 
 ## plugins/codex-harness/configuration.md
 
@@ -8749,6 +8808,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/dynamic-tools
 - Headings:
   - H2: Dynamic tools
+  - H3: Code Mode and subagents
   - H2: Direct tools for a strict endpoint
   - H2: Protected conversation continuity
 
@@ -8757,6 +8817,11 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/hooks
 - Headings:
   - H2: Hook boundaries
+  - H3: What each hook can do
+  - H3: Tool names
+  - H3: Rewrites
+  - H3: Approvals
+  - H3: Changing the system prompt
   - H2: Remote native hook callbacks
 
 ## plugins/codex-harness/instructions-and-media.md
@@ -8764,6 +8829,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/instructions-and-media
 - Headings:
   - H2: Instructions and context
+  - H3: Side questions
+  - H3: GitHub credentials
   - H2: Media and delivery
 
 ## plugins/codex-harness/model-discovery.md
@@ -8771,6 +8838,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/model-discovery
 - Headings:
   - H2: Model discovery
+  - H3: Settings
+  - H3: A model fails or is missing
+  - H3: Speed options
+  - H3: Custom catalogs and brokers
 
 ## plugins/codex-harness/native-features.md
 
@@ -8789,6 +8860,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/permissions
 - Headings:
   - H2: Native permissions and MCP elicitations
+  - H3: MCP forms and URLs
+  - H3: Blocking questions
   - H2: Async questions
 
 ## plugins/codex-harness/placement.md
@@ -8796,6 +8869,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/placement
 - Headings:
   - H2: Run Codex on a paired device
+  - H3: Launch approval
+  - H3: Limits
   - H2: Run Codex on a cloud worker
 
 ## plugins/codex-harness/queue-and-feedback.md
@@ -8827,6 +8902,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/restricted-turns
 - Headings:
   - H2: Restricted turns
+  - H3: Denies that keep native tools
+  - H3: Deny Computer Use
+  - H3: Subagent depth
+  - H3: Ring zero
 
 ## plugins/codex-harness/routing.md
 
@@ -8844,6 +8923,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/runtime-behavior
 - Headings:
   - H2: Dynamic tools and web search
+  - H3: Web search
   - H2: Inspecting tool output
   - H2: Background text completions
   - H2: Image loader ownership
@@ -8864,6 +8944,10 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/supervision
 - Headings:
   - H2: Supervision
+  - H3: Session catalog
+  - H3: Agent tools
+  - H3: Paired nodes
+  - H3: Migrate old settings
 
 ## plugins/codex-harness/threads.md
 
@@ -8877,6 +8961,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/timeouts
 - Headings:
   - H2: Timeouts
+  - H3: Tool timeouts
   - H3: Session catalog reads
   - H3: Turn execution and settlement
 
@@ -8885,20 +8970,31 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/codex-harness/troubleshooting
 - Headings:
   - H2: Troubleshooting
+  - H3: Codex isn't used
+  - H3: Codex doesn't start or connect
+  - H3: Tools are blocked
+  - H3: Codex uses too much memory
+  - H3: Storage limits
   - H3: Image-heavy conversations exceed the request-size limit
   - H2: Worker-hosted app-server
+  - H3: Requirements
+  - H3: Provision the worker
+  - H3: Limits
 
 ## plugins/codex-harness/v1-support-contract.md
 
 - Route: /plugins/codex-harness/v1-support-contract
 - Headings:
   - H2: V1 support contract
+  - H3: MCP rewrite limits
 
 ## plugins/codex-harness/workspace-bootstrap-files.md
 
 - Route: /plugins/codex-harness/workspace-bootstrap-files
 - Headings:
   - H2: Workspace bootstrap files
+  - H3: When edits take effect
+  - H3: Managed connections
   - H3: Skills, persona, and memory on the thread
 
 ## plugins/codex-native-plugins.md
@@ -9617,9 +9713,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/manifest/surfaces
 - Headings:
   - H2: Plugin icon
-  - H3: Explicit recovery CLI subtrees
   - H2: Inline activity icons
+  - H2: Doctor contract
+  - H3: Explicit recovery CLI subtrees
   - H2: Themes
+  - H3: Theme limits
+  - H3: Theme definition file
   - H2: Transcript sources reference
   - H2: backupResources reference
   - H2: MCP server reference
@@ -11229,24 +11328,36 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /plugins/sdk-channel-plugins
 - Headings:
-  - H2: What your plugin owns
-  - H2: Native mention display
-  - H2: Renewing queued ingress access
-  - H2: Opted-in public child sessions
   - H2: Walkthrough
   - H2: File structure
+  - H2: What your plugin owns
+  - H2: Account and config helpers
+  - H3: Resolve and inspect accounts
+  - H3: Config helpers
+  - H3: Channel secrets
+  - H3: Security diagnostics
+  - H3: Conversation tool-policy adapters
+  - H3: Native plugin command ownership
+  - H2: Inbound helpers
+  - H3: Command text and mentions
+  - H3: Native mention display
+  - H3: Direct messages
+  - H3: Gateway-authenticated routes
+  - H3: Renewing queued ingress access
+  - H3: Opted-in public child sessions
+  - H2: Reply delivery
+  - H3: Outbound adapters
+  - H3: Payload helpers
+  - H3: Streaming previews
+  - H3: Completion and queue callbacks
   - H2: Delegated context reads
+  - H3: Read authority in your transport
+  - H3: Effect authority in bundled transports
+  - H3: Match delivery aliases
   - H2: Scheduled channel administration
   - H2: Advanced topics
   - H2: Next steps
   - H2: Where each section moved
-  - H3: Channel message adapter
-  - H3: Durable channel ingress
-  - H3: Channel status and media
-  - H3: Channel sessions and bindings
-  - H3: Channel approvals
-  - H3: Channel setup and config
-  - H3: Channel mention policy
   - H2: Related
 
 ## plugins/sdk-channel-plugins/approvals.md
@@ -13600,17 +13711,20 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Remember across conversations
   - H2: Provider selection
+  - H3: When the provider is unavailable
   - H3: Custom provider ids
   - H3: API key resolution
   - H2: Remote endpoint config
-  - H2: Query instructions
   - H2: Query and document prefixes
+  - H3: Query instructions
+  - H3: Ollama model aliases
   - H2: Provider-specific config
   - H2: Indexing behavior
   - H3: File-watcher pressure
   - H2: Hybrid search config
   - H3: Full example
   - H2: Additional memory paths
+  - H3: Doctor reports an unsafe Memory Core event source
   - H2: Multimodal memory
   - H2: Embedding cache
   - H2: Batch indexing
@@ -15684,7 +15798,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/acp-agents-setup
 - Headings:
   - H2: Set up a coding app
-  - H2: acpx harness support (current)
   - H2: GitHub Copilot CLI in native chat
   - H2: Grok Build in native chat
   - H2: Mistral Vibe in native chat
@@ -15694,23 +15807,26 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Agent sessions in native chat
   - H2: Permissions for native chat runtimes
   - H2: OpenClaw tools in native chat
+  - H2: acpx harness support (current)
   - H2: Required config
-  - H2: Repair existing bare-session histories
-  - H2: Closed session records
   - H2: Plugin setup for acpx backend
+  - H3: Plugin settings
   - H3: acpx runtime startup check
+  - H3: Health check agent configuration
+  - H3: Custom agent commands
   - H3: Automatic adapter download
   - H3: Plugin tools MCP bridge
   - H3: OpenClaw tools MCP bridge
   - H3: Runtime operation timeout configuration
   - H3: Idle agent processes
-  - H3: Health check agent configuration
   - H3: Agent process environment
   - H2: Permission configuration
-  - H3: Approving ACP permission requests
   - H3: permissionMode
   - H3: nonInteractivePermissions
+  - H3: Approving ACP permission requests
   - H3: Configuration
+  - H2: Closed session records
+  - H2: Repair existing bare-session histories
   - H2: Related
 
 ## tools/acp-agents.md
@@ -17487,6 +17603,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Focus presentation routes
   - H2: Beam share URLs
   - H2: Route table
+  - H3: Setting links
+  - H3: Older links
   - H2: Other special documents and startup modes
   - H2: Remote Gateway handoff
   - H2: Related
