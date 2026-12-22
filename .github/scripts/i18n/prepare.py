@@ -32,6 +32,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 import re
@@ -373,7 +374,7 @@ Examples:
     parser.add_argument("--inspect-resume-run", default="")
     parser.add_argument("--resume-artifacts-root", type=Path)
     parser.add_argument("--resume-publish-ref", default="")
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

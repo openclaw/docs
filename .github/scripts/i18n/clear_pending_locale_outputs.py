@@ -23,6 +23,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import os
 import re
 from pathlib import Path
@@ -114,7 +115,7 @@ Examples:
     parser.add_argument("--docs-root", default="docs", type=Path)
     parser.add_argument("--pending-file", required=True, type=Path)
     parser.add_argument("--locale", default=os.environ.get("LOCALE", ""))
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

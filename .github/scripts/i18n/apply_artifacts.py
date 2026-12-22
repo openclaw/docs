@@ -29,6 +29,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import hashlib
 import json
 import os
@@ -456,7 +457,7 @@ Examples:
     parser.add_argument("--expected-locales", default=DEFAULT_EXPECTED_LOCALES)
     parser.add_argument("--artifacts-root", default=".openclaw-sync/i18n-artifacts", type=Path)
     parser.add_argument("--skip-checkout-main", action="store_true", help="Skip origin/main checkout for local fixture tests.")
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

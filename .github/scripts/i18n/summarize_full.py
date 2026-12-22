@@ -26,6 +26,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 from dataclasses import dataclass, field
@@ -145,7 +146,7 @@ Examples:
     parser.add_argument("--artifacts-root", default=".openclaw-sync/i18n-artifacts", type=Path)
     parser.add_argument("--provider-result", default=os.environ.get("PROVIDER_RESULT", "unknown"))
     parser.add_argument("--canary-result", default=os.environ.get("CANARY_RESULT", "unknown"))
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

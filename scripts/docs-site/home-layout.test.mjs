@@ -79,6 +79,12 @@ for (const locale of Object.keys(localeLabels)) {
     const classes = root.children.filter((node) => node.type === "tag").map((node) => node.attribs.class);
     const reference = elements(result, (node) => node.attribs.class === "home-layout")[0]
       .children.filter((node) => node.type === "tag").map((node) => node.attribs.class);
+    // Translations can still have separate Start here and Learn more sections after English combined them.
+    const headings = (doc) => elements(doc, (node) => node.name === "h2").length;
+    if (headings(before) === headings(original) + 1) {
+      const resources = "home-directory home-resources";
+      reference.splice(reference.indexOf(resources), 0, resources);
+    }
     assert.deepEqual(classes, reference, "localized headings must not change section placement");
     const remainingText = elements(after, (node) => ["p", "h1", "h2", "h3", "pre"].includes(node.name)).map(DomUtils.textContent);
     const remainingLinks = elements(after, (node) => node.name === "a").map((node) => node.attribs.href);

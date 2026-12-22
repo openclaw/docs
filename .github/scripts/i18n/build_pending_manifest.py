@@ -28,6 +28,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import hashlib
 import os
 import re
@@ -207,7 +208,7 @@ Examples:
     )
     parser.add_argument("--docs-root", default="docs", type=Path)
     parser.add_argument("--openclaw-sync-dir", default=".openclaw-sync", type=Path)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

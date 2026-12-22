@@ -130,7 +130,7 @@ def all_locales() -> list[Locale]:
 
 
 def normalize_target(value: str) -> str:
-    return (value or "all").strip()
+    return value.strip()
 
 
 def select_locales(target_locale: str) -> list[Locale]:

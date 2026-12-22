@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage, setting } from "./cli.mjs";
+checkUsage("Upload the selected manifest to R2. Set R2_UPLOAD_DRY_RUN=1 to preview.");
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
@@ -6,17 +8,16 @@ import path from "node:path";
 import { localeLabels } from "./config.mjs";
 
 const root = process.cwd();
-const bucket = process.env.CLOUDFLARE_R2_BUCKET || "openclaw-docs";
-const manifestPath = resolvePath(process.env.R2_UPLOAD_MANIFEST_PATH || "dist/docs-r2-manifest.json");
-const remoteManifestKey = process.env.R2_UPLOAD_REMOTE_MANIFEST_KEY || ".openclaw-docs-r2-manifest.json";
+const bucket = setting("CLOUDFLARE_R2_BUCKET", "openclaw-docs");
+const manifestPath = resolvePath(setting("R2_UPLOAD_MANIFEST_PATH", "dist/docs-r2-manifest.json"));
+const remoteManifestKey = setting("R2_UPLOAD_REMOTE_MANIFEST_KEY", ".openclaw-docs-r2-manifest.json");
 const concurrency = Number.parseInt(process.env.R2_UPLOAD_CONCURRENCY || "8", 10);
 const refreshConcurrency = Number.parseInt(process.env.R2_REFRESH_CONCURRENCY || String(Math.min(concurrency, 16)), 10);
-const accountId = process.env.CLOUDFLARE_ACCOUNT_ID || process.env.OPENCLAW_CLOUDFLARE_ACCOUNT_ID || process.env.OPENCLAW_R2_ACCOUNT_ID;
-const endpoint = process.env.OPENCLAW_R2_S3_ENDPOINT || (accountId ? `https://${accountId}.r2.cloudflarestorage.com` : "");
+const endpoint = setting("OPENCLAW_R2_S3_ENDPOINT") ?? accountEndpoint();
 const accessKeyId = process.env.OPENCLAW_R2_ACCESS_KEY_ID || process.env.AWS_ACCESS_KEY_ID;
 const secretAccessKey = process.env.OPENCLAW_R2_SECRET_ACCESS_KEY || process.env.AWS_SECRET_ACCESS_KEY;
 const sessionToken = process.env.OPENCLAW_R2_SESSION_TOKEN || process.env.AWS_SESSION_TOKEN;
-const region = process.env.OPENCLAW_R2_REGION || "auto";
+const region = setting("OPENCLAW_R2_REGION", "auto");
 const service = "s3";
 const retryAttempts = Number.parseInt(process.env.R2_UPLOAD_RETRIES || "5", 10);
 const fetchTimeoutMs = Number(process.env.R2_UPLOAD_FETCH_TIMEOUT_MS || "30000");
@@ -25,8 +26,15 @@ const deleteBucketOrphans = process.env.R2_DELETE_BUCKET_ORPHANS !== "0";
 const fullRefresh = process.env.R2_UPLOAD_FORCE === "1" || process.env.R2_UPLOAD_FULL_REFRESH === "1";
 const putAll = process.env.R2_UPLOAD_PUT_ALL === "1";
 const dryRun = process.env.R2_UPLOAD_DRY_RUN === "1";
-const remoteManifestPath = process.env.R2_UPLOAD_REMOTE_MANIFEST_PATH || "";
-const uploadScope = process.env.R2_UPLOAD_SCOPE || "all";
+const remoteManifestPath = setting("R2_UPLOAD_REMOTE_MANIFEST_PATH", "");
+const uploadScope = setting("R2_UPLOAD_SCOPE", "all");
+if (process.env.R2_UPLOAD_SCOPE === undefined &&
+    (process.env.R2_UPLOAD_LOCALE !== undefined || process.env.R2_UPLOAD_PAGE_PATH !== undefined)) {
+  throw new Error("Set R2_UPLOAD_SCOPE when selecting an upload locale or page");
+}
+if (!["all", "shell", "locale", "page"].includes(uploadScope)) {
+  throw new Error(`R2_UPLOAD_SCOPE must be all, shell, locale, or page, got ${uploadScope}`);
+}
 const reservedLocalePrefixes = new Set(["assets", "og", "pagefind"]);
 const uploadLocale = normalizeLocale(process.env.R2_UPLOAD_LOCALE || "");
 const uploadPagePath = normalizePagePath(process.env.R2_UPLOAD_PAGE_PATH || "");
@@ -94,6 +102,11 @@ writeGithubSummary(plan.stats, deleted);
 writeGithubOutput(plan.stats, changed, deleted);
 console.log(`r2 upload ok: ${changed.length} changed objects, ${deleted.length} deleted objects plus ${remoteManifestKey}`);
 
+function accountEndpoint() {
+  const accountId = setting("CLOUDFLARE_ACCOUNT_ID") ?? setting("OPENCLAW_CLOUDFLARE_ACCOUNT_ID") ?? setting("OPENCLAW_R2_ACCOUNT_ID");
+  return accountId ? `https://${accountId}.r2.cloudflarestorage.com` : "";
+}
+
 function filterEntriesByScope(entries, scope) {
   switch (scope) {
     case "all":
@@ -104,8 +117,6 @@ function filterEntriesByScope(entries, scope) {
       return entries.filter((entry) => isLocaleScopedEntry(entry, uploadLocale));
     case "page":
       return entries.filter((entry) => isPageScopedEntry(entry, uploadLocale, uploadPagePath));
-    default:
-      throw new Error(`R2_UPLOAD_SCOPE must be all, shell, locale, or page, got ${scope}`);
   }
 }
 

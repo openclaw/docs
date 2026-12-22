@@ -24,6 +24,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import os
 import subprocess
 from pathlib import Path
@@ -106,7 +107,7 @@ Examples:
     parser.add_argument("--baseline", required=True, type=Path)
     parser.add_argument("--workspace", default=os.environ.get("GITHUB_WORKSPACE", "."), type=Path)
     parser.add_argument("--locale", default=os.environ.get("LOCALE", ""))
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

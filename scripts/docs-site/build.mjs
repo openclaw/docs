@@ -10,6 +10,7 @@ import path from "node:path";
 import { glimmAssetName, glimmEntry, glimmRuntime } from "./glimm-runtime.mjs";
 import { createHash } from "node:crypto";
 import { parseArgs } from "node:util";
+import { checkUsage, setting } from "./cli.mjs";
 import { resolvePreviewPaths, preparePreviewOutput } from "./preview-paths.mjs";
 
 import { stripMdxForLlms, firstHeading, titleize, textFromHtml, fileSlug, normalizeSlug } from "./document-text.mjs";
@@ -32,6 +33,7 @@ import { isVersionedReleasePage, releaseNavigationEntries, patchReleaseSlugs, pa
 import { resolveRedirects } from "../../.openclaw-sync/lib/docs-redirects.mjs";
 
 const root = process.cwd();
+checkUsage("Build the docs site. Repeat --page to select preview routes.", "[--page ROUTE] [--source-root DIR --output-dir DIR]");
 const { values: cli } = parseArgs({
   options: {
     page: { type: "string", multiple: true, default: [] },
@@ -40,6 +42,10 @@ const { values: cli } = parseArgs({
   },
 });
 const requestedPages = cli.page;
+for (const route of requestedPages) {
+  if (!route.trim()) throw new Error("--page requires a non-empty route");
+}
+const requestedLocale = setting("DOCS_SITE_PREVIEW_LOCALE");
 const { sourceRoot, outDir, customOutput } = resolvePreviewPaths(root, cli);
 const docsDir = path.join(sourceRoot, "docs");
 const siteAssetsDir = path.join(root, "scripts", "docs-site");
@@ -79,9 +85,9 @@ const previewPagesPerGroup = parseOptionalPositiveInt(
   "DOCS_SITE_PREVIEW_PAGES_PER_GROUP",
 );
 const configuredMaxPages = parseOptionalPositiveInt(process.env.DOCS_SITE_PREVIEW_MAX_PAGES, "DOCS_SITE_PREVIEW_MAX_PAGES");
-const previewMode = Boolean(cli["source-root"] || cli["output-dir"] || requestedPages.length || previewPagesPerGroup || configuredMaxPages || process.env.DOCS_SITE_PREVIEW_LOCALE);
+const previewMode = Boolean(cli["source-root"] || cli["output-dir"] || requestedPages.length || previewPagesPerGroup || configuredMaxPages || requestedLocale);
 const previewMaxPages = Math.min(configuredMaxPages || 30, 30);
-const previewLocale = process.env.DOCS_SITE_PREVIEW_LOCALE || "en";
+const previewLocale = requestedLocale ?? "en";
 const artifactMode = previewMode ? "shell" : process.env.DOCS_SITE_ARTIFACT_MODE ?? "full";
 const shellOnly = artifactMode === "shell";
 const renderCache = !previewMode && process.env.DOCS_SITE_RENDER_CACHE !== "0"
@@ -165,7 +171,7 @@ function buildLocales(docsConfig) {
 }
 
 function parseOptionalPositiveInt(value, name) {
-  if (value === undefined || value === "") return 0;
+  if (value === undefined) return 0;
   const parsed = Number.parseInt(value, 10);
   if (!Number.isInteger(parsed) || parsed < 1 || String(parsed) !== String(value).trim()) {
     throw new Error(`${name} must be a positive integer`);

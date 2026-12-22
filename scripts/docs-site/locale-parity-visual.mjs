@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Check translated layouts in the browser.");
 // Twenty locale/theme/viewport audits. Use an existing full build, per-locale
 // bounded previews, or DOCS_LOCALE_VISUAL_ORIGIN for live deployment proof.
 import fs from 'node:fs';
@@ -30,7 +32,15 @@ const passes=[];let layoutReference;
 async function inviteCheck(page,errors,label){
  const invite=page.locator('.community-invite');
  if(!await invite.isVisible())return;
- const state=await invite.evaluate(node=>{const card=node.getBoundingClientRect();const links=[...node.querySelectorAll('.community-invite__cta')].map(a=>a.getBoundingClientRect());return {card:card.toJSON(),links:links.map(r=>r.toJSON()),fits:card.left>=-1&&card.right<=innerWidth+1&&card.top>=-1&&card.bottom<=innerHeight+1,linksFit:links.length===3&&links.every(r=>r.left>=card.left-1&&r.right<=card.right+1&&r.top>=card.top-1&&r.bottom<=card.bottom+1)}});
+ const state=await invite.evaluate(node=>{
+  const card=node.getBoundingClientRect();
+  const links=[...node.querySelectorAll('a.community-invite__cta')].map(a=>a.getBoundingClientRect());
+  return {
+   card:card.toJSON(),links:links.map(r=>r.toJSON()),
+   fits:card.left>=-1&&card.right<=innerWidth+1&&card.top>=-1&&card.bottom<=innerHeight+1,
+   linksFit:links.length===1&&links.every(r=>r.width>0&&r.height>0&&r.left>=card.left-1&&r.right<=card.right+1&&r.top>=card.top-1&&r.bottom<=card.bottom+1),
+  };
+ });
  if(!state.fits||!state.linksFit)errors.push({check:label+' invitation clipping',state});
 }
 try{
@@ -44,8 +54,20 @@ try{
    await page.goto(`${base}${prefix}/`,{waitUntil:'networkidle'});
    await page.locator('.home-layout').waitFor();
    const state=await page.evaluate(()=>({home:document.body.classList.contains('docs-home-layout'),oldHero:document.querySelectorAll('.docs-hero').length,background:document.querySelectorAll('.home-hero').length,sections:[...document.querySelector('.home-layout').children].map(n=>n.className),description:document.querySelector('.home-description').textContent,quickNav:[...document.querySelectorAll('.docs-quick-nav .nav-link span')].map(n=>n.textContent),overflow:document.documentElement.scrollWidth>innerWidth+1}));
-   layoutReference??=state.sections;
-   if(!state.home||state.oldHero||state.background!==1||state.overflow||JSON.stringify(state.sections)!==JSON.stringify(layoutReference))errors.push({check:'home structure',state});
+   // Older translations retain adjacent Start here and Learn more sections.
+   const sections=[...state.sections];
+   const resources=sections.indexOf('home-directory home-resources');
+   const roles=await page.locator('.home-layout > .home-resources').evaluateAll((nodes,prefix)=>nodes.map(node=>{
+    const links=[...node.querySelectorAll('a[href]')];
+    const has=route=>links.some(a=>a.pathname===prefix+route&&(a.origin===location.origin||a.origin==='https://docs.openclaw.ai'));
+    return {start:has('/start/hubs')&&has('/gateway/remote'),learn:has('/reference/credits')};
+   }),prefix);
+   const combined=roles.length===1&&roles[0].start&&roles[0].learn;
+   const legacy=locale!=='en'&&roles.length===2&&roles[0].start&&!roles[0].learn&&!roles[1].start&&roles[1].learn;
+   if(legacy&&resources>=0&&sections[resources+1]===sections[resources])sections.splice(resources,1);
+   else if(!combined||resources<0)errors.push({check:'home resource links and order',roles});
+   layoutReference??=sections;
+   if(!state.home||state.oldHero||state.background!==1||state.overflow||JSON.stringify(sections)!==JSON.stringify(layoutReference))errors.push({check:'home structure',state});
    if(!state.description.includes(copy.tagline[0])||JSON.stringify(state.quickNav)!==JSON.stringify(copy.navigation.slice(1,6)))errors.push({check:'localized shell',state});
    await inviteCheck(page,errors,'home desktop');
    const heroFile=path.join(artifacts,name+'-home.png');await page.screenshot({path:heroFile,animations:'disabled'});screenshots.push(heroFile);

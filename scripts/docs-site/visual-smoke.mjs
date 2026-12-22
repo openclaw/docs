@@ -3,7 +3,9 @@ import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
 import { chromium, webkit } from "playwright";
+import { checkUsage } from "./cli.mjs";
 
+checkUsage("Check the built documentation in a browser.", "[--accordion-only | --mermaid-only [--webkit]]");
 const accordionOnly = process.argv.includes("--accordion-only");
 const mermaidOnly = process.argv.includes("--mermaid-only");
 const useWebkit = process.argv.includes("--webkit");

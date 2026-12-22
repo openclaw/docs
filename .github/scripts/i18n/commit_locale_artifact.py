@@ -31,6 +31,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 import subprocess
@@ -201,7 +202,7 @@ Examples:
     parser.add_argument("--base-source-sha", default=os.environ.get("BASE_SOURCE_SHA", ""))
     parser.add_argument("--artifact-dir", default=os.environ.get("ARTIFACT_DIR", ""))
     parser.add_argument("--attempts", default=5, type=int)
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

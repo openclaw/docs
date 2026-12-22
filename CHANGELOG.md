@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Reject blank preview, translation and R2 selectors before work starts. Make script help side-effect free and fix the Onboarding link in local previews.
+
 - Development: use the tiny AWS Crabbox class and automatic root disk sizing for routine checks.
 
 - Refresh Markdown rendering, Lucide icons, Playwright, and build tools. Keep existing Arabic section links stable across dependency updates.

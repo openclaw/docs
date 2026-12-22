@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage, setting } from "./cli.mjs";
+checkUsage("Build the source index.");
 import { execFileSync } from "node:child_process";
 import fs from "node:fs";
 import path from "node:path";
@@ -150,14 +152,14 @@ if (skippedLarge || skippedBudget) {
 }
 
 function resolveSourceDir() {
-  const candidates = [
-    process.env.DOCS_SOURCE_REPO_DIR,
+  const requested = setting("DOCS_SOURCE_REPO_DIR");
+  const candidates = requested ? [requested] : [
     path.join(root, "source"),
     path.join(root, "..", "openclaw-source"),
     path.join(root, "..", "openclaw"),
     path.join(root, "..", "clawdbot5"),
     path.join(root, "..", "clawdbot"),
-  ].filter(Boolean);
+  ];
   for (const candidate of candidates) {
     const full = path.resolve(candidate);
     if (!fs.existsSync(path.join(full, ".git"))) continue;

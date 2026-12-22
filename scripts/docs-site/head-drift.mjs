@@ -93,6 +93,10 @@ function checkHead(phase) {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  if (process.argv.slice(2).includes("--help")) {
+    console.log("Usage: head-drift.mjs <admit|catch-up>\nCheck whether a newer docs publication is needed.");
+    process.exit(0);
+  }
   try {
     checkHead(process.argv[2]);
   } catch (error) {

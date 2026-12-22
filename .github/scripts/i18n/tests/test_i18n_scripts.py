@@ -21,7 +21,7 @@ REPO_ROOT = Path(__file__).resolve().parents[4]
 FIXTURES = Path(__file__).resolve().parent / "fixtures"
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
-NON_CLI_SCRIPT_MODULES = {SCRIPT_DIR / "translation_plan.py"}
+NON_CLI_SCRIPT_MODULES = {SCRIPT_DIR / "translation_plan.py", SCRIPT_DIR / "cli_args.py"}
 WORKFLOW_TEST_ENTRYPOINTS = {SCRIPT_DIR / "tests/test_i18n_scripts.py"}
 
 
@@ -118,6 +118,18 @@ class I18NScriptTests(unittest.TestCase):
         self.assertEqual(expected_scripts, called_scripts)
         for script in called_scripts:
             self.assertTrue(script.exists(), f"workflow calls missing script: {script}")
+
+    def test_blank_scopes_fail_before_planning_or_dispatch(self) -> None:
+        for script, flag in [(plan_full, "--target-locale"), (plan_full, "--docs-root"),
+                             (dispatch_r2_pages, "--locale"), (dispatch_r2_pages, "--artifact-scope"),
+                             (dispatch_r2_pages, "--page-path"), (dispatch_r2_pages, "--repo")]:
+            for args in [[flag], [flag, ""], [flag, "  "], [flag + "="]]:
+                with self.subTest(args=args), patch.object(sys, "argv", ["test", *args]), \
+                        patch.object(sys, "stderr", new_callable=io.StringIO) as stderr:
+                    with self.assertRaises(SystemExit) as error:
+                        script.parse_args()
+                    self.assertEqual(error.exception.code, 2)
+                    self.assertIn(flag, stderr.getvalue())
 
     def test_i18n_scripts_expose_help(self) -> None:
         for script in sorted(set(SCRIPT_DIR.glob("*.py")) - NON_CLI_SCRIPT_MODULES):
@@ -1976,7 +1988,7 @@ for (const space of ["", " ", "\t", "\n", "\r\n", "\u00a0"]) {
     def test_packaging_workflow_logs_rejected_mdx_only_when_requested(self) -> None:
         for enabled in (False, True):
             with self.subTest(enabled=enabled), tempfile.TemporaryDirectory() as tmp:
-                root = Path(tmp)
+                root = Path(tmp).resolve()
                 repo = root / "repo"
                 runner = root / "runner"
                 repo.mkdir()

@@ -30,6 +30,7 @@ Examples:
 from __future__ import annotations
 
 import argparse
+from cli_args import parse_cli_args
 import json
 import os
 from pathlib import Path
@@ -259,7 +260,7 @@ Examples:
     parser.add_argument("--max-shards", default=FULL_MAX_SHARDS, type=int)
     parser.add_argument("--resume-artifacts-root", type=Path)
     parser.add_argument("--source-sha", default=os.environ.get("SOURCE_SHA", ""))
-    return parser.parse_args()
+    return parse_cli_args(parser)
 
 
 def main() -> None:

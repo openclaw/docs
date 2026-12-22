@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { checkUsage } from "./cli.mjs";
+checkUsage("Prepare the docs R2 manifest.");
 import crypto from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
