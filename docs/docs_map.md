@@ -6920,33 +6920,18 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Tool sandbox limitation
   - H2: Official Boat references
 
-## install/bun-compatibility.md
-
-- Route: /install/bun-compatibility
-- Headings:
-  - H2: Requirements
-  - H2: macOS app private runtime
-  - H2: SQLite library selection on macOS
-  - H2: Memory search without an extension-capable library
-  - H2: Browser subprocesses
-  - H2: Bun-only installs
-  - H2: SQLite worker lifecycle
-  - H2: Known limitations
-  - H2: History across releases
-  - H2: Related
-
 ## install/bun.md
 
 - Route: /install/bun
 - Headings:
-  - H2: Install
+  - H2: Requirements
   - H2: Bun-only global install
-  - H2: Lifecycle scripts
-  - H2: Caveats
+  - H2: Run the Gateway or a node host with Bun
+  - H2: SQLite library on macOS
+  - H2: Update from 2026.9.9 or earlier
   - H2: Known limitations
-  - H3: Updating from 2026.9.9 with a Bun Gateway
-  - H3: Updating from 2026.9.7 with an older system Node
-  - H3: Rollback finalization on 2026.9.7
+  - H2: Use Bun in a source checkout
+  - H3: Lifecycle scripts
   - H2: Related
 
 ## install/cloudflare.md
@@ -7332,14 +7317,12 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /install/node-compatibility
 - Headings:
   - H2: Supported versions
+  - H2: Security updates
   - H2: How the gate decides
   - H2: Why the floors exist
-  - H2: Completed SQLite iterators
-  - H2: V8 compiler settings
   - H2: Platform consequences
   - H2: What the installer provisions
   - H2: Check your runtime
-  - H2: History across releases
   - H2: Related
 
 ## install/node.md

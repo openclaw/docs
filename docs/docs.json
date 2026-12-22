@@ -3,6 +3,10 @@
   "description": "Self-hosted gateway that connects Discord, Google Chat, iMessage, Matrix, Microsoft Teams, Signal, Slack, Telegram, WhatsApp, Zalo, and more to AI coding agents. Run one Gateway process on your own machine and message your AI assistant from anywhere.",
   "redirects": [
     {
+      "source": "/install/bun-compatibility",
+      "destination": "/install/bun"
+    },
+    {
       "source": "/channels/discord/threads-and-sessions",
       "destination": "/channels/discord/messaging#forum-channels"
     },
@@ -2118,7 +2122,6 @@
                   "install/node",
                   "install/node-compatibility",
                   "install/bun",
-                  "install/bun-compatibility",
                   "install/standalone",
                   "install/nix"
                 ]
@@ -4172,7 +4175,6 @@
                   "zh-CN/install/node",
                   "zh-CN/install/node-compatibility",
                   "zh-CN/install/bun",
-                  "zh-CN/install/bun-compatibility",
                   "zh-CN/install/standalone",
                   "zh-CN/install/nix"
                 ]
@@ -6192,7 +6194,6 @@
                   "zh-TW/install/node",
                   "zh-TW/install/node-compatibility",
                   "zh-TW/install/bun",
-                  "zh-TW/install/bun-compatibility",
                   "zh-TW/install/standalone",
                   "zh-TW/install/nix"
                 ]
@@ -8212,7 +8213,6 @@
                   "ja-JP/install/node",
                   "ja-JP/install/node-compatibility",
                   "ja-JP/install/bun",
-                  "ja-JP/install/bun-compatibility",
                   "ja-JP/install/standalone",
                   "ja-JP/install/nix"
                 ]
@@ -10232,7 +10232,6 @@
                   "es/install/node",
                   "es/install/node-compatibility",
                   "es/install/bun",
-                  "es/install/bun-compatibility",
                   "es/install/standalone",
                   "es/install/nix"
                 ]
@@ -12252,7 +12251,6 @@
                   "pt-BR/install/node",
                   "pt-BR/install/node-compatibility",
                   "pt-BR/install/bun",
-                  "pt-BR/install/bun-compatibility",
                   "pt-BR/install/standalone",
                   "pt-BR/install/nix"
                 ]
@@ -14272,7 +14270,6 @@
                   "ko/install/node",
                   "ko/install/node-compatibility",
                   "ko/install/bun",
-                  "ko/install/bun-compatibility",
                   "ko/install/standalone",
                   "ko/install/nix"
                 ]
@@ -16292,7 +16289,6 @@
                   "de/install/node",
                   "de/install/node-compatibility",
                   "de/install/bun",
-                  "de/install/bun-compatibility",
                   "de/install/standalone",
                   "de/install/nix"
                 ]
@@ -18312,7 +18308,6 @@
                   "fr/install/node",
                   "fr/install/node-compatibility",
                   "fr/install/bun",
-                  "fr/install/bun-compatibility",
                   "fr/install/standalone",
                   "fr/install/nix"
                 ]
@@ -20332,7 +20327,6 @@
                   "hi/install/node",
                   "hi/install/node-compatibility",
                   "hi/install/bun",
-                  "hi/install/bun-compatibility",
                   "hi/install/standalone",
                   "hi/install/nix"
                 ]
@@ -22352,7 +22346,6 @@
                   "ar/install/node",
                   "ar/install/node-compatibility",
                   "ar/install/bun",
-                  "ar/install/bun-compatibility",
                   "ar/install/standalone",
                   "ar/install/nix"
                 ]
@@ -24372,7 +24365,6 @@
                   "it/install/node",
                   "it/install/node-compatibility",
                   "it/install/bun",
-                  "it/install/bun-compatibility",
                   "it/install/standalone",
                   "it/install/nix"
                 ]
@@ -26392,7 +26384,6 @@
                   "vi/install/node",
                   "vi/install/node-compatibility",
                   "vi/install/bun",
-                  "vi/install/bun-compatibility",
                   "vi/install/standalone",
                   "vi/install/nix"
                 ]
@@ -28412,7 +28403,6 @@
                   "nl/install/node",
                   "nl/install/node-compatibility",
                   "nl/install/bun",
-                  "nl/install/bun-compatibility",
                   "nl/install/standalone",
                   "nl/install/nix"
                 ]
@@ -30432,7 +30422,6 @@
                   "fa/install/node",
                   "fa/install/node-compatibility",
                   "fa/install/bun",
-                  "fa/install/bun-compatibility",
                   "fa/install/standalone",
                   "fa/install/nix"
                 ]
@@ -32452,7 +32441,6 @@
                   "tr/install/node",
                   "tr/install/node-compatibility",
                   "tr/install/bun",
-                  "tr/install/bun-compatibility",
                   "tr/install/standalone",
                   "tr/install/nix"
                 ]
@@ -34472,7 +34460,6 @@
                   "uk/install/node",
                   "uk/install/node-compatibility",
                   "uk/install/bun",
-                  "uk/install/bun-compatibility",
                   "uk/install/standalone",
                   "uk/install/nix"
                 ]
@@ -36492,7 +36479,6 @@
                   "id/install/node",
                   "id/install/node-compatibility",
                   "id/install/bun",
-                  "id/install/bun-compatibility",
                   "id/install/standalone",
                   "id/install/nix"
                 ]
@@ -38512,7 +38498,6 @@
                   "pl/install/node",
                   "pl/install/node-compatibility",
                   "pl/install/bun",
-                  "pl/install/bun-compatibility",
                   "pl/install/standalone",
                   "pl/install/nix"
                 ]
@@ -40532,7 +40517,6 @@
                   "th/install/node",
                   "th/install/node-compatibility",
                   "th/install/bun",
-                  "th/install/bun-compatibility",
                   "th/install/standalone",
                   "th/install/nix"
                 ]
@@ -42552,7 +42536,6 @@
                   "ru/install/node",
                   "ru/install/node-compatibility",
                   "ru/install/bun",
-                  "ru/install/bun-compatibility",
                   "ru/install/standalone",
                   "ru/install/nix"
                 ]
@@ -44572,7 +44555,6 @@
                   "sv/install/node",
                   "sv/install/node-compatibility",
                   "sv/install/bun",
-                  "sv/install/bun-compatibility",
                   "sv/install/standalone",
                   "sv/install/nix"
                 ]
