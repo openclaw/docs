@@ -11420,6 +11420,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Other narrow channel subpaths
   - H3: Show how a run ended
   - H3: Reply to the current message
+  - H2: Bot settings
 
 ## plugins/sdk-channel-plugins/status-and-media.md
 
