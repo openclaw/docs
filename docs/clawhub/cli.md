@@ -242,6 +242,7 @@ A completed replacement stays installed if deleting its old backup fails. The le
 - Pinned skills are never updated by `--force`.
 - `update <skill>` fails fast for pinned skills and tells you to run `clawhub unpin <skill>` first.
 - `update --all` skips pinned slugs and prints a summary of what stayed frozen.
+- Exits with code 1 when ClawHub blocks an update or no version is found.
 
 ### `skill publish <path>`
 
@@ -356,7 +357,7 @@ clawhub scan download @scope/demo --version 2.0.0 --kind plugin --output report.
 #### GitHub Actions
 
 ClawHub ships an official reusable workflow at
-[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/415d2f5c5d51908cf04eb906306e74fa8f2d92be/.github/workflows/skill-publish.yml)
+[`/.github/workflows/skill-publish.yml`](https://github.com/openclaw/clawhub/blob/3c36cbe45d82b981a1d1346a27b9a87966423cdb/.github/workflows/skill-publish.yml)
 for skill repos and catalog repos.
 
 Typical catalog setup:
@@ -963,7 +964,7 @@ Notes:
 #### GitHub Actions
 
 ClawHub also ships an official reusable workflow at
-[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/415d2f5c5d51908cf04eb906306e74fa8f2d92be/.github/workflows/package-publish.yml)
+[`/.github/workflows/package-publish.yml`](https://github.com/openclaw/clawhub/blob/3c36cbe45d82b981a1d1346a27b9a87966423cdb/.github/workflows/package-publish.yml)
 for plugin repos.
 
 Typical caller setup:
