@@ -14843,6 +14843,30 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Security and Privacy
   - H2: Other Bug Fixes
 
+## releases/2026.12.18.md
+
+- Route: /releases/2026.12.18
+- Headings:
+  - H1: OpenClaw v2026.12.18
+  - H2: Highlights
+  - H3: Use Claude Opus 5.6 and Sonnet 5.6 in OpenClaw
+  - H3: Revamped side questions with /btw and /side
+  - H3: Get more useful updates from your automations
+  - H2: Installation and Onboarding
+  - H2: Web UI
+  - H2: Updates and Maintenance
+  - H2: Messaging
+  - H2: Memory
+  - H2: Skills
+  - H2: Native Apps
+  - H2: Models and Providers
+  - H2: Automations and Scheduling
+  - H2: Browser and Computer Use
+  - H2: Plugins and Integrations
+  - H2: Security and Privacy
+  - H2: Other QOL Improvements
+  - H2: Other Bug Fixes
+
 ## releases/2026.12.2.md
 
 - Route: /releases/2026.12.2
