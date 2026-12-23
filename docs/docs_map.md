@@ -9594,6 +9594,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Config and secret fields
   - H3: Manifest and package.json fields
   - H2: Top-level field reference
+  - H3: Service links
   - H3: Auth aliases
   - H3: Exclusive slots
   - H3: Live provider catalogs
