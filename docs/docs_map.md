@@ -8865,6 +8865,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Run Codex on a paired device
   - H3: Launch approval
+  - H3: Native execution permissions
   - H3: Limits
   - H2: Run Codex on a cloud worker
 
