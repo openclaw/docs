@@ -7523,6 +7523,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Headless node updates
   - H3: Update a node now
+  - H3: Update a node by hand
   - H3: When a node update does not apply
   - H2: Auto-updater
   - H3: Choose an automatic-update schedule
