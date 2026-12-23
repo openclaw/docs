@@ -2910,6 +2910,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: First-run instructions
   - H3: Bundled skills and scripts
   - H3: Agent settings
+  - H4: Advanced: tool policy
   - H3: Welcome description and conversation starters
   - H3: Rejected keys
   - H2: Remove the agent
