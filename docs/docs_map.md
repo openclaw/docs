@@ -12757,6 +12757,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Prerequisites
   - H2: Authenticate
   - H2: Configure the Gateway
+  - H3: Audio transcription
   - H3: Environment variables
   - H2: Verify and chat
   - H2: Troubleshooting
