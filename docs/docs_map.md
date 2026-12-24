@@ -4848,6 +4848,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: agents.defaults.contextInjection
   - H2: agents.defaults.bootstrapMaxChars
   - H2: agents.defaults.bootstrapTotalMaxChars
+  - H2: `agents.entries.*.sharedAgentsDir`
   - H2: `agents.entries.*.sharedUserDir`
   - H2: Per-agent bootstrap profile overrides
   - H2: Bootstrap truncation notice
