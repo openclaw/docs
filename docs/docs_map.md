@@ -5662,6 +5662,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/opentelemetry/privacy-and-trace-context
 - Headings:
   - H2: Continue an upstream WebSocket trace
+  - H2: MCP tool calls
   - H2: Control UI browser telemetry
   - H2: Privacy and content capture
   - H2: Session identity
