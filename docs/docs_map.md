@@ -5072,6 +5072,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Provider connection and auth
   - H3: Request transport overrides
   - H3: Model catalog entries
+  - H3: Model prices
   - H3: Custom provider capability declarations
   - H3: Amazon Bedrock discovery
   - H2: Image support during onboarding
