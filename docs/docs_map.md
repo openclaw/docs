@@ -12466,6 +12466,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Thinking defaults
   - H3: Tool calls and retained thinking
   - H2: Live model discovery
+  - H2: Streaming output for Claude 5 models
   - H2: Safety refusal fallback
   - H2: Prompt caching
   - H2: Claude sessions across computers
