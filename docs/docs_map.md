@@ -6405,6 +6405,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: mDNS/Bonjour discovery
   - H3: Gateway WebSocket auth
   - H4: Rotate the token or password
+  - H4: Stop running work
   - H3: Tailscale Serve identity headers
   - H3: HTTP API credentials
   - H3: Reverse proxy configuration
