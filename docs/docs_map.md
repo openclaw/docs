@@ -2355,6 +2355,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Stdio transport
   - H2: SSE / HTTP transport
   - H2: Streamable HTTP transport
+  - H3: Long-running jobs
   - H2: OAuth workflow
   - H3: If the browser is on another device
   - H3: Sign-in problems
