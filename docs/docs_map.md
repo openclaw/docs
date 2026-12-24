@@ -4412,6 +4412,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Decision receipts
   - H2: Privacy model
   - H2: Coverage and proof limits
+  - H2: Detecting audit degradation
+  - H3: Count queue dispositions, not database rows
+  - H3: Backlog and uncertainty
   - H2: Storage, retention, and migration
   - H2: Querying
   - H2: Maintainer invariants
@@ -5649,6 +5652,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Harness lifecycle
   - H3: Tool execution and loop detection
   - H3: Exec
+  - H3: Audit health
   - H3: Diagnostics internals (memory, payloads, exporter health)
 
 ## gateway/opentelemetry/privacy-and-trace-context.md
@@ -5824,6 +5828,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Quick start
   - H2: Key metrics
+  - H3: Audit health
   - H3: Sessions and active work
   - H3: Model calls
   - H3: Runtime identity
