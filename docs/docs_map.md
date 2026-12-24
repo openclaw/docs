@@ -16013,6 +16013,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /tools/brave-search
 - Headings:
+  - H2: Install plugin
   - H2: Get an API key
   - H2: Config example
   - H2: Tool parameters
