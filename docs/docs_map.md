@@ -11710,6 +11710,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /plugins/sdk-migration/removed-surfaces
 - Headings:
   - H2: Removed compatibility surfaces
+  - H3: Workspace memory cutover
   - H3: Channel, config, and infrastructure compatibility facades
   - H3: Command, Discord, and Telegram account facades
   - H3: Codex app-server extension factories
