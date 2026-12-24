@@ -6060,6 +6060,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: The core idea
   - H2: Topology options
   - H2: OpenClaw ID alongside existing access
+  - H3: Set up OpenClaw ID over SSH
   - H3: Build the transport in a source checkout
   - H2: Command flow (what runs where)
   - H2: SSH tunnel (CLI + tools)
