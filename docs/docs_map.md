@@ -3871,6 +3871,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Mentioning people
   - H3: Mentions that grant membership
   - H3: Invite someone new from a mention
+  - H2: Lowering someone's role
   - H2: Mentions tab
   - H2: Agent-spawned sessions
   - H2: Profiles on single-user Gateways
