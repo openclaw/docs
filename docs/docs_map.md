@@ -13609,6 +13609,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Upgrade and rollback rules
   - H3: Upgrades from early layouts
   - H2: Version notes
+  - H3: Agent schema 49
   - H3: Agent schema 48
   - H3: Agent schema 46
   - H3: Agent schema 45
