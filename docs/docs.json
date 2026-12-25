@@ -3959,6 +3959,7 @@
                 "group": "Release notes",
                 "pages": [
                   "releases/index",
+                  "releases/2026.12.21",
                   "releases/2026.12.20",
                   "releases/2026.12.19",
                   "releases/2026.12.18",
@@ -5982,6 +5983,7 @@
                 "group": "发布说明",
                 "pages": [
                   "zh-CN/releases/index",
+                  "zh-CN/releases/2026.12.21",
                   "zh-CN/releases/2026.12.20",
                   "zh-CN/releases/2026.12.19",
                   "zh-CN/releases/2026.12.18",
@@ -8005,6 +8007,7 @@
                 "group": "版本資訊",
                 "pages": [
                   "zh-TW/releases/index",
+                  "zh-TW/releases/2026.12.21",
                   "zh-TW/releases/2026.12.20",
                   "zh-TW/releases/2026.12.19",
                   "zh-TW/releases/2026.12.18",
@@ -10028,6 +10031,7 @@
                 "group": "Release notes",
                 "pages": [
                   "ja-JP/releases/index",
+                  "ja-JP/releases/2026.12.21",
                   "ja-JP/releases/2026.12.20",
                   "ja-JP/releases/2026.12.19",
                   "ja-JP/releases/2026.12.18",
@@ -12051,6 +12055,7 @@
                 "group": "Release notes",
                 "pages": [
                   "es/releases/index",
+                  "es/releases/2026.12.21",
                   "es/releases/2026.12.20",
                   "es/releases/2026.12.19",
                   "es/releases/2026.12.18",
@@ -14074,6 +14079,7 @@
                 "group": "Release notes",
                 "pages": [
                   "pt-BR/releases/index",
+                  "pt-BR/releases/2026.12.21",
                   "pt-BR/releases/2026.12.20",
                   "pt-BR/releases/2026.12.19",
                   "pt-BR/releases/2026.12.18",
@@ -16097,6 +16103,7 @@
                 "group": "Release notes",
                 "pages": [
                   "ko/releases/index",
+                  "ko/releases/2026.12.21",
                   "ko/releases/2026.12.20",
                   "ko/releases/2026.12.19",
                   "ko/releases/2026.12.18",
@@ -18120,6 +18127,7 @@
                 "group": "Release notes",
                 "pages": [
                   "de/releases/index",
+                  "de/releases/2026.12.21",
                   "de/releases/2026.12.20",
                   "de/releases/2026.12.19",
                   "de/releases/2026.12.18",
@@ -20143,6 +20151,7 @@
                 "group": "Release notes",
                 "pages": [
                   "fr/releases/index",
+                  "fr/releases/2026.12.21",
                   "fr/releases/2026.12.20",
                   "fr/releases/2026.12.19",
                   "fr/releases/2026.12.18",
@@ -22166,6 +22175,7 @@
                 "group": "Release notes",
                 "pages": [
                   "hi/releases/index",
+                  "hi/releases/2026.12.21",
                   "hi/releases/2026.12.20",
                   "hi/releases/2026.12.19",
                   "hi/releases/2026.12.18",
@@ -24189,6 +24199,7 @@
                 "group": "Release notes",
                 "pages": [
                   "ar/releases/index",
+                  "ar/releases/2026.12.21",
                   "ar/releases/2026.12.20",
                   "ar/releases/2026.12.19",
                   "ar/releases/2026.12.18",
@@ -26212,6 +26223,7 @@
                 "group": "Release notes",
                 "pages": [
                   "it/releases/index",
+                  "it/releases/2026.12.21",
                   "it/releases/2026.12.20",
                   "it/releases/2026.12.19",
                   "it/releases/2026.12.18",
@@ -28235,6 +28247,7 @@
                 "group": "Release notes",
                 "pages": [
                   "vi/releases/index",
+                  "vi/releases/2026.12.21",
                   "vi/releases/2026.12.20",
                   "vi/releases/2026.12.19",
                   "vi/releases/2026.12.18",
@@ -30258,6 +30271,7 @@
                 "group": "Release notes",
                 "pages": [
                   "nl/releases/index",
+                  "nl/releases/2026.12.21",
                   "nl/releases/2026.12.20",
                   "nl/releases/2026.12.19",
                   "nl/releases/2026.12.18",
@@ -32281,6 +32295,7 @@
                 "group": "Release notes",
                 "pages": [
                   "fa/releases/index",
+                  "fa/releases/2026.12.21",
                   "fa/releases/2026.12.20",
                   "fa/releases/2026.12.19",
                   "fa/releases/2026.12.18",
@@ -34304,6 +34319,7 @@
                 "group": "Sürüm notları",
                 "pages": [
                   "tr/releases/index",
+                  "tr/releases/2026.12.21",
                   "tr/releases/2026.12.20",
                   "tr/releases/2026.12.19",
                   "tr/releases/2026.12.18",
@@ -36327,6 +36343,7 @@
                 "group": "Release notes",
                 "pages": [
                   "uk/releases/index",
+                  "uk/releases/2026.12.21",
                   "uk/releases/2026.12.20",
                   "uk/releases/2026.12.19",
                   "uk/releases/2026.12.18",
@@ -38350,6 +38367,7 @@
                 "group": "Release notes",
                 "pages": [
                   "id/releases/index",
+                  "id/releases/2026.12.21",
                   "id/releases/2026.12.20",
                   "id/releases/2026.12.19",
                   "id/releases/2026.12.18",
@@ -40373,6 +40391,7 @@
                 "group": "Release notes",
                 "pages": [
                   "pl/releases/index",
+                  "pl/releases/2026.12.21",
                   "pl/releases/2026.12.20",
                   "pl/releases/2026.12.19",
                   "pl/releases/2026.12.18",
@@ -42396,6 +42415,7 @@
                 "group": "Release notes",
                 "pages": [
                   "th/releases/index",
+                  "th/releases/2026.12.21",
                   "th/releases/2026.12.20",
                   "th/releases/2026.12.19",
                   "th/releases/2026.12.18",
@@ -44419,6 +44439,7 @@
                 "group": "Release notes",
                 "pages": [
                   "ru/releases/index",
+                  "ru/releases/2026.12.21",
                   "ru/releases/2026.12.20",
                   "ru/releases/2026.12.19",
                   "ru/releases/2026.12.18",
@@ -46442,6 +46463,7 @@
                 "group": "Versionsinformation",
                 "pages": [
                   "sv/releases/index",
+                  "sv/releases/2026.12.21",
                   "sv/releases/2026.12.20",
                   "sv/releases/2026.12.19",
                   "sv/releases/2026.12.18",
