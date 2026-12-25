@@ -16605,6 +16605,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Send files with message
   - H3: Save channel messages to a file
   - H3: Inspect images
+  - H3: Listen to a local recording
   - H2: Large tool results
   - H2: Troubleshoot missing tools
   - H2: Related
