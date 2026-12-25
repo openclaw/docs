@@ -24,6 +24,7 @@ import { chromeStringsForLocale } from "./chrome-strings.mjs";
 import { createMarkdownRenderer, renderMdxish, copyControlContent, escapeHtml, escapeAttr } from "./mdx-ish.mjs";
 import { createRenderCache } from "./render-cache.mjs";
 import { editSourceUrlForPage, frontmatterSourcePath, readSourceMetadata } from "./edit-source.mjs";
+import { readReleaseSource, releaseSourceUrlForPage } from "./release-source.mjs";
 import { elementsFixture } from "./elements-fixture.mjs";
 import { parseFrontmatter } from "../../.openclaw-sync/lib/docs-markdown.mjs";
 import { renderPageOgCards, renderOgPng } from "./og-cards.mjs";
@@ -106,6 +107,9 @@ const allPages = [...collectPages(locales), ...(includeElementsFixture ? [elemen
 const allPageByKey = new Map(allPages.map((page) => [pageKey(page.locale, page.slug), page]));
 const announcement = latestReleaseAnnouncement(allPages);
 const announcedReleasePage = announcement?.page ?? null;
+// Publishing sets this; local builds and previews stay offline.
+const releaseSource = announcement && process.env.DOCS_SITE_RELEASE_LINKS === "1"
+  ? readReleaseSource("openclaw/openclaw", announcement.version) : null;
 const patchReleases = patchReleaseSlugs(allPages);
 let pages = allPages;
 let pageByKey = new Map(pages.map((page) => [pageKey(page.locale, page.slug), page]));
@@ -772,9 +776,11 @@ function pager(prev, next) {
 function pageFeedback(page) {
   const editUrl = editSourceUrlForPage(page, sourceMetadata);
   const editLink = editUrl ? `<a href="${escapeAttr(editUrl)}">Edit source</a>` : "";
+  const releaseUrl = releaseSourceUrlForPage(page, sourceMetadata, releaseSource);
+  const releaseLink = releaseUrl ? `<a href="${escapeAttr(releaseUrl)}">v${escapeHtml(releaseSource.version)} version</a>` : "";
   const pagePath = pageRoute(page);
   const canonicalUrl = `${docsOrigin()}${pagePath}`;
-  return `<section class="page-feedback" aria-label="Page feedback" data-feedback-path="${escapeAttr(pagePath)}" data-feedback-url="${escapeAttr(canonicalUrl)}" data-feedback-repo="${escapeAttr(feedbackIssueRepository)}"><div class="page-feedback-prompt"><span>Was this useful?</span><button class="oc-action oc-action-ghost" type="button" data-feedback-value="yes" aria-pressed="false">Yes</button><button class="oc-action oc-action-ghost" type="button" data-feedback-value="no" aria-pressed="false">No</button><output data-feedback-result></output></div><nav class="page-feedback-links" aria-label="Page source and issue">${editLink}<a href="${escapeAttr(raiseIssueUrl(page))}">Raise issue</a></nav><div class="page-feedback-composer" data-feedback-composer hidden><textarea data-feedback-detail rows="3" placeholder="What were you looking for?" aria-label="What was missing?"></textarea><button class="oc-action oc-action-secondary page-feedback-submit" data-feedback-issue-link type="button">${icon("github")}<span>Open issue</span></button></div></section>`;
+  return `<section class="page-feedback" aria-label="Page feedback" data-feedback-path="${escapeAttr(pagePath)}" data-feedback-url="${escapeAttr(canonicalUrl)}" data-feedback-repo="${escapeAttr(feedbackIssueRepository)}"><div class="page-feedback-prompt"><span>Was this useful?</span><button class="oc-action oc-action-ghost" type="button" data-feedback-value="yes" aria-pressed="false">Yes</button><button class="oc-action oc-action-ghost" type="button" data-feedback-value="no" aria-pressed="false">No</button><output data-feedback-result></output></div><nav class="page-feedback-links" aria-label="Page source and issue">${editLink}${releaseLink}<a href="${escapeAttr(raiseIssueUrl(page))}">Raise issue</a></nav><div class="page-feedback-composer" data-feedback-composer hidden><textarea data-feedback-detail rows="3" placeholder="What were you looking for?" aria-label="What was missing?"></textarea><button class="oc-action oc-action-secondary page-feedback-submit" data-feedback-issue-link type="button">${icon("github")}<span>Open issue</span></button></div></section>`;
 }
 
 function raiseIssueUrl(page) {
