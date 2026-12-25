@@ -8719,6 +8719,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Background commands
   - H2: Attachments and remote workspaces
   - H2: Threads and recovery
+  - H3: Restore an archived thread
   - H3: Diagnostics
   - H2: Stop and cancellation
   - H2: Native subagents
