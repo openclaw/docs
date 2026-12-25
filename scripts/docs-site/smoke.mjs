@@ -998,6 +998,7 @@ function assertEditSourceLinks() {
   const htmlFiles = walkHtml(site);
   let checked = 0;
   let missingEdit = 0;
+  let releaseLinks = 0;
   for (const file of htmlFiles) {
     const rel = path.relative(site, file).replaceAll(path.sep, "/");
     const html = fs.readFileSync(file, "utf8");
@@ -1030,7 +1031,13 @@ function assertEditSourceLinks() {
     if (actual !== expected) {
       throw new Error(`${rel}: edit source link ${actual || "(missing)"} should be ${expected}`);
     }
+    const [, releaseUrl, version] = editSurface.match(/<a href="([^"]+)">v([\d.]+) version<\/a>/u) ?? [];
+    if (releaseUrl && releaseUrl !== expected.replace("/edit/main/", `/blob/v${version}/`)) {
+      throw new Error(`${rel}: release link ${releaseUrl} does not match its source page`);
+    }
+    if (releaseUrl) releaseLinks += 1;
   }
+  if (releaseLinks) console.log(`release links: ${releaseLinks} of ${checked} pages`);
 
   if (checked < 100) {
     throw new Error(`edit source audit: expected many rendered page tools, checked ${checked}`);
