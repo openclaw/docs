@@ -13680,6 +13680,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Update installation control
   - H3: Managed worktree acceleration templates
   - H3: Conversation environments
+  - H3: Guest worker tickets
   - H3: Cloud repository workspaces
   - H2: Sandbox runtime reservations
   - H2: Package-publication recovery receipt
