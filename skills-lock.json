@@ -1,41 +1,53 @@
 {
-  "version": 1,
   "skills": {
     "openclaw-brand": {
-      "source": "openclaw/carapace",
-      "sourceType": "github",
+      "commit": "e00b00baa81ce88840300192342dcc306732d669",
+      "computedHash": "ce093f99f06accfcb12ae72f1a10e9979e82f8f32c2359292243a41fa45f1715",
+      "installMode": "copy",
       "skillPath": "openclaw-brand/SKILL.md",
-      "computedHash": "8441e00c4769cef229a8ff7c265b5a9d0a23038af1d6c5b77143bd6d1c785bdc"
+      "source": "openclaw/carapace",
+      "sourceType": "github"
     },
     "openclaw-carapace": {
-      "source": "openclaw/carapace",
-      "sourceType": "github",
+      "commit": "e00b00baa81ce88840300192342dcc306732d669",
+      "computedHash": "208b7f04d2e0291d5b81a21283b2aec1f9c70640830609019e96d1b416ab8aae",
+      "installMode": "copy",
       "skillPath": "openclaw-carapace/SKILL.md",
-      "computedHash": "8a166ff9adff545f104ef4eaedbff1a9cca009c687d72bed6be57006430e22c4"
+      "source": "openclaw/carapace",
+      "sourceType": "github"
     },
     "openclaw-design": {
-      "source": "openclaw/carapace",
-      "sourceType": "github",
+      "commit": "e00b00baa81ce88840300192342dcc306732d669",
+      "computedHash": "9116d58817cacc8657a5e5920d550ca8737aae09a65c5c236246133e837d3875",
+      "installMode": "copy",
       "skillPath": "openclaw-design/SKILL.md",
-      "computedHash": "54fa71758384c29b72850f71d6895e0ce72d5a0542a554f3cf290865dbfd0eb7"
+      "source": "openclaw/carapace",
+      "sourceType": "github"
     },
     "openclaw-design-audit": {
-      "source": "openclaw/carapace",
-      "sourceType": "github",
+      "commit": "e00b00baa81ce88840300192342dcc306732d669",
+      "computedHash": "632eeba602a7ff4a343ea04e543fbb3f9f03eb03f5bbaeccaae3f8664f69e22d",
+      "installMode": "copy",
       "skillPath": "openclaw-design-audit/SKILL.md",
-      "computedHash": "ca06339ee148367d0da17af2bf517862239d6bdbc6a9af4c404bf3b6878a4335"
+      "source": "openclaw/carapace",
+      "sourceType": "github"
     },
     "openclaw-design-system": {
-      "source": "openclaw/carapace",
-      "sourceType": "github",
+      "commit": "e00b00baa81ce88840300192342dcc306732d669",
+      "computedHash": "a1e78e460bcd0549ee26c50395c760ffe507401e7755936e59bb0b6eb72db6d6",
+      "installMode": "copy",
       "skillPath": "openclaw-design-system/SKILL.md",
-      "computedHash": "dc4918ee3c8e057c4e21d034793f18bd7255d17d7c2734cdb1f7012030d1b405"
+      "source": "openclaw/carapace",
+      "sourceType": "github"
     },
     "openclaw-marketing-pages": {
-      "source": "openclaw/carapace",
-      "sourceType": "github",
+      "commit": "e00b00baa81ce88840300192342dcc306732d669",
+      "computedHash": "e0591c6d3bc818c8d53719fd44138e490297bf79a444ce3f0d152361d8098fef",
+      "installMode": "copy",
       "skillPath": "openclaw-marketing-pages/SKILL.md",
-      "computedHash": "7da44d258d5a1e87b26535effa13cf20931fd04a884fd95225a4ff603932ef84"
+      "source": "openclaw/carapace",
+      "sourceType": "github"
     }
-  }
+  },
+  "version": 2
 }
