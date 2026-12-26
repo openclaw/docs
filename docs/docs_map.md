@@ -4099,6 +4099,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Telegram
   - H3: Durable outbound delivery
   - H2: Model requests
+  - H3: When the computer goes offline
   - H3: What happens to finished work
   - H2: Managed Git operations
   - H2: Configuration
