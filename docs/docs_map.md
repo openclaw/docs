@@ -107,6 +107,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: CLI examples
   - H2: Managing jobs
   - H3: Conversational management
+  - H3: When plans change
   - H3: CLI management
   - H3: Run timing and one-shots
   - H3: Run history
