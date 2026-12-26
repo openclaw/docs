@@ -17700,6 +17700,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Tool output
   - H2: Image previews
   - H2: Terminal colors
+  - H2: Screen reader mode
   - H2: Options
   - H2: Troubleshooting
   - H2: Related
