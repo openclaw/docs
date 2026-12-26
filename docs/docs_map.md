@@ -13387,6 +13387,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Getting started
   - H2: Supported modes and models
+  - H2: Recovering a finished video
   - H2: Advanced configuration
   - H2: Related
 
