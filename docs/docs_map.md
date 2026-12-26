@@ -9490,6 +9490,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: The Notion plugin
   - H3: The Slack plugin
   - H2: Start a scribe
+  - H3: Keep caught up
   - H3: Example run message
   - H2: After updating OpenClaw
   - H3: Upgrade an earlier automation
