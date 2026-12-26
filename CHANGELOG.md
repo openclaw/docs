@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Link each page to its copy in the latest stable release, so readers on a release can check settings that the site documents from `main`.
+
 - Update the HTML parser's `domutils` dependency to 4.1.2, which fixes denial-of-service problems with deeply nested pages.
 
 - Reject blank preview, translation and R2 selectors before work starts. Make script help side-effect free and fix the Onboarding link in local previews.

@@ -75,6 +75,6 @@ function normalizeRepositorySlug(value, fallback) {
   return /^[^/\s]+\/[^/\s]+$/u.test(slug) ? slug : fallback;
 }
 
-function encodePath(value) {
+export function encodePath(value) {
   return String(value).split("/").map(encodeURIComponent).join("/");
 }

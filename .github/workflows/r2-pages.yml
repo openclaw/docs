@@ -238,6 +238,7 @@ jobs:
           DOCS_SOURCE_REPO_DIR: source
           DOCS_SOURCE_REPO_URL: https://github.com/${{ steps.source-meta.outputs.repository }}
           DOCS_SOURCE_SHA: ${{ steps.source-meta.outputs.sha }}
+          DOCS_SITE_RELEASE_LINKS: "1"
         run: |
           if [ "${{ steps.artifact-scope.outputs.scope }}" = "shell" ]; then
             npm run docs:build:r2:shell
