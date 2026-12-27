@@ -13815,6 +13815,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Warm compaction requests
   - H2: Idle keep-warm
   - H3: Idle summary
+  - H3: Summary before the limit
+  - H3: When background summaries are off
   - H2: Primary knobs
   - H3: cacheRetention
   - H3: contextPruning.mode: "cache-ttl"
