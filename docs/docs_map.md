@@ -12587,6 +12587,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Getting started
   - H2: Model discovery
   - H2: Chat speed
+  - H2: Reply length
   - H2: Utility model
   - H2: Decision models
   - H2: Text embeddings for memory
