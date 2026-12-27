@@ -6318,6 +6318,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Set allowed hosts
   - H3: Configuration
   - H3: Traffic allowlist
+  - H3: Run a command without the proxy
   - H3: Limits
   - H3: Troubleshooting
   - H2: Job-scoped setup grants
