@@ -13673,6 +13673,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Database layout
   - H3: Local daemon service intent
+  - H4: Damaged service database
   - H3: Retired Tasks and TaskFlow rows
   - H3: Transcript and memory payloads
   - H3: Durable background processes
