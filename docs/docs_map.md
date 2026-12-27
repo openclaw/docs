@@ -2830,6 +2830,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Test cleanup on a copy
   - H2: Compact a session
   - H3: sessions.compact RPC
+  - H2: Force-kill a stuck session
+  - H3: Force-kill without the CLI
   - H2: Related
 
 ## cli/setup.md
