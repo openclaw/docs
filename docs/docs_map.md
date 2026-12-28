@@ -5536,6 +5536,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Rescue-bot quickstart
   - H3: Updating with a rescue bot
   - H2: General multi-gateway setup
+  - H3: Give a profile its own installation
   - H2: Isolation checklist
   - H2: Port mapping (derived)
   - H2: Browser ports
