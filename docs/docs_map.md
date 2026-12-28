@@ -3089,7 +3089,6 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Dev checkouts built between 2026-11-17 and 2026-11-19
   - H2: Inspect FreeBSD service discovery
   - H2: Support diagnostics
-  - H2: Related
 
 ## cli/users.md
 
