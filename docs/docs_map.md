@@ -12767,6 +12767,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Sign in
   - H2: Choose a model
+  - H2: Switch Google accounts
   - H2: Plan and Gemini API key together
   - H2: Signing in from another computer
   - H2: Check your allowance
