@@ -7827,6 +7827,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: SSH machines
   - H3: Allow agents to use SSH machines
   - H3: Command approval on SSH machines
+  - H3: Sign in with a password or private key
   - H2: Channel and subagent context
   - H2: Invoking commands
   - H2: Codex sessions on a node
