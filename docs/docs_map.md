@@ -17697,6 +17697,18 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: A mention is missing or produces no browser alert
   - H2: Related
 
+## web/remote-access.md
+
+- Route: /web/remote-access
+- Headings:
+  - H2: Approve a request
+  - H2: Add a device
+  - H2: Invite someone
+  - H2: Change or remove someone's access
+  - H2: Remove a device
+  - H2: If something is wrong
+  - H2: Related
+
 ## web/tui.md
 
 - Route: /web/tui
