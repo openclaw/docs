@@ -6174,6 +6174,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Container user
   - H3: Shell environment
   - H3: Docker daemon
+  - H4: AppArmor blocks sandbox startup
   - H3: Sandboxed browser
 
 ## gateway/sandboxing/images-and-setup.md
