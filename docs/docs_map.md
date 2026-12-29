@@ -2064,6 +2064,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /cli/doctor/running
 - Headings:
   - H2: Postures
+  - H3: Fresh installs
   - H3: Exit codes
   - H3: Interactive runs
   - H3: Repair runs
