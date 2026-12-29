@@ -108,8 +108,8 @@ const allPageByKey = new Map(allPages.map((page) => [pageKey(page.locale, page.s
 const announcement = latestReleaseAnnouncement(allPages);
 const announcedReleasePage = announcement?.page ?? null;
 // Publishing sets this; local builds and previews stay offline.
-const releaseSource = announcement && process.env.DOCS_SITE_RELEASE_LINKS === "1"
-  ? readReleaseSource("openclaw/openclaw", announcement.version) : null;
+const releaseSource = process.env.DOCS_SITE_RELEASE_LINKS === "1"
+  ? await readReleaseSource("openclaw/openclaw") : null;
 const patchReleases = patchReleaseSlugs(allPages);
 let pages = allPages;
 let pageByKey = new Map(pages.map((page) => [pageKey(page.locale, page.slug), page]));

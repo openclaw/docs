@@ -1031,7 +1031,7 @@ function assertEditSourceLinks() {
     if (actual !== expected) {
       throw new Error(`${rel}: edit source link ${actual || "(missing)"} should be ${expected}`);
     }
-    const [, releaseUrl, version] = editSurface.match(/<a href="([^"]+)">v([\d.]+) version<\/a>/u) ?? [];
+    const [, releaseUrl, version] = editSurface.match(/<a href="([^"]+)">v([\d.]+(?:-\d+)?) version<\/a>/u) ?? [];
     if (releaseUrl && releaseUrl !== expected.replace("/edit/main/", `/blob/v${version}/`)) {
       throw new Error(`${rel}: release link ${releaseUrl} does not match its source page`);
     }

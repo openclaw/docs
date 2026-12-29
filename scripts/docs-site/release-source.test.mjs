@@ -29,19 +29,28 @@ const gitUrl = (target) => ({
   GIT_CONFIG_KEY_0: `url.${target}.insteadOf`, GIT_CONFIG_VALUE_0: "https://github.com/openclaw/openclaw",
 });
 
-function site(t) {
+function site(t, noteVersion = version) {
   const f = fixture(t, [], {
     "guide.md": "# Guide\n",
     "added-later.md": "# Added later\n",
     "clawhub/cli.md": "# ClawHub\n",
     "fr/guide.md": "---\nx-i18n:\n  source_path: guide.md\n---\n# Guide\n",
-    [`releases/${version}.md`]: `# v${version}\n`,
+    [`releases/${noteVersion}.md`]: `# v${noteVersion}\n`,
   });
+  write(f.root, "no-network.mjs", `
+    globalThis.fetch = (url) => {
+      if (process.env.DOCS_SITE_RELEASE_LINKS !== "1" ||
+          url !== "https://api.github.com/repos/openclaw/openclaw/releases/latest") {
+        throw new Error("Unexpected outbound fetch: " + url);
+      }
+      return Response.json({ tag_name: "v${version}" });
+    };
+  `);
   return { ...f, link: (route) => fs.readFileSync(path.join(f.root, "dist/docs-site", route, "index.html"), "utf8").match(releaseLink)?.[1] };
 }
 
-test("pages link to their copy at the latest release tag only when the tag has it", (t) => {
-  const f = site(t);
+test("notes behind: eligible pages link to the newer published release", (t) => {
+  const f = site(t, "2099.9.7");
   const built = f.build(upstream(t));
   assert.equal(built.status, 0, built.stderr);
   const expected = `https://github.com/openclaw/openclaw/blob/v${version}/docs/guide.md`;
@@ -51,11 +60,16 @@ test("pages link to their copy at the latest release tag only when the tag has i
   assert.equal(f.link("clawhub/cli"), undefined);
 });
 
-test("release notes that sync before the tag publish without release links", (t) => {
-  const f = site(t);
-  const built = f.build(upstream(t, { tag: false }));
+test("notes ahead: pages still link to the published stable tag", (t) => {
+  const f = site(t, "2099.9.9");
+  const built = f.build(upstream(t));
   assert.equal(built.status, 0, built.stderr);
-  assert.equal(f.link("guide"), undefined);
+  assert.equal(f.link("guide"), `https://github.com/openclaw/openclaw/blob/v${version}/docs/guide.md`);
+});
+
+test("a missing published tag stops the build", (t) => {
+  const f = site(t);
+  assert.notEqual(f.build(upstream(t, { tag: false })).status, 0);
 });
 
 test("an unreadable source repository stops publishing but not local builds", (t) => {

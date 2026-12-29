@@ -4,12 +4,29 @@ import os from "node:os";
 import path from "node:path";
 import { editSourceTargetForPage, encodePath } from "./edit-source.mjs";
 
-// List docs/ at the release tag. Release notes can sync before the tag is
-// pushed; until then there is nothing to link to. Fetch failures throw.
-export function readReleaseSource(repository, version) {
-  const tag = `v${version}`;
+// Docs sync and release publication are independent.
+async function latestStableTag(repository) {
+  for (let attempt = 1; ; attempt += 1) {
+    try {
+      const response = await fetch(`https://api.github.com/repos/${repository}/releases/latest`, {
+        signal: AbortSignal.timeout(30_000),
+      });
+      if (!response.ok) throw new Error(`Latest release lookup failed: HTTP ${response.status}`);
+      const { tag_name: tag } = await response.json();
+      if (typeof tag !== "string" || !/^v[0-9]{4}[.][0-9]+[.][0-9]+(?:-[0-9]+)?$/u.test(tag)) {
+        throw new Error(`Unexpected stable release tag: ${tag}`);
+      }
+      return tag;
+    } catch (error) {
+      if (attempt >= 3) throw error;
+    }
+  }
+}
+
+export async function readReleaseSource(repository) {
+  const tag = await latestStableTag(repository);
+  const version = tag.slice(1);
   const url = `https://github.com/${repository}`;
-  if (!git(["ls-remote", "--tags", url, `refs/tags/${tag}`]).trim()) return null;
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "openclaw-release-source-"));
   try {
     git(["init", "--quiet", "--bare", dir]);
