@@ -16118,6 +16118,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /tools/autoreview
 - Headings:
   - H2: Enable
+  - H2: Install a sandbox skill
+  - H3: Native guest build
   - H2: Inputs and results
   - H2: Related
 
