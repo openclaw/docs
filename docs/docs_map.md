@@ -2239,6 +2239,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Status
   - H2: Upgrade remote access
   - H2: Use a recovery kit
+  - H2: After you remove a device
   - H2: Reset all remote access
   - H2: Move to new keys
   - H2: Check commands that are still running
