@@ -4,7 +4,7 @@ Install the shared [Crabbox maintainer skill](https://github.com/openclaw/agent-
 before running Crabbox proof. Use a current checkout of the
 [shared catalog](https://github.com/openclaw/agent-skills).
 If `scripts/install-skills.cjs` is missing, update the checkout or clone a new one.
-Run this command with Node.js.
+From that checkout, run this command with Node.js.
 
 ```sh
 node scripts/install-skills.cjs crabbox
