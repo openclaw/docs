@@ -11219,6 +11219,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: User-facing refusals
   - H3: Harness-owned auth bootstrap
   - H3: Native setup verification
+  - H3: Scheduled app access account
   - H3: Bound native session ownership
   - H4: Prompt projection
   - H4: Native model policy
