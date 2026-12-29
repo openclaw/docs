@@ -5179,6 +5179,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Pages in this reference set
   - H2: Session control opt-ins
+  - H2: Operation timeouts
   - H2: Related
 
 ## gateway/configuration.md
