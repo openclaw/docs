@@ -13297,6 +13297,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /providers/openrouter
 - Headings:
   - H2: Getting started
+  - H2: Start free
   - H2: Config example
   - H2: Model references
   - H2: Spending budget errors
