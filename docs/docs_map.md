@@ -12875,6 +12875,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Setup
   - H2: Video generation
+  - H2: Recovering a finished video
   - H2: Related
 
 ## providers/kilocode.md
