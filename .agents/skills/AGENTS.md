@@ -1,8 +1,10 @@
 # Shared Maintainer Skills
 
 Install the shared [Crabbox maintainer skill](https://github.com/openclaw/agent-skills/tree/main/skills/crabbox)
-before running Crabbox proof. Run this Node.js command from a retained checkout
-of the [shared catalog](https://github.com/openclaw/agent-skills).
+before running Crabbox proof. Use a current checkout of the
+[shared catalog](https://github.com/openclaw/agent-skills).
+If `scripts/install-skills.cjs` is missing, update the checkout or clone a new one.
+Run this command with Node.js.
 
 ```sh
 node scripts/install-skills.cjs crabbox
