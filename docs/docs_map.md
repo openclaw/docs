@@ -15954,6 +15954,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /start/wizard-cli-automation
 - Headings:
+  - H2: Retry a failed run
   - H2: Review required plugins
   - H2: Baseline non-interactive example
   - H2: Provider-specific examples
