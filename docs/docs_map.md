@@ -6604,6 +6604,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Request body
   - H2: Policy + routing behavior
   - H3: Tools blocked by default
+  - H3: Upgrading direct session clients
   - H3: Configured MCP tools
   - H3: Context headers
   - H2: Responses
