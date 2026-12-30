@@ -97,6 +97,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /automation/cron-jobs/how-it-works
 - Headings:
   - H2: How automations work
+  - H2: Who a job runs as
   - H2: Suggested reminders
   - H2: Promoting a repeated job into an automation
 
