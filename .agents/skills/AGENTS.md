@@ -1,24 +1,20 @@
 # Shared Maintainer Skills
 
-Install the shared [Crabbox maintainer skill](https://github.com/openclaw/agent-skills/tree/main/skills/crabbox)
-before running Crabbox proof. Use a current checkout of the
-[shared catalog](https://github.com/openclaw/agent-skills).
-If `scripts/install-skills.cjs` is missing, update the checkout or clone a new one.
-From that checkout, run this command with Node.js.
+Before running Crabbox proof, install the
+[pinned Crabbox skill](https://github.com/openclaw/crabbox/blob/6b3bbea1b6b999e440c5f945280e2a58841602f9/skills/crabbox/SKILL.md)
+with GitHub CLI.
 
 ```sh
-node scripts/install-skills.cjs crabbox
+gh skill install openclaw/crabbox skills/crabbox --pin 6b3bbea1b6b999e440c5f945280e2a58841602f9 --dir "$HOME/.agents/skills"
 ```
 
-On Windows, add `--mode copy` if symlinks are unavailable.
-Existing skill destinations are skipped; review them before explicit replacement.
+Use the agent's configured skills directory with `--dir` if it differs from the
+example. Review any existing `crabbox` installation before replacing it.
 
-Read the complete installed `~/.agents/skills/crabbox/SKILL.md` and its required
-references before use. Honor an alternate installation location configured by
-the operator. If the skill is missing, report that prerequisite.
+Read the complete installed `~/.agents/skills/crabbox/SKILL.md`, or the copy in
+the configured directory, and its required references before use. If the skill
+is missing, report that prerequisite.
 
 Repository test, platform, live-access, and approval rules still apply. Installing
 a skill grants no credentials or authority to run remote or live operations.
-Keep shared workflow changes in the catalog, rather than copying them here.
-
-Installation guidance follows [agent-skills#416](https://github.com/openclaw/agent-skills/pull/416).
+Send shared Crabbox workflow changes to [openclaw/crabbox](https://github.com/openclaw/crabbox).
