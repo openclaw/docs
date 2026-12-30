@@ -5657,6 +5657,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/opentelemetry/model-calls-and-metrics
 - Headings:
   - H2: Model-call observation units
+  - H2: Request timing
   - H2: Claude Code CLI model-call fidelity
   - H2: Exported metrics
   - H3: Gateway RPC
