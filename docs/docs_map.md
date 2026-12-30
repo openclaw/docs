@@ -11320,6 +11320,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Platform-selected history windows
   - H3: Clear only the history you used
   - H2: Agent group dispatch
+  - H2: Track the session selected for a reply
   - H2: Internal turn sources
   - H2: Receive acknowledgment policy
   - H2: Delivery settlement contract
