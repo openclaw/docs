@@ -3746,6 +3746,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Misalignment precautions
   - H2: Session overrides and live model switching
   - H3: History after a switch
+  - H3: Shortened history
   - H2: User-visible fallback notices
   - H2: Observability and failure summaries
   - H2: Related
