@@ -6913,6 +6913,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Plugin install fails with missing openclaw extensions
   - H2: Install policy blocks plugin installs or updates
   - H2: Plugin present but blocked by suspicious ownership
+  - H2: Directory is writable by group or others
+  - H3: First-run workaround
   - H2: Decision tree
   - H2: Related
 
