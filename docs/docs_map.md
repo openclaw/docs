@@ -5538,7 +5538,9 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/multiple-gateways
 - Headings:
   - H2: Rescue-bot quickstart
+  - H3: Repairing the main bot
   - H3: Updating with a rescue bot
+  - H3: If both bots share one installation
   - H2: General multi-gateway setup
   - H3: Give a profile its own installation
   - H2: Isolation checklist
