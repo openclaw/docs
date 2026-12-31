@@ -1,15 +1,15 @@
 {
   "repository": "openclaw/openclaw",
-  "sha": "8e47e8c453444e38dbe9c39763d14009e4e3d250",
+  "sha": "3af6c08eef56ab89b73e2d9888dc1e5af178dfff",
   "sources": {
     "openclaw": {
       "repository": "openclaw/openclaw",
-      "sha": "8e47e8c453444e38dbe9c39763d14009e4e3d250"
+      "sha": "3af6c08eef56ab89b73e2d9888dc1e5af178dfff"
     },
     "clawhub": {
       "repository": "openclaw/clawhub",
       "sha": "daafd468cc2b7bc8fade35b63b6ab372becc5f2d"
     }
   },
-  "syncedAt": "2026-12-31T20:48:12.016Z"
+  "syncedAt": "2026-12-31T20:50:54.968Z"
 }
