@@ -139,6 +139,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /automation/cron-jobs/schedules
 - Headings:
   - H2: Schedule types
+  - H3: Job lifetime
   - H3: Heartbeat task migration
   - H3: Monitoring policies
   - H3: Stream sources
