@@ -15065,7 +15065,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Highlights
   - H3: Find and install plugins from chat
   - H3: Undo an edit to a Knowledge page
-  - H3: Update OpenClaw’s helper on another computer
+  - H3: Find old chats more easily
   - H2: Installation and Onboarding
   - H2: Web UI
   - H2: Updates and Maintenance
