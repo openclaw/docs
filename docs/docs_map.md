@@ -16848,6 +16848,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Execution modes
   - H3: Native provider mode
   - H3: Extraction fallback mode
+  - H3: Long answers
   - H2: Config
   - H2: Output details
   - H2: Error behavior
