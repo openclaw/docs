@@ -5903,6 +5903,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Hello response
   - H3: Reusing hello feature lists on reconnect
   - H3: Attachment limits
+  - H3: Resume a photo upload
   - H3: Connection lifecycle and credentials
   - H3: Worker role and closed protocol
   - H3: Server capabilities
