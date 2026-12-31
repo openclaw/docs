@@ -6263,6 +6263,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Workspace access
   - H3: Files and Changes
   - H2: Managed project workspaces
+  - H3: When changes are saved
   - H3: What enters the sandbox
   - H3: What is saved back
   - H3: Git history in private checkouts
