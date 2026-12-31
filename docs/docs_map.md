@@ -12548,6 +12548,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/bedrock-mantle
 - Headings:
+  - H2: Install plugin
   - H2: Getting started
   - H2: Automatic model discovery
   - H3: Supported regions
@@ -12559,6 +12560,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /providers/bedrock
 - Headings:
+  - H2: Install plugin
   - H2: Getting started
   - H2: Automatic model discovery
   - H2: Quick setup (AWS path)
