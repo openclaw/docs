@@ -344,7 +344,7 @@
 .docs-layout .doc pre::-webkit-scrollbar-thumb { background: color-mix(in srgb,var(--muted) 65%,transparent); border: 2px solid transparent; border-radius: 8px; background-clip: padding-box; }
 .docs-layout .doc .oc-table-wrap { margin-block: 24px 32px; border: 0; border-radius: 0; background: transparent; box-shadow: none; }
 .docs-layout .doc .oc-table { margin: 0; background: transparent; font-size: var(--docs-detail-size); line-height: 1.6; }
-.docs-layout .doc .oc-table :is(th,td) { padding: 14px 16px; border-bottom-color: var(--docs-border); background: transparent; }
+.docs-layout .doc .oc-table :is(th,td) { padding: 14px 16px; border-bottom-color: var(--docs-border); background: transparent; overflow-wrap: break-word; word-break: normal; }
 .docs-layout .doc .oc-table th { position: static; padding-block: 0 12px; color: var(--muted); font: 600 12px/1.5 var(--oc-font-body); }
 .docs-layout .doc .oc-table td:first-child { color: var(--ink); font-weight: 600; }
 .docs-layout .doc .oc-table :is(th,td):first-child { padding-inline-start: 0; }
