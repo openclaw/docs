@@ -2292,6 +2292,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Options
   - H2: Shared Gateway RPC options
   - H2: When the Gateway is not available
+  - H2: When credentials are missing
   - H2: JSON output
   - H2: Related
 
