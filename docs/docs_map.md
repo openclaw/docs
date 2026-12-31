@@ -9974,6 +9974,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Distribution
   - H2: Surface
   - H2: Configuration
+  - H3: Native refresh launch ID
   - H2: Pi native sessions
   - H2: Related docs
 
