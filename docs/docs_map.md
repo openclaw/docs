@@ -1589,7 +1589,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 
 - Route: /channels/zalo
 - Headings:
-  - H2: Bundled plugin
+  - H2: Install
   - H2: Quick setup
   - H2: Limits
   - H2: Access control
