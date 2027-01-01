@@ -7100,6 +7100,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Prerequisites
   - H2: Containerized Gateway
+  - H3: Use a pre-built image without cloning
   - H3: Using the Control UI browser
   - H3: Prepare the host directories
   - H3: Headless bootstrap
