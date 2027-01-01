@@ -7624,6 +7624,8 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Score bands
   - H2: Surfaces
   - H2: QA evidence summary
+  - H3: Readiness by area
+  - H2: QA scorecard gaps
   - H2: Source data
 
 ## maturity/taxonomy.md
