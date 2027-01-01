@@ -16205,6 +16205,13 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Model guidance
   - H2: Related
 
+## tools/ateve.md
+
+- Route: /tools/ateve
+- Headings:
+  - H2: Search without a key
+  - H2: Use an API key
+
 ## tools/autoreview.md
 
 - Route: /tools/autoreview
