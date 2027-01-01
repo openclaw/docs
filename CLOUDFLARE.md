@@ -204,10 +204,10 @@ Keep the existing single-writer queue and stale-snapshot admission checks.
 3. Manual `pages.yml` dispatch with `deploy_worker=true` deploys the router using the workflow's pinned Wrangler version.
 4. Successful deployments dispatch `docs-live-smoke.yml`. Verify the actual upload and Worker deployment steps, not just a green workflow that skipped a stale snapshot. If a docs-only successor uploads the artifact without deploying the changed Worker, use the manual router dispatch.
 
-Local R2 build:
+Local R2 build. Without `DOCS_SITE_RELEASE_LINKS=1` an upload removes the release links from the live pages:
 
 ```sh
-npm run docs:build:r2
+DOCS_SITE_RELEASE_LINKS=1 npm run docs:build:r2
 ```
 
 Local R2 upload:
