@@ -6196,6 +6196,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Route: /gateway/sandboxing/images-and-setup
 - Headings:
   - H2: Images and setup
+  - H3: Bundled JavaScript helpers in existing sandboxes
   - H3: Packages, network, and certificates
 
 ## gateway/sandboxing/modes-scope-and-backend.md
