@@ -2180,13 +2180,8 @@
                     "pages": [
                       "install/boat",
                       "install/cloudflare",
-                      "install/daytona",
-                      "install/exe-dev",
                       "install/fly",
-                      "install/northflank",
-                      "install/railway",
-                      "install/render",
-                      "install/upstash"
+                      "install/render"
                     ]
                   },
                   {
@@ -4243,13 +4238,8 @@
                     "pages": [
                       "zh-CN/install/boat",
                       "zh-CN/install/cloudflare",
-                      "zh-CN/install/daytona",
-                      "zh-CN/install/exe-dev",
                       "zh-CN/install/fly",
-                      "zh-CN/install/northflank",
-                      "zh-CN/install/railway",
-                      "zh-CN/install/render",
-                      "zh-CN/install/upstash"
+                      "zh-CN/install/render"
                     ]
                   },
                   {
@@ -6272,13 +6262,8 @@
                     "pages": [
                       "zh-TW/install/boat",
                       "zh-TW/install/cloudflare",
-                      "zh-TW/install/daytona",
-                      "zh-TW/install/exe-dev",
                       "zh-TW/install/fly",
-                      "zh-TW/install/northflank",
-                      "zh-TW/install/railway",
-                      "zh-TW/install/render",
-                      "zh-TW/install/upstash"
+                      "zh-TW/install/render"
                     ]
                   },
                   {
@@ -8301,13 +8286,8 @@
                     "pages": [
                       "ja-JP/install/boat",
                       "ja-JP/install/cloudflare",
-                      "ja-JP/install/daytona",
-                      "ja-JP/install/exe-dev",
                       "ja-JP/install/fly",
-                      "ja-JP/install/northflank",
-                      "ja-JP/install/railway",
-                      "ja-JP/install/render",
-                      "ja-JP/install/upstash"
+                      "ja-JP/install/render"
                     ]
                   },
                   {
@@ -10330,13 +10310,8 @@
                     "pages": [
                       "es/install/boat",
                       "es/install/cloudflare",
-                      "es/install/daytona",
-                      "es/install/exe-dev",
                       "es/install/fly",
-                      "es/install/northflank",
-                      "es/install/railway",
-                      "es/install/render",
-                      "es/install/upstash"
+                      "es/install/render"
                     ]
                   },
                   {
@@ -12359,13 +12334,8 @@
                     "pages": [
                       "pt-BR/install/boat",
                       "pt-BR/install/cloudflare",
-                      "pt-BR/install/daytona",
-                      "pt-BR/install/exe-dev",
                       "pt-BR/install/fly",
-                      "pt-BR/install/northflank",
-                      "pt-BR/install/railway",
-                      "pt-BR/install/render",
-                      "pt-BR/install/upstash"
+                      "pt-BR/install/render"
                     ]
                   },
                   {
@@ -14388,13 +14358,8 @@
                     "pages": [
                       "ko/install/boat",
                       "ko/install/cloudflare",
-                      "ko/install/daytona",
-                      "ko/install/exe-dev",
                       "ko/install/fly",
-                      "ko/install/northflank",
-                      "ko/install/railway",
-                      "ko/install/render",
-                      "ko/install/upstash"
+                      "ko/install/render"
                     ]
                   },
                   {
@@ -16417,13 +16382,8 @@
                     "pages": [
                       "de/install/boat",
                       "de/install/cloudflare",
-                      "de/install/daytona",
-                      "de/install/exe-dev",
                       "de/install/fly",
-                      "de/install/northflank",
-                      "de/install/railway",
-                      "de/install/render",
-                      "de/install/upstash"
+                      "de/install/render"
                     ]
                   },
                   {
@@ -18446,13 +18406,8 @@
                     "pages": [
                       "fr/install/boat",
                       "fr/install/cloudflare",
-                      "fr/install/daytona",
-                      "fr/install/exe-dev",
                       "fr/install/fly",
-                      "fr/install/northflank",
-                      "fr/install/railway",
-                      "fr/install/render",
-                      "fr/install/upstash"
+                      "fr/install/render"
                     ]
                   },
                   {
@@ -20475,13 +20430,8 @@
                     "pages": [
                       "hi/install/boat",
                       "hi/install/cloudflare",
-                      "hi/install/daytona",
-                      "hi/install/exe-dev",
                       "hi/install/fly",
-                      "hi/install/northflank",
-                      "hi/install/railway",
-                      "hi/install/render",
-                      "hi/install/upstash"
+                      "hi/install/render"
                     ]
                   },
                   {
@@ -22504,13 +22454,8 @@
                     "pages": [
                       "ar/install/boat",
                       "ar/install/cloudflare",
-                      "ar/install/daytona",
-                      "ar/install/exe-dev",
                       "ar/install/fly",
-                      "ar/install/northflank",
-                      "ar/install/railway",
-                      "ar/install/render",
-                      "ar/install/upstash"
+                      "ar/install/render"
                     ]
                   },
                   {
@@ -24533,13 +24478,8 @@
                     "pages": [
                       "it/install/boat",
                       "it/install/cloudflare",
-                      "it/install/daytona",
-                      "it/install/exe-dev",
                       "it/install/fly",
-                      "it/install/northflank",
-                      "it/install/railway",
-                      "it/install/render",
-                      "it/install/upstash"
+                      "it/install/render"
                     ]
                   },
                   {
@@ -26562,13 +26502,8 @@
                     "pages": [
                       "vi/install/boat",
                       "vi/install/cloudflare",
-                      "vi/install/daytona",
-                      "vi/install/exe-dev",
                       "vi/install/fly",
-                      "vi/install/northflank",
-                      "vi/install/railway",
-                      "vi/install/render",
-                      "vi/install/upstash"
+                      "vi/install/render"
                     ]
                   },
                   {
@@ -28591,13 +28526,8 @@
                     "pages": [
                       "nl/install/boat",
                       "nl/install/cloudflare",
-                      "nl/install/daytona",
-                      "nl/install/exe-dev",
                       "nl/install/fly",
-                      "nl/install/northflank",
-                      "nl/install/railway",
-                      "nl/install/render",
-                      "nl/install/upstash"
+                      "nl/install/render"
                     ]
                   },
                   {
@@ -30620,13 +30550,8 @@
                     "pages": [
                       "fa/install/boat",
                       "fa/install/cloudflare",
-                      "fa/install/daytona",
-                      "fa/install/exe-dev",
                       "fa/install/fly",
-                      "fa/install/northflank",
-                      "fa/install/railway",
-                      "fa/install/render",
-                      "fa/install/upstash"
+                      "fa/install/render"
                     ]
                   },
                   {
@@ -32649,13 +32574,8 @@
                     "pages": [
                       "tr/install/boat",
                       "tr/install/cloudflare",
-                      "tr/install/daytona",
-                      "tr/install/exe-dev",
                       "tr/install/fly",
-                      "tr/install/northflank",
-                      "tr/install/railway",
-                      "tr/install/render",
-                      "tr/install/upstash"
+                      "tr/install/render"
                     ]
                   },
                   {
@@ -34678,13 +34598,8 @@
                     "pages": [
                       "uk/install/boat",
                       "uk/install/cloudflare",
-                      "uk/install/daytona",
-                      "uk/install/exe-dev",
                       "uk/install/fly",
-                      "uk/install/northflank",
-                      "uk/install/railway",
-                      "uk/install/render",
-                      "uk/install/upstash"
+                      "uk/install/render"
                     ]
                   },
                   {
@@ -36707,13 +36622,8 @@
                     "pages": [
                       "id/install/boat",
                       "id/install/cloudflare",
-                      "id/install/daytona",
-                      "id/install/exe-dev",
                       "id/install/fly",
-                      "id/install/northflank",
-                      "id/install/railway",
-                      "id/install/render",
-                      "id/install/upstash"
+                      "id/install/render"
                     ]
                   },
                   {
@@ -38736,13 +38646,8 @@
                     "pages": [
                       "pl/install/boat",
                       "pl/install/cloudflare",
-                      "pl/install/daytona",
-                      "pl/install/exe-dev",
                       "pl/install/fly",
-                      "pl/install/northflank",
-                      "pl/install/railway",
-                      "pl/install/render",
-                      "pl/install/upstash"
+                      "pl/install/render"
                     ]
                   },
                   {
@@ -40765,13 +40670,8 @@
                     "pages": [
                       "th/install/boat",
                       "th/install/cloudflare",
-                      "th/install/daytona",
-                      "th/install/exe-dev",
                       "th/install/fly",
-                      "th/install/northflank",
-                      "th/install/railway",
-                      "th/install/render",
-                      "th/install/upstash"
+                      "th/install/render"
                     ]
                   },
                   {
@@ -42794,13 +42694,8 @@
                     "pages": [
                       "ru/install/boat",
                       "ru/install/cloudflare",
-                      "ru/install/daytona",
-                      "ru/install/exe-dev",
                       "ru/install/fly",
-                      "ru/install/northflank",
-                      "ru/install/railway",
-                      "ru/install/render",
-                      "ru/install/upstash"
+                      "ru/install/render"
                     ]
                   },
                   {
@@ -44823,13 +44718,8 @@
                     "pages": [
                       "sv/install/boat",
                       "sv/install/cloudflare",
-                      "sv/install/daytona",
-                      "sv/install/exe-dev",
                       "sv/install/fly",
-                      "sv/install/northflank",
-                      "sv/install/railway",
-                      "sv/install/render",
-                      "sv/install/upstash"
+                      "sv/install/render"
                     ]
                   },
                   {
