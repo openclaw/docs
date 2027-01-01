@@ -13533,6 +13533,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H2: Advanced configuration
   - H3: Realtime Talk with vLLM-Omni
   - H3: Prioritize interactive requests
+  - H3: Report prompt-cache hits
   - H2: Troubleshooting
   - H2: Related
 
@@ -13866,6 +13867,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: OpenRouter
   - H3: Google Gemini (direct API)
   - H3: CLI-harness providers (Claude Code, Gemini CLI)
+  - H3: vLLM and SGLang
   - H3: Other providers
   - H2: Chat Completions cache markers
   - H2: Tuning patterns
