@@ -5574,6 +5574,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Tool follow-up loop
   - H2: Streaming (SSE)
   - H2: Open WebUI quick setup
+  - H3: Optional: keep one chat and skip background tasks
   - H2: Examples
   - H2: Embeddings
   - H2: Related
