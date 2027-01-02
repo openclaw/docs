@@ -5608,7 +5608,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
 - Headings:
   - H2: Prerequisites
   - H2: Configure the plugin
-  - H2: Bind one agent's canonical files (optional)
+  - H2: Keep an agent's files on the OpenShell device (optional)
   - H2: Create, enroll, and select
   - H2: Restart, rotate, and retire
   - H3: Downgrade
