@@ -63,10 +63,8 @@ or dark, and `data-theme-resolved` mirrors that resolved mode. It also sets
 `data-theme-mode` can instead be `system`. Read the host's theme writer and
 selectors; do not interpret these attributes interchangeably or assume that
 `[data-theme="light"]` covers every light family. Control UI's bridge selects
-`[data-theme-resolved="light"]` as well. Shared component rules recognize root-level resolved mode. In the retained
-v0.6.3 runtime, the product adapter requires `html[data-theme="light"]` or
-`[data-theme-family="claw"][data-theme-resolved="light"]`; standalone root-level
-resolved-mode support in that adapter is a newer upstream change. Palette rules in `themes.css` remain unchanged: hosts own their
+`[data-theme-resolved="light"]` as well. Shared component rules and the opt-in product adapter recognize root-level
+resolved mode. Palette rules in `themes.css` remain unchanged: hosts own their
 colors and should retain their bridge without importing the product adapter.
 A nested resolved-mode attribute on its own does not select the new root-only
 path; the legacy ClawHub family-scoped selector retains its existing scope.
@@ -77,8 +75,8 @@ Overlays, menus, dialogs, sheets, tabs, icon buttons, radio fields, and Sensitiv
 Input remain host-owned where their `oc-` names overlap the Lab. Neither the
 Lab nor a single consumer defines canonical anatomy. Do not copy or promote
 these styles into distributed CSS until two shipping consumers agree on the
-interface and behavior. See the [ownership table](https://github.com/openclaw/carapace/blob/c4f71a0e17309111384fad995485319b90570e41/docs/package-reference.md#consumer-owned-component-names)
-and [consumer-owned.json](https://github.com/openclaw/carapace/blob/c4f71a0e17309111384fad995485319b90570e41/contracts/consumer-owned.json). In particular, preserve each host's
+interface and behavior. See the [ownership table](../../docs/package-reference.md#consumer-owned-component-names)
+and `contracts/consumer-owned.json`. In particular, preserve each host's
 Sensitive Input composition and security behavior during a CSS migration.
 
 ## Host token adaptations
@@ -88,7 +86,7 @@ For an existing host, retain its geometry, corner-shape, selected-state tokens,
 and motion bridge unless deliberately migrating that product's design.
 Hover and persistent selection are different states; do not infer shared
 selection roles from a hover fallback. New shared roles require independent
-consumer evidence and theme coverage. The [token ownership contract](https://github.com/openclaw/carapace/blob/c4f71a0e17309111384fad995485319b90570e41/docs/package-reference.md#host-geometry-selection-and-motion)
+consumer evidence and theme coverage. The [token ownership contract](../../docs/package-reference.md#host-geometry-selection-and-motion)
 records the Control UI decisions and the unchanged Carapace defaults.
 
 ## Native macOS
