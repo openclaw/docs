@@ -11395,6 +11395,7 @@ Do not edit it by hand; run `pnpm docs:map:gen`.
   - H3: Channel secrets
   - H3: Security diagnostics
   - H3: Conversation tool-policy adapters
+  - H3: Configured chat prompts
   - H3: Native plugin commands
   - H2: Inbound helpers
   - H3: Command text and mentions
